@@ -353,6 +353,38 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 .why-next i{font-style:normal;transition:transform .25s}
 @media(max-width:900px){ .why-grid{grid-template-columns:1fr} }
 
+/* ---- location (contact) ---- */
+.location{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:64px}
+.location figure{margin:0}
+.loc-photo{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:220px}
+.loc-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.loc-photo figcaption{
+  position:absolute;left:14px;bottom:14px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+  color:var(--ink);background:rgba(7,11,22,.72);backdrop-filter:blur(6px);padding:7px 12px;border-radius:999px;
+}
+.loc-map{position:relative;display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);container-type:inline-size;transition:border-color .25s}
+.loc-map:hover{border-color:var(--tide)}
+.loc-map img{display:block;width:100%;height:auto;aspect-ratio:12/7}
+/* our own address card, placed exactly over the map's built-in pop-up */
+.loc-card{
+  position:absolute;left:21%;top:14.3%;width:58.5%;height:27.6%;
+  display:flex;flex-direction:column;justify-content:center;gap:.25em;padding:0 5cqw;
+  background:rgba(12,18,38,.96);border:1px solid rgba(45,212,191,.45);border-radius:2.2cqw;
+  font-size:clamp(9px,2.55cqw,15px);line-height:1.3;box-shadow:0 8px 30px rgba(0,0,0,.35);
+}
+.loc-card b{font-family:var(--display);font-weight:600;font-size:1.15em;color:var(--ink)}
+.loc-card span{color:var(--mute)}
+.loc-card .go{font-family:var(--mono);color:var(--tide);font-size:.92em}
+.loc-credit{grid-column:2;margin:-12px 2px 0;font-size:11px;color:var(--mute);text-align:right}
+/* small maps: a wider card (still covering the built-in pop-up) so the text fits */
+@container (max-width:520px){ .loc-card{left:7%;width:86%;top:9%;height:36%;font-size:3.4cqw;padding:0 4cqw} }
+@media(max-width:560px){ .loc-photo figcaption{font-size:11px;padding:6px 10px;left:10px;bottom:10px} }
+@media(max-width:900px){
+  .location{grid-template-columns:1fr}
+  .loc-photo{aspect-ratio:2.56/1;min-height:0}
+  .loc-credit{grid-column:1}
+}
+
 /* ---------- ILLUSTRATION POP-OUT ---------- */
 dialog.viz{
   border:0;padding:0;background:transparent;color:var(--ink);
@@ -853,6 +885,26 @@ dialog.viz[open]{animation:pop .3s ease}
         <div><span class="lbl">E-mail</span> <a href="mailto:w.dehaan@amsterdamumc.nl">w.dehaan@amsterdamumc.nl</a></div>
       </div>
     </div>
+
+    <div class="location reveal">
+      <figure class="loc-photo">
+        <img src="img/vumc-aerial-1600.webp" srcset="img/vumc-aerial-800.webp 800w, img/vumc-aerial-1600.webp 1600w" sizes="(max-width:900px) 100vw, 700px"
+             width="1600" height="625" loading="lazy" alt="Aerial view of Amsterdam UMC, location VUmc"
+             data-alt-en="Aerial view of Amsterdam UMC, location VUmc" data-alt-nl="Luchtfoto van Amsterdam UMC, locatie VUmc" />
+        <figcaption><span class="l-en">Amsterdam UMC · location VUmc</span><span class="l-nl">Amsterdam UMC · locatie VUmc</span></figcaption>
+      </figure>
+      <a class="loc-map" href="https://www.google.com/maps/dir/?api=1&amp;destination=De+Boelelaan+1118%2C+1081+HZ+Amsterdam" target="_blank" rel="noopener">
+        <img src="img/location-map.webp" srcset="img/location-map-640.webp 640w, img/location-map.webp 1200w" sizes="(max-width:900px) 100vw, 440px"
+             width="1200" height="700" loading="lazy" alt="Map of the location in Amsterdam-Zuid"
+             data-alt-en="Map of the location in Amsterdam-Zuid" data-alt-nl="Kaart van de locatie in Amsterdam-Zuid" />
+        <span class="loc-card">
+          <b>Dynamic Brain Lab</b>
+          <span>De Boelelaan 1118, 1081 HZ Amsterdam</span>
+          <span class="go"><span class="l-en">Plan your route ↗</span><span class="l-nl">Plan je route ↗</span></span>
+        </span>
+      </a>
+      <p class="loc-credit"><span class="l-en">Map data © Google</span><span class="l-nl">Kaartgegevens © Google</span></p>
+    </div>
   </div>
 </section>
 
@@ -1086,6 +1138,7 @@ window.DBL=(function(){
     scope=scope||document;
     scope.querySelectorAll('[data-i18n]').forEach(e=>{ e.textContent=t(e.dataset.i18n); });
     scope.querySelectorAll('[data-ph-en]').forEach(e=>{ e.placeholder=lang()==='nl'?e.dataset.phNl:e.dataset.phEn; });
+    scope.querySelectorAll('[data-alt-en]').forEach(e=>{ e.alt=lang()==='nl'?e.dataset.altNl:e.dataset.altEn; });
     /* topic filters: in the catalogue and in each profile */
     scope.querySelectorAll('#pub-topic option, .publication-filter select option').forEach(o=>{
       if(o.dataset.en===undefined) o.dataset.en=o.value;
