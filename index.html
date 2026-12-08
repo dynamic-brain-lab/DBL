@@ -9,6 +9,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
+<script>
+/* Audience ("gen" = general public, "pro" = peers) and language ("nl"/"en", general view only).
+   Set before first paint so the page never flashes the wrong version. */
+(function(){
+  var a='gen', l=null, root=document.documentElement;
+  try{
+    var q=new URLSearchParams(location.search);
+    var qa=q.get('view'), ql=q.get('lang');
+    if(qa==='gen'||qa==='pro') a=qa; else { var sa=localStorage.getItem('dbl-aud'); if(sa==='gen'||sa==='pro') a=sa; }
+    if(ql==='nl'||ql==='en') l=ql; else { var sl=localStorage.getItem('dbl-lang'); if(sl==='nl'||sl==='en') l=sl; }
+  }catch(e){}
+  if(!l) l=((navigator.language||'').toLowerCase().indexOf('nl')===0)?'nl':'en';
+  var eff=(a==='pro')?'en':l;
+  root.setAttribute('data-aud',a); root.setAttribute('data-ulang',l); root.setAttribute('data-lang',eff); root.lang=eff;
+})();
+</script>
+
 <style>
 :root{
   /* palette — deep indigo base, teal→violet accents (phase-map coloring) */
@@ -20,6 +37,7 @@
   --line:rgba(138,147,173,.16);
   --tide:#2DD4BF;   /* teal accent */
   --pulse:#7C6BFF;  /* violet accent */
+  --amber:#F2A65A;  /* used only for 'disease' states in the illustrations */
 
   --display:'Space Grotesk',system-ui,sans-serif;
   --body:'IBM Plex Sans',system-ui,sans-serif;
@@ -28,8 +46,15 @@
   --wrap:1160px;
 }
 
+/* ---- audience + language visibility ---- */
+html[data-aud="gen"] .aud-pro,
+html[data-aud="pro"] .aud-gen,
+html[data-lang="en"] .l-nl,
+html[data-lang="nl"] .l-en{display:none !important}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+html.modal-open{overflow:hidden}
 body{
   margin:0;
   background:var(--void);
@@ -55,7 +80,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;margin
 /* ---------- NAV ---------- */
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:50;
-  display:flex;align-items:center;justify-content:space-between;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
   padding:20px 28px;
   transition:background .4s ease,border-color .4s ease,padding .4s ease;
   border-bottom:1px solid transparent;
@@ -66,30 +91,61 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;margin
   border-bottom:1px solid var(--line);
   padding:14px 28px;
 }
-.brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em;flex:none}
 .brand .glyph{width:26px;height:26px;flex:none}
-.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links{display:flex;gap:28px;align-items:center}
 .nav-links a{font-size:14.5px;color:var(--mute);transition:color .2s}
 .nav-links a:hover{color:var(--ink)}
 .nav-cta{
   font-family:var(--mono);font-size:13px;letter-spacing:.04em;
-  color:var(--ink);border:1px solid var(--line);
+  color:var(--ink) !important;border:1px solid var(--line);
   padding:9px 16px;border-radius:999px;transition:border-color .2s,background .2s;
 }
 .nav-cta:hover{border-color:var(--tide);background:rgba(45,212,191,.08)}
 .menu-btn{display:none;background:none;border:0;color:var(--ink);font-size:22px;cursor:pointer}
 
+/* switches */
+.switches{display:flex;align-items:center;gap:8px;flex:none}
+.aud-switch{
+  position:relative;display:flex;
+  border:1px solid var(--line);border-radius:999px;padding:3px;
+  background:rgba(12,18,38,.7);backdrop-filter:blur(10px);
+}
+.aud-switch button{flex:1 1 auto}
+.aud-switch button{
+  position:relative;z-index:1;appearance:none;background:none;border:0;cursor:pointer;
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;color:var(--mute);
+  padding:8px 15px;border-radius:999px;white-space:nowrap;transition:color .25s;
+}
+.aud-switch button:hover{color:var(--ink)}
+.aud-switch button[aria-pressed="true"]{color:#04140f}
+.aud-switch .thumb{display:none}
+.aud-switch button{transition:color .25s,background .3s}
+.aud-switch button[aria-pressed="true"]{background:linear-gradient(100deg,var(--tide),#5fe0cf)}
+html[data-aud="pro"] .aud-switch button[aria-pressed="true"]{background:linear-gradient(100deg,#9a8cff,var(--pulse));color:#fff}
+.aud-switch .short{display:none}
+.lang-switch{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(12,18,38,.7);backdrop-filter:blur(10px)}
+.lang-switch button{appearance:none;background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--mute);padding:7px 10px;border-radius:999px;transition:color .2s,background .2s}
+.lang-switch button:hover{color:var(--ink)}
+.lang-switch button[aria-pressed="true"]{background:rgba(232,236,246,.13);color:var(--ink)}
+html[data-aud="pro"] .lang-switch{display:none}
+main.swap{animation:audfade .45s ease}
+@keyframes audfade{from{opacity:.25}to{opacity:1}}
+
 /* ---------- HERO ---------- */
-.hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:flex-end;overflow:hidden}
+.hero{position:relative;min-height:max(100vh,640px);padding-top:120px;display:flex;align-items:flex-end;overflow:hidden}
 #wave{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hero-veil{
   position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(7,11,22,.55) 0%,rgba(7,11,22,0) 26%,rgba(7,11,22,.15) 60%,var(--void) 100%);
+  background:
+    linear-gradient(90deg,rgba(7,11,22,.62) 0%,rgba(7,11,22,.38) 45%,rgba(7,11,22,.12) 100%),
+    linear-gradient(180deg,rgba(7,11,22,.6) 0%,rgba(7,11,22,.2) 26%,rgba(7,11,22,.32) 60%,var(--void) 100%);
   pointer-events:none;
 }
-.hero-inner{position:relative;z-index:2;padding-bottom:11vh;max-width:820px}
+.hero-inner{position:relative;z-index:2;padding-bottom:9vh;max-width:940px}
 .hero h1{
-  font-size:clamp(2.4rem,6vw,4.6rem);
+  font-size:clamp(2.2rem,5vw,3.9rem);
+  overflow-wrap:break-word;hyphens:manual;
   line-height:1.04;
   font-weight:600;
   margin:20px 0 22px;
@@ -98,7 +154,8 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;margin
   background:linear-gradient(100deg,var(--tide),var(--pulse));
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
-.hero p.lede{font-size:clamp(1.02rem,1.6vw,1.22rem);color:var(--mute);max-width:600px;margin:0 0 34px}
+.hero p.plain{font-size:clamp(1.08rem,1.75vw,1.3rem);color:var(--ink);max-width:640px;margin:0 0 14px;line-height:1.5}
+.hero p.lede{font-size:clamp(.95rem,1.35vw,1.05rem);color:var(--mute);max-width:600px;margin:0 0 34px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap}
 .btn{
   font-family:var(--mono);font-size:14px;letter-spacing:.02em;
@@ -126,35 +183,31 @@ section{position:relative}
 .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.6rem);margin:14px 0 16px;line-height:1.1}
 .sec-head p{color:var(--mute);margin:0}
 
-/* research grid */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+/* research grid — four clickable cards */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .card{
-  background:var(--abyss);padding:34px 30px 38px;
-  transition:background .3s ease,transform .3s ease;
-  position:relative;min-height:210px;
+  background:var(--abyss);padding:32px 28px 30px;
+  transition:background .3s ease;
+  position:relative;
 }
-.card:hover{background:var(--panel);transform:translateY(-3px)}
-.card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--pulse);text-transform:uppercase}
-.card h3{font-size:1.28rem;margin:16px 0 12px;font-weight:600}
-.card p{color:var(--mute);font-size:15px;margin:0;line-height:1.55}
-.card .idx{position:absolute;top:30px;right:30px;font-family:var(--mono);font-size:12px;color:var(--line);color:rgba(138,147,173,.4)}
-
-/* approach — split */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.split .figure{
-  aspect-ratio:1/1;border-radius:20px;border:1px solid var(--line);
-  background:radial-gradient(120% 120% at 30% 20%,rgba(124,107,255,.16),transparent 55%),
-             radial-gradient(120% 120% at 80% 90%,rgba(45,212,191,.14),transparent 55%),
-             var(--abyss);
-  position:relative;overflow:hidden;
+.rcard{
+  appearance:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;
+  display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:340px;
 }
-.split .figure canvas{position:absolute;inset:0;width:100%;height:100%}
-.approach-list{list-style:none;padding:0;margin:26px 0 0}
-.approach-list li{padding:16px 0;border-top:1px solid var(--line);display:flex;gap:16px}
-.approach-list li:last-child{border-bottom:1px solid var(--line)}
-.approach-list .k{font-family:var(--mono);font-size:12px;color:var(--tide);flex:none;width:34px;padding-top:3px}
-.approach-list .v{color:var(--mute);font-size:15px}
-.approach-list .v b{color:var(--ink);font-weight:600}
+.rcard:hover,.rcard:focus-visible{background:var(--panel)}
+.rcard .idx{position:absolute;top:30px;right:28px;font-family:var(--mono);font-size:12px;color:rgba(138,147,173,.55)}
+.rcard .ico{width:46px;height:46px;color:var(--tide);margin:0 0 26px;transition:transform .35s ease}
+.rcard:nth-child(even) .ico{color:var(--pulse)}
+.rcard:hover .ico{transform:scale(1.08)}
+.rcard .tag{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--pulse);text-transform:uppercase}
+.rcard .ttl{display:block;font-family:var(--display);font-size:1.3rem;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin:12px 0 12px}
+.rcard .txt{display:block;color:var(--mute);font-size:15px;line-height:1.55}
+.rcard .more{
+  margin-top:auto;padding-top:24px;font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--tide);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.rcard .more i{font-style:normal;transition:transform .25s}
+.rcard:hover .more i{transform:translateX(4px)}
 
 /* people */
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -182,67 +235,31 @@ section{position:relative}
 .pub:hover .go{color:var(--tide)}
 
 /* contact */
-.contact{background:linear-gradient(180deg,var(--void),var(--abyss))}
 .contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:start}
 .contact h2{font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.08;margin-bottom:22px}
 .contact .lede{color:var(--mute);max-width:440px;margin-bottom:30px}
 .contact-info{font-family:var(--mono);font-size:14px;line-height:2.1;color:var(--mute)}
 .contact-info a{color:var(--ink);border-bottom:1px solid var(--line)}
 .contact-info a:hover{border-color:var(--tide)}
-.contact-info .lbl{color:var(--tide);display:inline-block;width:88px}
+.contact-info .lbl{color:var(--tide);display:inline-block;width:96px}
 
 footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:13px}
 .footer-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
-.footer-row .links{display:flex;gap:22px;font-family:var(--mono);font-size:12.5px}
+.footer-row .links{display:flex;flex-wrap:wrap;gap:22px;font-family:var(--mono);font-size:12.5px}
 .footer-row .links a:hover{color:var(--tide)}
 
 /* scroll reveal */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
 
-/* ---------- responsive ---------- */
-@media(max-width:900px){
-  .grid{grid-template-columns:1fr 1fr}
-  .people{grid-template-columns:1fr 1fr}
-  .split{grid-template-columns:1fr;gap:40px}
-  .split .figure{max-width:380px;order:-1}
-  .contact-grid{grid-template-columns:1fr;gap:36px}
-  .nav-links{display:none}
-  .nav-links.open{
-    display:flex;flex-direction:column;position:absolute;top:100%;right:20px;left:20px;
-    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;gap:16px;
-  }
-  .menu-btn{display:block}
-}
-@media(max-width:560px){
-  .band{padding:84px 0}
-  .grid{grid-template-columns:1fr}
-  .people{grid-template-columns:1fr}
-  .pub{grid-template-columns:56px 1fr;gap:14px}
-  .pub .go{display:none}
-  .hero-inner{padding-bottom:14vh}
-}
-
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
-  .scrollcue .bar{animation:none}
-}
-
-/* ---- stats strip ---- */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:8px}
-.stat{background:var(--abyss);padding:28px 26px}
-.stat .n{font-family:var(--display);font-size:2.1rem;font-weight:600;letter-spacing:-.02em;
-  background:linear-gradient(100deg,var(--tide),var(--pulse));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat .l{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--mute);margin-top:8px}
-
 /* ---- projects ---- */
 .projects{display:grid;gap:16px}
 .project{
   display:grid;grid-template-columns:150px 1fr auto;gap:26px;align-items:start;
-  background:var(--abyss);border:1px solid var(--line);border-radius:14px;padding:26px 28px;transition:border-color .3s;
+  background:var(--void);border:1px solid var(--line);border-radius:14px;padding:26px 28px;transition:border-color .3s;
 }
 .project:hover{border-color:rgba(124,107,255,.45)}
+.project[id]{scroll-margin-top:100px}
 .project .acr{font-family:var(--display);font-weight:600;font-size:1.05rem;letter-spacing:.01em}
 .project .acr span{display:block;font-family:var(--mono);font-size:11px;color:var(--tide);letter-spacing:.1em;margin-top:6px;text-transform:uppercase}
 .project p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
@@ -257,12 +274,160 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 .funders span:hover{color:var(--ink);border-color:var(--tide)}
 .note{font-size:13px;color:var(--mute);font-style:italic;margin-top:22px;line-height:1.55;max-width:640px}
 
+/* ---- participate ---- */
+.trial{
+  display:grid;grid-template-columns:1.7fr 1fr;gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+}
+.trial-main,.trial-side{background:var(--abyss);padding:38px 36px}
+.trial-side{
+  background:radial-gradient(120% 90% at 100% 0%,rgba(45,212,191,.12),transparent 60%),var(--panel);
+  display:flex;flex-direction:column;align-items:flex-start;gap:14px;
+}
+.trial-status{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--tide);
+  border:1px solid rgba(45,212,191,.35);border-radius:999px;padding:6px 13px;
+}
+.trial-status .dot{width:7px;height:7px;border-radius:50%;background:var(--tide);animation:ping 2.2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(45,212,191,.55)}80%,100%{box-shadow:0 0 0 9px rgba(45,212,191,0)}}
+.trial h3{font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.25;margin:20px 0 14px}
+.trial h4{font-family:var(--display);font-size:1rem;font-weight:600;margin:0 0 10px}
+.trial-main>p{color:var(--mute);font-size:15.5px;margin:0}
+.trial-side p{color:var(--mute);font-size:15px;margin:0 0 6px}
+.trial-cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.trial ul{list-style:none;padding:0;margin:0}
+.trial li{color:var(--mute);font-size:14.5px;line-height:1.5;padding:6px 0 6px 20px;position:relative}
+.trial li::before{content:"";position:absolute;left:0;top:14px;width:9px;height:1.5px;background:var(--tide)}
+.trial-side .btn{width:100%;justify-content:center}
+.trial-mail{font-family:var(--mono);font-size:13px;color:var(--mute);margin-top:6px}
+.trial-mail a{color:var(--ink);border-bottom:1px solid var(--line)}
+.trial-mail a:hover{border-color:var(--tide)}
+
+/* ---- why ---- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card{background:var(--void);border:1px solid var(--line);border-radius:16px;padding:30px 28px 32px;position:relative;transition:border-color .3s}
+.why-card:hover{border-color:rgba(124,107,255,.45)}
+.why-card .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.why-card .n{font-family:var(--mono);font-size:12px;color:rgba(138,147,173,.6)}
+.why-card svg{width:52px;height:40px;color:var(--tide)}
+.why-card:nth-child(2) svg{color:var(--pulse)}
+.why-card h3{font-size:1.22rem;line-height:1.3;margin:0 0 12px}
+.why-card p{color:var(--mute);font-size:15px;line-height:1.6;margin:0}
+.why-next{display:inline-flex;align-items:center;gap:10px;margin-top:34px;font-family:var(--mono);font-size:13.5px;color:var(--tide)}
+.why-next:hover i{transform:translateX(4px)}
+.why-next i{font-style:normal;transition:transform .25s}
+@media(max-width:900px){ .why-grid{grid-template-columns:1fr} }
+
+/* ---------- ILLUSTRATION POP-OUT ---------- */
+dialog.viz{
+  border:0;padding:0;background:transparent;color:var(--ink);
+  width:min(920px,calc(100vw - 24px));max-width:none;max-height:calc(100vh - 24px);
+}
+dialog.viz::backdrop{background:rgba(4,7,15,.74);backdrop-filter:blur(6px)}
+dialog.viz[open]{animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.viz-box{
+  background:var(--panel);border:1px solid var(--line);border-radius:20px;
+  padding:26px 28px 20px;position:relative;overflow:auto;max-height:calc(100vh - 24px);
+}
+.viz-close{
+  position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line);background:var(--abyss);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;
+  transition:border-color .2s;
+}
+.viz-close:hover{border-color:var(--tide)}
+.viz-topic{display:none}
+.viz-topic.on{display:block}
+.viz-topic h3{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:10px 56px 18px 0;line-height:1.2}
+.viz-stage{
+  position:relative;height:clamp(270px,44vh,370px);border-radius:14px;border:1px solid var(--line);overflow:hidden;
+  background:radial-gradient(100% 120% at 20% 0%,rgba(124,107,255,.10),transparent 60%),
+             radial-gradient(100% 120% at 90% 100%,rgba(45,212,191,.08),transparent 60%),var(--abyss);
+}
+.viz-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.viz-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:16px 0 2px;min-height:40px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--abyss)}
+.seg button{
+  appearance:none;background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12.5px;
+  color:var(--mute);padding:8px 14px;border-radius:999px;transition:background .2s,color .2s;
+}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--tide);color:#04140f}
+.seg button.warn[aria-pressed="true"]{background:var(--amber);color:#1c1005}
+.btn-sm{
+  appearance:none;cursor:pointer;font-family:var(--mono);font-size:13px;padding:10px 18px;border-radius:999px;
+  border:1px solid var(--tide);background:rgba(45,212,191,.1);color:var(--ink);transition:background .2s;
+}
+.btn-sm:hover{background:rgba(45,212,191,.2)}
+.btn-sm.on{background:var(--tide);color:#04140f}
+.rng{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;color:var(--mute)}
+.rng input{accent-color:var(--tide);width:190px}
+.readout{font-family:var(--mono);font-size:12.5px;color:var(--mute);margin-left:auto}
+.readout b{color:var(--ink);font-weight:500}
+.viz-cap{color:var(--mute);font-size:15.5px;line-height:1.62;margin:12px 0 0;max-width:740px}
+.viz-cap b{color:var(--ink);font-weight:600}
+.viz-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.viz-foot .fine{font-size:12px;color:var(--mute);font-style:italic;text-align:center}
+.viz-nav{
+  appearance:none;background:none;border:1px solid var(--line);color:var(--ink);cursor:pointer;
+  font-family:var(--mono);font-size:12.5px;padding:9px 14px;border-radius:999px;white-space:nowrap;transition:border-color .2s;
+}
+.viz-nav:hover{border-color:var(--tide)}
+
+/* ---------- responsive ---------- */
+@media(max-width:1440px){
+  .nav-links{display:none}
+  .nav-links.open{
+    display:flex;flex-direction:column;position:absolute;top:100%;right:20px;min-width:240px;
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;gap:16px;
+  }
+  .menu-btn{display:block}
+  .switches{margin-left:auto}
+}
+@media(max-width:1100px){
+  .grid{grid-template-columns:1fr 1fr}
+  .rcard{min-height:300px}
+}
 @media(max-width:900px){
-  .stats{grid-template-columns:1fr 1fr}
+  .people{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr;gap:36px}
   .project{grid-template-columns:1fr;gap:12px}
   .project .yrs{order:-1}
+  .trial{grid-template-columns:1fr}
+  .trial-cols{grid-template-columns:1fr;gap:22px}
 }
-@media(max-width:560px){ .stats{grid-template-columns:1fr} }
+@media(max-width:640px){
+  .nav{flex-wrap:wrap;row-gap:12px}
+  .switches{order:3;width:100%;margin-left:0}
+  .aud-switch{flex:1}
+  .aud-switch .long{display:none}
+  .aud-switch .short{display:inline}
+  .aud-switch button{font-size:11px;padding:8px 6px;letter-spacing:0}
+  .lang-switch button{padding:7px 8px}
+  .nav-links.open{left:20px;right:20px}
+}
+@media(max-width:560px){
+  .band{padding:84px 0}
+  .grid{grid-template-columns:1fr}
+  .rcard{min-height:0}
+  .people{grid-template-columns:1fr}
+  .pub{grid-template-columns:56px 1fr;gap:14px}
+  .pub .go{display:none}
+  .hero-inner{padding-bottom:14vh}
+  .trial-main,.trial-side{padding:28px 22px}
+  .viz-box{padding:20px 16px 16px}
+  .viz-stage{height:400px}
+  .readout{margin-left:0;width:100%}
+  .viz-foot .fine{display:none}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .scrollcue .bar,.trial-status .dot{animation:none}
+  main.swap,dialog.viz[open]{animation:none}
+}
 
 :focus-visible{outline:2px solid var(--tide);outline-offset:3px;border-radius:4px}
 </style>
@@ -271,7 +436,6 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 
 <!-- ============ NAV ============ -->
 <nav class="nav" id="nav">
-  
   <a class="brand" href="#top">
     <svg class="glyph" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M2 14c2.5-6 5.5-6 8 0s5.5 6 8 0" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/>
@@ -280,120 +444,243 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </svg>
     The Dynamic Brain Lab
   </a>
+
+  <div class="switches">
+    <div class="aud-switch" role="group" aria-label="Kies hoe de site wordt uitgelegd / Choose how the site is explained">
+      <span class="thumb" aria-hidden="true"></span>
+      <button type="button" data-aud="gen" aria-pressed="true"><span class="long">Voor geïnteresseerden</span><span class="short">Geïnteresseerden</span></button>
+      <button type="button" data-aud="pro" aria-pressed="false"><span class="long">Voor vakgenoten</span><span class="short">Vakgenoten</span></button>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Taal / Language">
+      <button type="button" data-lang="nl" aria-pressed="false" lang="nl">NL</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+
   <div class="nav-links" id="navlinks">
-    <a href="#research">Research</a>
-    <a href="#approach">Approach</a>
-    <a href="#projects">Projects</a>
-    <a href="#people">People</a>
-    <a href="#publications">Publications</a>
+    <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
+    <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
+    <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
+    <a href="#people"><span class="l-en">People</span><span class="l-nl">Team</span></a>
+    <a href="#publications"><span class="l-en">Publications</span><span class="l-nl">Publicaties</span></a>
+    <a href="#participate"><span class="aud-gen"><span class="l-en">Participate</span><span class="l-nl">Meedoen</span></span><span class="aud-pro">Refer a patient</span></a>
     <a class="nav-cta" href="#contact">Contact</a>
   </div>
-  <button class="menu-btn" id="menuBtn" aria-label="Menu">≡</button>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">≡</button>
 </nav>
+
+<main id="main">
 
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
   <canvas id="wave" aria-hidden="true"></canvas>
   <div class="hero-veil"></div>
   <div class="wrap hero-inner">
-    
-    <span class="eyebrow">Computational Neurophysiology · Amsterdam UMC</span>
-    
-    <h1>The brain is a network of oscillators.<br><span class="lit">We study how it falls out of tune.</span></h1>
-    <p class="lede">We use EEG and MEG to map how brain network activity relates to brain function and its failure, build computational models that explain the mechanisms, and test what those models predict with non-invasive stimulation — across dementia, epilepsy and other neurological disease.</p>
+
+    <span class="eyebrow"><span class="l-en">Computational Neurophysiology · Amsterdam UMC</span><span class="l-nl">Computationele neurofysiologie · Amsterdam UMC</span></span>
+
+    <h1 class="aud-gen l-en">The brain is a communication network.<br><span class="lit">We study how and when communication fails.</span></h1>
+    <h1 class="aud-gen l-nl">Het brein is een communicatie&shy;netwerk.<br><span class="lit">Wij onderzoeken hoe en wanneer die communicatie hapert.</span></h1>
+    <h1 class="aud-pro">The brain is a network of oscillators.<br><span class="lit">We study how it falls out of tune.</span></h1>
+
+    <div class="aud-gen">
+      <p class="plain l-en">We measure the brain's electrical rhythms to see how its networks change in diseases like Alzheimer's and epilepsy — and test whether gentle, non-invasive stimulation can help them work better again.</p>
+      <p class="lede l-en">In practice: we record brain activity with EEG and MEG, build computer models of the brain, and test what those models predict with mild brain stimulation.</p>
+      <p class="plain l-nl">We meten de elektrische ritmes van de hersenen om te zien hoe hersennetwerken veranderen bij ziektes als alzheimer en epilepsie — en onderzoeken of milde stimulatie van buitenaf kan helpen om ze weer beter te laten werken.</p>
+      <p class="lede l-nl">Concreet: we meten hersenactiviteit met EEG en MEG, bouwen computermodellen van het brein en testen wat die modellen voorspellen met milde hersenstimulatie.</p>
+    </div>
+    <div class="aud-pro">
+      <p class="plain">We use EEG and MEG to map how brain network activity relates to brain function and its failure, build computational models that explain the mechanisms, and test what those models predict with non-invasive stimulation — across dementia, epilepsy and other neurological disease.</p>
+      <p class="lede">Graph theory and connectivity · neural mass and coupled-oscillator models · E/I balance · tACS and TMS · neurophysiological trial endpoints.</p>
+    </div>
+
     <div class="cta-row">
-      <a class="btn btn-primary" href="#research">Explore our research →</a>
-      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      <a class="btn btn-primary" href="#why"><span class="aud-gen"><span class="l-en">Why brain dynamics? →</span><span class="l-nl">Waarom hersendynamiek? →</span></span><span class="aud-pro">Why dynamics? →</span></a>
+      <a class="btn btn-ghost" href="#research"><span class="l-en">Explore our research</span><span class="l-nl">Ontdek ons onderzoek</span></a>
+      <a class="btn btn-ghost aud-gen" href="#participate"><span class="l-en">Take part in a study</span><span class="l-nl">Doe mee aan onderzoek</span></a>
+      <a class="btn btn-ghost aud-pro" href="#participate">Refer a patient</a>
     </div>
   </div>
   <div class="scrollcue"><span class="bar"></span>Scroll</div>
 </header>
 
+<!-- ============ WHY ============ -->
+<section class="band" id="why" style="background:var(--abyss)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="aud-gen"><span class="l-en">Why dynamics</span><span class="l-nl">Waarom dynamiek</span></span><span class="aud-pro">Why dynamics</span></span>
+      <div class="aud-gen">
+        <h2 class="l-en">Why we look at the brain in motion</h2>
+        <p class="l-en">Most brain scans show what the brain looks like: its structure, or where harmful proteins have built up. But memory, attention and thinking don't live in a picture. They happen in activity that changes from moment to moment. That is why we study the brain's dynamics — its rhythms and teamwork over time.</p>
+        <h2 class="l-nl">Waarom we naar het brein in beweging kijken</h2>
+        <p class="l-nl">De meeste hersenscans laten zien hoe het brein eruitziet: de bouw, of waar schadelijke eiwitten zich hebben opgestapeld. Maar geheugen, aandacht en denken zitten niet in een foto. Ze ontstaan in activiteit die van moment tot moment verandert. Daarom bestuderen we de dynamiek van het brein: zijn ritmes en samenwerking in de tijd.</p>
+      </div>
+      <div class="aud-pro">
+        <h2>Brain is time: the case for dynamics</h2>
+        <p>Structural and molecular markers — atrophy, amyloid, tau — describe the substrate, but cognition is a dynamical phenomenon: it lives in the temporal organisation of activity across large-scale networks. Pathology alone cannot explain cognitive decline, because the brain is not a linear system.</p>
+      </div>
+    </div>
+
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="10" width="16" height="20" rx="2"/><circle cx="10" cy="18" r="3"/><path d="M5 27l5-4 5 4"/><rect x="24" y="4" width="26" height="32" rx="2"/><path d="M28 4v32M46 4v32M24 12h4M24 20h4M24 28h4M46 12h4M46 20h4M46 28h4"/><path d="M32 22c2-6 4-6 6 0s4 6 6 0" /></svg><span class="n">01</span></div>
+        <h3><span class="aud-gen"><span class="l-en">A scan is a photo. The brain is a film.</span><span class="l-nl">Een scan is een foto. Het brein is een film.</span></span><span class="aud-pro">Function lives in dynamics</span></h3>
+        <p class="aud-gen l-en">A photo shows where things are, not how they move. To understand how the brain works — and how it fails — we need to watch it in action, in fractions of a second.</p>
+        <p class="aud-gen l-nl">Een foto laat zien waar dingen zijn, niet hoe ze bewegen. Om te begrijpen hoe het brein werkt — en hoe het ontspoort — moeten we het in actie zien, in fracties van een seconde.</p>
+        <p class="aud-pro">Oscillations, synchronisation and network reconfiguration on millisecond-to-second timescales are the level at which cognition is implemented — and the level that EEG and MEG measure directly.</p>
+      </div>
+      <div class="why-card">
+        <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="10" r="3"/><circle cx="22" cy="6" r="3"/><circle cx="16" cy="22" r="3.5"/><circle cx="6" cy="32" r="3"/><circle cx="26" cy="32" r="3"/><path d="M10.5 11.5l3.5 8M19.5 7.5l-2.5 11M14 25l-6 5M19 25l5 5" opacity=".6"/><path d="M33 20h8m-3-3l3 3-3 3"/><circle cx="47" cy="12" r="3.5"/><path d="M41 32c0-6 2.5-9 6-9s6 3 6 9"/></svg><span class="n">02</span></div>
+        <h3><span class="aud-gen"><span class="l-en">Symptoms follow the network</span><span class="l-nl">Klachten volgen het netwerk</span></span><span class="aud-pro">Symptoms track network function</span></h3>
+        <p class="aud-gen l-en">How well someone remembers and thinks is more directly tied to how well their brain networks work together than to the amount of protein build-up. Treatments that act on brain function have so far often worked better than medicines aimed at the proteins.</p>
+        <p class="aud-gen l-nl">Hoe goed iemand onthoudt en denkt, hangt directer samen met hoe goed de hersennetwerken samenwerken dan met de hoeveelheid opgestapeld eiwit. Behandelingen die ingrijpen op het functioneren van het brein werken tot nu toe vaak beter dan medicijnen die op de eiwitten mikken.</p>
+        <p class="aud-pro">In neurodegeneration, symptomatic interventions acting on network function — levodopa, cholinesterase inhibitors, neuromodulation — have so far outperformed disease-modifying approaches, consistent with symptoms being more proximally linked to network dysfunction than to protein accumulation.</p>
+      </div>
+      <div class="why-card">
+        <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14a15 12 0 0 1 28 0"/><path d="M36 10l4 4 4-5"/><path d="M40 26a15 12 0 0 1-28 0"/><path d="M16 30l-4-4-4 5"/><path d="M14 20c2.4-5 4.8-5 7.2 0s4.8 5 7.2 0 4.8-5 7.2 0" opacity=".7"/></svg><span class="n">03</span></div>
+        <h3><span class="aud-gen"><span class="l-en">Activity shapes the disease</span><span class="l-nl">Activiteit stuurt de ziekte</span></span><span class="aud-pro">Dynamics feed back on pathology</span></h3>
+        <p class="aud-gen l-en">The brain is not a simple chain of cause and effect. Disturbed activity can speed up damage to the brain — and restoring healthier activity might slow it down. That makes brain activity both something to measure and something to treat.</p>
+        <p class="aud-gen l-nl">Het brein is geen simpele keten van oorzaak en gevolg. Verstoorde activiteit kan de schade aan het brein versnellen — en gezondere activiteit herstellen zou die misschien kunnen afremmen. Hersenactiviteit is dus zowel iets om te meten als iets om te behandelen.</p>
+        <p class="aud-pro">Neural activity is not merely a readout: dysfunctional activity patterns can accelerate neurodegeneration (activity-dependent degeneration explains hub vulnerability), and early hyperactivity precedes oscillatory slowing in multiscale models. Restoring healthier dynamics may therefore slow degeneration — a hypothesis we test with model-guided stimulation.</p>
+      </div>
+    </div>
+
+    <a class="why-next reveal" href="#research"><span class="aud-gen"><span class="l-en">That is why our research follows four steps: measuring, analysing, simulating and stimulating</span><span class="l-nl">Daarom volgt ons onderzoek vier stappen: meten, analyseren, simuleren en stimuleren</span></span><span class="aud-pro">From this follow our four threads: measure, analyse, simulate, stimulate</span><i>→</i></a>
+
+  </div>
+</section>
+
 <!-- ============ RESEARCH ============ -->
 <section class="band" id="research">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">What we work on</span>
-      <h2>From measured oscillations to mechanistic models</h2>
-      <p>Six intertwined threads, all circling the same question: what does a failing brain network look like, and where can we intervene?</p>
-    </div>
-    <div class="grid reveal">
-      
-      <div class="card"><span class="idx">01</span><span class="tag">EEG · MEG · Graph theory</span><h3>Brain network analysis</h3><p>Graph-theoretic and connectivity analysis of large-scale EEG and MEG networks, tracing how functional organisation reshapes across disease and across the lifespan.</p></div>
-      <div class="card"><span class="idx">02</span><span class="tag">In-silico</span><h3>Neural mass modeling</h3><p>Whole-brain neural mass and coupled-oscillator models that turn network hypotheses into dynamics we can test against real recordings.</p></div>
-      <div class="card"><span class="idx">03</span><span class="tag">E / I balance</span><h3>Excitation–inhibition</h3><p>Treating the shifting balance between excitation and inhibition as a core axis of network dysfunction — and a candidate therapeutic target.</p></div>
-      <div class="card"><span class="idx">04</span><span class="tag">tACS · TMS</span><h3>Non-invasive stimulation</h3><p>Personalised, increasingly closed-loop tACS and TMS protocols designed to nudge disrupted network activity back toward healthier regimes.</p></div>
-      <div class="card"><span class="idx">05</span><span class="tag">Biomarkers</span><h3>Neurophysiological endpoints</h3><p>Developing and validating robust EEG and MEG biomarkers as sensitive readouts for diagnosis, monitoring and multicentre trials.</p></div>
-      <div class="card"><span class="idx">06</span><span class="tag">Simulation</span><h3>Virtual brain models</h3><p>Simulating how pathology and activity spread over the connectome — from network degeneration to virtual epilepsy surgery — so interventions can be rehearsed computationally first.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ APPROACH ============ -->
-<section class="band" id="approach" style="background:var(--abyss)">
-  <div class="wrap">
-    <div class="split">
-      <div class="reveal">
-        <span class="eyebrow">How we work</span>
-        <h2 style="font-size:clamp(1.7rem,3.4vw,2.6rem);margin:14px 0 18px;line-height:1.12">A loop between the recorded brain and the simulated one</h2>
-        <p style="color:var(--mute);margin:0">The aim is to better understand the relation between brain network activity and brain function. A computational network model does more than explain the neurophysiological mechanism of a disease — it can also guide treatment selection, by working out how to modulate abnormal activity so that network function improves. Those model predictions are then tested in patients with non-invasive brain stimulation.</p>
-        <ul class="approach-list">
-          <li><span class="k">01</span><span class="v"><b>Measure.</b> High-density EEG and MEG across cohorts and trials, analysed with reproducible network pipelines.</span></li>
-          <li><span class="k">02</span><span class="v"><b>Model.</b> Fit oscillator networks to the data to expose the mechanisms behind the signal.</span></li>
-          <li><span class="k">03</span><span class="v"><b>Perturb.</b> Test model predictions with targeted tACS/TMS and read the network's response.</span></li>
-          <li><span class="k">04</span><span class="v"><b>Translate.</b> Turn what survives into biomarkers and stimulation protocols for real trials.</span></li>
-        </ul>
+      <span class="eyebrow"><span class="l-en">What we work on</span><span class="l-nl">Waar we aan werken</span></span>
+      <div class="aud-gen">
+        <h2 class="l-en">How does a brain network go wrong — and can we help it?</h2>
+        <p class="l-en">Your brain works because billions of nerve cells keep up a shared rhythm. In diseases like Alzheimer's, that teamwork slowly breaks down. Our research follows four steps: measuring, analysing, simulating and stimulating. Click a step for a short visual explanation.</p>
+        <h2 class="l-nl">Hoe raakt een hersennetwerk ontregeld — en kunnen we helpen?</h2>
+        <p class="l-nl">Je hersenen werken doordat miljarden zenuwcellen samen een gedeeld ritme aanhouden. Bij ziektes als alzheimer raakt dat samenspel langzaam verstoord. Ons onderzoek volgt vier stappen: meten, analyseren, simuleren en stimuleren. Klik op een stap voor een korte uitleg in beeld.</p>
       </div>
-      <div class="figure reveal"><canvas id="mini" aria-hidden="true"></canvas></div>
+      <div class="aud-pro">
+        <h2>From measured oscillations to mechanistic models</h2>
+        <p>Four intertwined threads, all circling the same question: what does a failing brain network look like, and where can we intervene? Each card opens a schematic illustration.</p>
+      </div>
+    </div>
+
+    <div class="grid reveal">
+      <!-- 01 MEASURE -->
+      <button type="button" class="card rcard" data-topic="measure">
+        <span class="idx">01</span>
+        <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 23h7l3.5-10 5.5 20 5-25 5 22 3.5-7H43"/></svg>
+        <span class="tag"><span class="aud-gen"><span class="l-en">Measuring</span><span class="l-nl">Meten</span></span><span class="aud-pro">EEG · MEG · OPM</span></span>
+        <span class="ttl"><span class="aud-gen"><span class="l-en">Listening to brain rhythms</span><span class="l-nl">Luisteren naar hersenritmes</span></span><span class="aud-pro">Measure</span></span>
+        <span class="txt">
+          <span class="aud-gen"><span class="l-en">With EEG (sensors on the scalp) and MEG (a scanner that picks up tiny magnetic fields) we record the brain's electrical activity — safely, painlessly and from outside the head.</span><span class="l-nl">Met EEG (sensoren op de hoofdhuid) en MEG (een scanner die minuscule magnetische velden oppikt) meten we de elektrische activiteit van de hersenen — veilig, pijnloos en van buitenaf.</span></span>
+          <span class="aud-pro">High-density EEG and MEG across cohorts and multicentre trials — from conventional cryogenic MEG to wearable OPM-MEG, with atlas-based beamformer source reconstruction.</span>
+        </span>
+        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+      </button>
+
+      <!-- 02 ANALYSE -->
+      <button type="button" class="card rcard" data-topic="analyse">
+        <span class="idx">02</span>
+        <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 13l8.5 9.5M33 10l-8 11M20.5 26l-8 8M25.5 26l8 7M14 12l16-2.5" opacity=".55"/><circle cx="10.5" cy="12.5" r="3.5"/><circle cx="34" cy="9" r="3"/><circle cx="23" cy="24" r="4.5"/><circle cx="10" cy="36" r="3"/><circle cx="36" cy="35" r="3.5"/></svg>
+        <span class="tag"><span class="aud-gen"><span class="l-en">Analysing</span><span class="l-nl">Analyseren</span></span><span class="aud-pro">Connectivity · Biomarkers</span></span>
+        <span class="ttl"><span class="aud-gen"><span class="l-en">Finding the patterns</span><span class="l-nl">Patronen ontdekken</span></span><span class="aud-pro">Analyse</span></span>
+        <span class="txt">
+          <span class="aud-gen"><span class="l-en">From the recordings we work out which brain areas keep pace with each other, and how that network changes with disease and age. Reliable patterns can help recognise disease and show whether a treatment works.</span><span class="l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen, en hoe dat netwerk verandert bij ziekte en ouder worden. Betrouwbare patronen kunnen helpen ziekte te herkennen en te laten zien of een behandeling werkt.</span></span>
+          <span class="aud-pro">Functional connectivity and graph-theoretic analysis of large-scale networks across disease and lifespan, and the development and validation of robust EEG/MEG biomarkers for diagnosis, monitoring and trial endpoints.</span>
+        </span>
+        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+      </button>
+
+      <!-- 03 SIMULATE -->
+      <button type="button" class="card rcard" data-topic="simulate">
+        <span class="idx">03</span>
+        <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="23" cy="23" r="15" opacity=".25"/><path d="M23 23l9-6"/><circle cx="38" cy="23" r="2.6" fill="currentColor"/><circle cx="33.6" cy="33.6" r="2" fill="currentColor"/><circle cx="23" cy="38" r="2.6" fill="currentColor"/><circle cx="12.4" cy="33.6" r="2" fill="currentColor"/><circle cx="8" cy="23" r="2.6" fill="currentColor"/><circle cx="12.4" cy="12.4" r="2" fill="currentColor"/><circle cx="23" cy="8" r="2.6" fill="currentColor"/><circle cx="33.6" cy="12.4" r="2" fill="currentColor"/></svg>
+        <span class="tag"><span class="aud-gen"><span class="l-en">Simulating</span><span class="l-nl">Simuleren</span></span><span class="aud-pro">Neural mass · E/I · Virtual brain</span></span>
+        <span class="ttl"><span class="aud-gen"><span class="l-en">A brain in the computer</span><span class="l-nl">Een brein in de computer</span></span><span class="aud-pro">Simulate</span></span>
+        <span class="txt">
+          <span class="aud-gen"><span class="l-en">We build computer models in which brain areas behave like rhythms that influence each other. In the model we can test what goes wrong in a disease — and try out treatments virtually first.</span><span class="l-nl">We bouwen computermodellen waarin hersengebieden zich gedragen als ritmes die elkaar beïnvloeden. In het model testen we wat er bij een ziekte misgaat — en proberen we behandelingen eerst virtueel uit.</span></span>
+          <span class="aud-pro">Whole-brain neural mass and coupled-oscillator models with excitation–inhibition balance as a core axis — simulating how pathology and activity spread over the connectome, up to virtual epilepsy surgery.</span>
+        </span>
+        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+      </button>
+
+      <!-- 04 STIMULATE -->
+      <button type="button" class="card rcard" data-topic="stimulate">
+        <span class="idx">04</span>
+        <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="9" r="5"/><circle cx="29" cy="9" r="5"/><path d="M13 20a14 10 0 0 0 20 0M9 26.5a19 13 0 0 0 28 0" opacity=".6"/><path d="M8 43a15 13 0 0 1 30 0"/></svg>
+        <span class="tag"><span class="aud-gen"><span class="l-en">Stimulating</span><span class="l-nl">Stimuleren</span></span><span class="aud-pro">tACS · TMS</span></span>
+        <span class="ttl"><span class="aud-gen"><span class="l-en">Gently nudging the brain</span><span class="l-nl">Het brein een zetje geven</span></span><span class="aud-pro">Stimulate</span></span>
+        <span class="txt">
+          <span class="aud-gen"><span class="l-en">With weak electrical currents (tACS) or magnetic pulses (TMS), applied from outside the head, we try to steer disrupted brain activity back towards a healthier rhythm.</span><span class="l-nl">Met zwakke stroompjes (tACS) of magnetische pulsjes (TMS) van buitenaf proberen we verstoorde hersenactiviteit terug te sturen naar een gezonder ritme.</span></span>
+          <span class="aud-pro">Personalised, increasingly closed-loop tACS and TMS protocols that test model predictions and aim to nudge disrupted network activity back toward healthier regimes.</span>
+        </span>
+        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+      </button>
     </div>
   </div>
 </section>
-
-<!-- ============ PEOPLE ============ -->
-<div id="people-container"></div>
 
 <!-- ============ PROJECTS ============ -->
 <section class="band" id="projects" style="background:var(--abyss)">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Active work</span>
-      <h2>Projects &amp; trials</h2>
-      <p>New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials.</p>
+      <span class="eyebrow"><span class="l-en">Active work</span><span class="l-nl">Lopend werk</span></span>
+      <h2><span class="l-en">Projects &amp; trials</span><span class="l-nl">Projecten &amp; studies</span></h2>
+      <p class="aud-gen l-en">What we're working on right now: a new kind of brain scanner, studies with patients, and brain measurements for large medicine studies.</p>
+      <p class="aud-gen l-nl">Waar we nu aan werken: een nieuw soort hersenscanner, studies met patiënten en hersenmetingen voor grote geneesmiddelenstudies.</p>
+      <p class="aud-pro">New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials.</p>
     </div>
     <div class="projects reveal">
       <div class="project">
-        <div class="acr">OPM-MEG<span>with Cerca</span></div>
-        <p>Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
-        <div class="yrs">Ongoing</div>
+        <div class="acr">OPM-MEG<span><span class="l-en">with Cerca</span><span class="l-nl">met Cerca</span></span></div>
+        <p class="aud-gen l-en">A new kind of brain scanner: a lightweight helmet instead of a large, fixed machine. It fits every head size, lets people move, and can pick up activity from deeper parts of the brain. Developed together with Cerca Magnetics, led by Arjan Hillebrand.</p>
+        <p class="aud-gen l-nl">Een nieuw soort hersenscanner: een lichte helm in plaats van een groot, vast apparaat. Hij past op elk hoofd, je mag erin bewegen en hij kan activiteit uit diepere delen van de hersenen oppikken. Ontwikkeld samen met Cerca Magnetics, onder leiding van Arjan Hillebrand.</p>
+        <p class="aud-pro">Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
+        <div class="yrs"><span class="l-en">Ongoing</span><span class="l-nl">Lopend</span></div>
       </div>
-      <div class="project" id="tmsla" style="scroll-margin-top:100px">
-        <div class="acr">TMSLA<span>RCT · recruiting</span></div>
-        <p>A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease — an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="https://www.tmsla.nl/" target="_blank" rel="noopener" style="color:var(--tide)">tmsla.nl</a></p>
-        <div class="yrs">Recruiting</div>
+      <div class="project" id="tmsla">
+        <div class="acr">TMSLA<span><span class="l-en">RCT · recruiting</span><span class="l-nl">RCT · werving loopt</span></span></div>
+        <p class="aud-gen l-en">Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href="#participate" style="color:var(--tide)">Want to take part? →</a></p>
+        <p class="aud-gen l-nl">Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href="#participate" style="color:var(--tide)">Wilt u meedoen? →</a></p>
+        <p class="aud-pro">A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease — an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="#participate" style="color:var(--tide)">Refer a patient →</a></p>
+        <div class="yrs"><span class="l-en">Recruiting</span><span class="l-nl">Werving</span></div>
       </div>
-      <div class="project" id="elektra" style="scroll-margin-top:100px">
+      <div class="project" id="elektra">
         <div class="acr">ELEKTRA<span>ZonMw</span></div>
-        <p>Personalised, adaptive home-based transcranial alternating current stimulation — moving tACS out of the lab and into a closed-loop protocol patients can run themselves.</p>
+        <p class="aud-gen l-en">Brain stimulation at home: a personal treatment with weak electrical currents that adapts to the user's own brain activity, and that patients can apply themselves.</p>
+        <p class="aud-gen l-nl">Hersenstimulatie thuis: een persoonlijke behandeling met zwakke stroompjes die zich aanpast aan de eigen hersenactiviteit, en die patiënten zelf kunnen toepassen.</p>
+        <p class="aud-pro">Personalised, adaptive home-based transcranial alternating current stimulation — moving tACS out of the lab and into a closed-loop protocol patients can run themselves.</p>
         <div class="yrs">2026 – 2029</div>
       </div>
       <div class="project">
-        <div class="acr">EEGlab<span>Trial analysis</span></div>
-        <p>Central, blinded EEG analysis for multicentre pharmacological trials — providing neurophysiological endpoints for industry-sponsored drug studies.</p>
-        <div class="yrs">Ongoing</div>
+        <div class="acr">EEGlab<span><span class="l-en">Trial analysis</span><span class="l-nl">Trial-analyse</span></span></div>
+        <p class="aud-gen l-en">For medicine studies that run in several hospitals at once, we analyse the brain measurements (EEG) centrally — without knowing who received which treatment, so the results stay objective.</p>
+        <p class="aud-gen l-nl">Voor geneesmiddelenstudies die in meerdere ziekenhuizen tegelijk lopen, analyseren we de hersenmetingen (EEG) centraal — zonder te weten wie welke behandeling kreeg, zodat de resultaten objectief blijven.</p>
+        <p class="aud-pro">Central, blinded EEG analysis for multicentre pharmacological trials — providing neurophysiological endpoints for industry-sponsored drug studies.</p>
+        <div class="yrs"><span class="l-en">Ongoing</span><span class="l-nl">Lopend</span></div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ============ PEOPLE ============ -->
+<!-- Loaded from people.html (see the script at the end of this file). -->
+<div id="people-container"></div>
+
 <!-- ============ PUBLICATIONS ============ -->
-<section class="band" id="publications">
+<section class="band" id="publications" style="background:var(--abyss)">
   <div class="wrap">
+    <!-- Loaded from publications.html and publications.json by publications.js. -->
     <div id="publications-container"></div>
 
     <div class="reveal" style="margin-top:70px;padding-top:50px;border-top:1px solid var(--line)">
-      <span class="eyebrow">Support</span>
-      <h3 style="font-size:1.35rem;margin:14px 0 6px">Funding &amp; collaboration</h3>
-      <p style="color:var(--mute);max-width:620px;margin:0">Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.</p>
+      <span class="eyebrow"><span class="l-en">Support</span><span class="l-nl">Steun</span></span>
+      <h3 style="font-size:1.35rem;margin:14px 0 6px"><span class="l-en">Funding &amp; collaboration</span><span class="l-nl">Financiering &amp; samenwerking</span></h3>
+      <p class="l-en" style="color:var(--mute);max-width:620px;margin:0">Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.</p>
+      <p class="l-nl" style="color:var(--mute);max-width:620px;margin:0">Ons werk wordt gesteund door publieke onderzoeksfinanciers. Daarnaast doet het EEGlab centrale, geblindeerde EEG-analyses voor klinische studies van bedrijven.</p>
       <div class="funders">
         <span>ZonMw</span><span>NWO</span><span>Alzheimer Nederland</span><span>Stichting VUmc funds</span>
         <span>Hersenstichting</span><span>Health~Holland</span><span>Collectebussenfonds</span><span>Amsterdam Neuroscience</span>
@@ -402,67 +689,236 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
   </div>
 </section>
 
+<!-- ============ PARTICIPATE ============ -->
+<section class="band" id="participate">
+  <div class="wrap">
+    <div class="aud-gen">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="l-en">Take part in research</span><span class="l-nl">Meedoen aan onderzoek</span></span>
+      <h2>Deelnemen aan onderzoek</h2>
+      <p class="l-en">Our studies depend on the people who take part. Information for participants is in Dutch, as our studies run at Amsterdam UMC.</p>
+      <p class="l-nl">Ons onderzoek kan niet zonder de mensen die meedoen. Hieronder vindt u de studie waarvoor we nu deelnemers zoeken.</p>
+    </div>
+
+    <div class="trial reveal" lang="nl">
+      <div class="trial-main">
+        <span class="trial-status"><span class="dot"></span>Werving loopt</span>
+        <h3>TMSLA — kan magnetische hersenstimulatie de ziekte van Alzheimer afremmen?</h3>
+        <p>In deze studie onderzoeken we of herhaalde transcraniële magnetische stimulatie (TMS) achteruitgang van het geheugen en denken kan vertragen bij mensen in een vroege fase van de ziekte van Alzheimer. TMS is een niet-invasieve behandeling: een spoel tegen het hoofd geeft korte magnetische pulsjes af. De helft van de deelnemers krijgt een nepbehandeling (placebo), zodat we het effect eerlijk kunnen vergelijken.</p>
+
+        <div class="trial-cols">
+          <div>
+            <h4>Wie kan meedoen?</h4>
+            <ul>
+              <li>Vroege fase van de ziekte van Alzheimer</li>
+              <li>Tussen 50 en 85 jaar oud</li>
+              <li>Met een mantelzorger die betrokken is</li>
+              <li>Geen actieve epilepsie</li>
+              <li>Geen andere redenen waarom TMS of de metingen niet mogelijk zijn</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Wat houdt het in?</h4>
+            <ul>
+              <li>24 weken behandeling: 2 weken dagelijks (ma–vr), daarna 22 weken één keer per week</li>
+              <li>Ongeveer 45 minuten per sessie</li>
+              <li>Bij het Alzheimercentrum Amsterdam, Amsterdam UMC</li>
+              <li>Behandeling en extra onderzoeken zijn kosteloos; reis- en parkeerkosten worden vergoed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="trial-side">
+        <h4>Interesse?</h4>
+        <p>Op de studiewebsite vindt u alle informatie en kunt u zich aanmelden. Twijfelt u of u in aanmerking komt? Neem gerust contact op.</p>
+        <a class="btn btn-primary" href="https://www.tmsla.nl/aanmelden.html" target="_blank" rel="noopener">Aanmelden →</a>
+        <a class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener">Meer over de studie</a>
+        <div class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
+      </div>
+    </div>
+
+    <p class="note reveal" lang="nl">Deelname is altijd vrijwillig en u kunt op elk moment stoppen, zonder opgave van reden. Voor vragen over andere studies of over ons onderzoek kunt u <a href="#contact" style="color:var(--tide)">contact met ons opnemen</a>.</p>
+    </div>
+
+    <div class="aud-pro">
+      <div class="sec-head reveal">
+        <span class="eyebrow">For clinicians</span>
+        <h2>Refer a patient to TMSLA</h2>
+        <p>We are recruiting patients with early Alzheimer's disease for TMSLA, a randomised, sham-controlled trial of repetitive TMS at Amsterdam UMC. If you see a patient who may be eligible, we welcome your referral.</p>
+      </div>
+
+      <div class="trial reveal">
+        <div class="trial-main">
+          <span class="trial-status"><span class="dot"></span>Recruiting</span>
+          <h3>TMSLA — repetitive TMS in early Alzheimer's disease</h3>
+          <p>Single-centre, randomised, sham-controlled trial testing whether rTMS can slow cognitive decline in early Alzheimer's disease — an independent replication of the precuneus stimulation result. Primary outcome: change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures.</p>
+          <div class="trial-cols">
+            <div>
+              <h4>Eligibility (summary)</h4>
+              <ul>
+                <li>Early-stage Alzheimer's disease</li>
+                <li>Aged 50–85</li>
+                <li>An involved study partner or caregiver</li>
+                <li>No active epilepsy</li>
+                <li>No contraindications for TMS or the study measurements</li>
+              </ul>
+            </div>
+            <div>
+              <h4>What it involves for the patient</h4>
+              <ul>
+                <li>24 weeks of treatment: daily (Mon–Fri) for 2 weeks, then weekly for 22 weeks</li>
+                <li>About 45 minutes per session</li>
+                <li>At the Alzheimer Center Amsterdam, Amsterdam UMC</li>
+                <li>Treatment and additional assessments free of charge; travel and parking costs reimbursed</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="trial-side">
+          <h4>Refer or ask about eligibility</h4>
+          <p>Email the study team to discuss a potential participant. Patients can also register themselves via the study website (in Dutch).</p>
+          <a class="btn btn-primary" href="mailto:tmsla@amsterdamumc.nl?subject=TMSLA%20referral">Email the study team →</a>
+          <a class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener">Patient information (Dutch)</a>
+          <div class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
+        </div>
+      </div>
+      <p class="note reveal">The criteria above are a summary; the study team assesses full eligibility. Please do not include identifiable patient information in a first email.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACT ============ -->
-<section class="band contact" id="contact" style="background:linear-gradient(180deg,var(--abyss),var(--void))">
+<section class="band contact" id="contact" style="background:linear-gradient(180deg,var(--void),var(--abyss))">
   <div class="wrap">
     <div class="contact-grid">
       <div class="reveal">
-        <span class="eyebrow">Get in touch</span>
-        <h2>Interested in collaborating, or in joining the lab?</h2>
-        <p class="lede">We welcome collaborations across neurophysiology, computational modeling and trials, and are happy to hear from prospective students and postdocs.</p>
-        <a class="btn btn-primary" href="mailto:w.dehaan@amsterdamumc.nl">Email the lab →</a>
+        <span class="eyebrow"><span class="l-en">Get in touch</span><span class="l-nl">Contact</span></span>
+        <div class="aud-gen">
+          <h2 class="l-en">Questions about our research?</h2>
+          <p class="lede l-en">Whether you're a patient, a carer, a student or simply curious — we're happy to hear from you.</p>
+          <h2 class="l-nl">Vragen over ons onderzoek?</h2>
+          <p class="lede l-nl">Of u nu patiënt, mantelzorger, student of gewoon nieuwsgierig bent — we horen graag van u.</p>
+        </div>
+        <div class="aud-pro">
+          <h2>Interested in collaborating, or in joining the lab?</h2>
+          <p class="lede">We welcome collaborations across neurophysiology, computational modeling and trials, and are happy to hear from prospective students and postdocs.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:w.dehaan@amsterdamumc.nl"><span class="l-en">Email the lab →</span><span class="l-nl">Mail het lab →</span></a>
       </div>
       <div class="contact-info reveal">
-        <div><span class="lbl">Group</span> Alzheimer Center Amsterdam</div>
-        <div><span class="lbl">Dept.</span> Neurology · Clinical Neurophysiology &amp; MEG Center</div>
-        <div><span class="lbl">Institute</span> Amsterdam UMC, location VUmc</div>
-        <div><span class="lbl">Address</span> De Boelelaan 1118, 1081 HZ Amsterdam</div>
-        <div><span class="lbl">Email</span> <a href="mailto:w.dehaan@amsterdamumc.nl">w.dehaan@amsterdamumc.nl</a></div>
+        <div><span class="lbl"><span class="l-en">Group</span><span class="l-nl">Groep</span></span> Dynamic Brain Lab</div>
+        <div><span class="lbl"><span class="l-en">Dept.</span><span class="l-nl">Afdeling</span></span> <span class="l-en">Neurology · Clinical Neurophysiology &amp; MEG Center</span><span class="l-nl">Neurologie · Klinische Neurofysiologie &amp; MEG Centrum</span></div>
+        <div><span class="lbl"><span class="l-en">Institute</span><span class="l-nl">Instituut</span></span> <span class="l-en">Amsterdam UMC, location VUmc</span><span class="l-nl">Amsterdam UMC, locatie VUmc</span></div>
+        <div><span class="lbl"><span class="l-en">Address</span><span class="l-nl">Adres</span></span> De Boelelaan 1118, 1081 HZ Amsterdam</div>
+        <div><span class="lbl">E-mail</span> <a href="mailto:w.dehaan@amsterdamumc.nl">w.dehaan@amsterdamumc.nl</a></div>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap footer-row">
     <span>© <span id="yr"></span> The Dynamic Brain Lab · Amsterdam UMC</span>
     <div class="links">
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#people">People</a>
-      <a href="#publications">Publications</a>
+      <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
+      <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
+      <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
+      <a href="#people"><span class="l-en">People</span><span class="l-nl">Team</span></a>
+      <a href="#publications"><span class="l-en">Publications</span><span class="l-nl">Publicaties</span></a>
+      <a href="#participate"><span class="aud-gen"><span class="l-en">Participate</span><span class="l-nl">Meedoen</span></span><span class="aud-pro">Refer a patient</span></a>
       <a href="#contact">Contact</a>
     </div>
   </div>
 </footer>
 
-<script>
-// Load the team section from its own HTML file.
-const peopleContainer = document.getElementById('people-container');
-fetch('people.html')
-  .then(response => {
-    if (!response.ok) throw new Error('Could not load people.html');
-    return response.text();
-  })
-  .then(html => {
-    peopleContainer.innerHTML = html;
-    // Reveal dynamically loaded content, even if the animation script fails.
-    peopleContainer.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-    if (location.hash === '#people') {
-      document.getElementById('people')?.scrollIntoView();
-    }
-  })
-  .catch(error => {
-    console.error(error);
-    peopleContainer.innerHTML = '<section class="band" id="people"><div class="wrap"><h2>People</h2><p>The team section is temporarily unavailable.</p></div></section>';
-  });
-</script>
+<!-- ============ ILLUSTRATION POP-OUT ============ -->
+<dialog class="viz" id="viz">
+  <div class="viz-box">
+    <button type="button" class="viz-close" id="vizClose" aria-label="Sluiten / Close">×</button>
+
+    <!-- 01 MEASURE -->
+    <div class="viz-topic" data-topic="measure">
+      <span class="eyebrow">01 · <span class="aud-gen"><span class="l-en">Measuring</span><span class="l-nl">Meten</span></span><span class="aud-pro">Measure</span></span>
+      <h3><span class="aud-gen"><span class="l-en">Listening to brain rhythms</span><span class="l-nl">Luisteren naar hersenritmes</span></span><span class="aud-pro">EEG and MEG acquisition</span></h3>
+      <div class="viz-stage"><canvas role="img" aria-label="EEG / MEG"></canvas></div>
+      <div class="viz-ctrl">
+        <div class="seg" role="group" aria-label="EEG / MEG">
+          <button type="button" data-set="eeg" aria-pressed="true">EEG</button>
+          <button type="button" data-set="meg" aria-pressed="false">MEG</button>
+        </div>
+        <span class="readout" data-ro></span>
+      </div>
+      <p class="viz-cap aud-gen l-en">Brain cells communicate with tiny electrical signals. Together, millions of them produce rhythms — <b>brain waves</b> — that we can pick up from outside the head. <b>EEG</b> uses sensors on the scalp; <b>MEG</b> measures the magnetic fields that those currents create, with sensors in a helmet. Each sensor picks up its own signal. Both methods are safe and painless.</p>
+      <p class="viz-cap aud-gen l-nl">Hersencellen communiceren met kleine elektrische signaaltjes. Samen maken miljoenen cellen ritmes — <b>hersengolven</b> — die we van buitenaf kunnen oppikken. <b>EEG</b> gebruikt sensoren op de hoofdhuid; <b>MEG</b> meet met sensoren in een helm de magnetische velden die deze stroompjes opwekken. Elke sensor vangt zijn eigen signaal op. Beide methoden zijn veilig en pijnloos.</p>
+      <p class="viz-cap aud-pro">Scalp EEG (electrodes) versus MEG (sensor array in a helmet; with OPM sensors the array can sit directly on the scalp). Each channel records a mixture of underlying source activity; the traces shown are synthetic.</p>
+    </div>
+
+    <!-- 02 ANALYSE -->
+    <div class="viz-topic" data-topic="analyse">
+      <span class="eyebrow">02 · <span class="aud-gen"><span class="l-en">Analysing</span><span class="l-nl">Analyseren</span></span><span class="aud-pro">Analyse</span></span>
+      <h3><span class="aud-gen"><span class="l-en">Finding the patterns</span><span class="l-nl">Patronen ontdekken</span></span><span class="aud-pro">Functional networks and hub vulnerability</span></h3>
+      <div class="viz-stage"><canvas role="img" aria-label="Brain network"></canvas></div>
+      <div class="viz-ctrl">
+        <div class="seg" role="group" aria-label="Healthy / Alzheimer">
+          <button type="button" data-set="healthy" aria-pressed="true"><span class="aud-gen"><span class="l-en">Healthy</span><span class="l-nl">Gezond</span></span><span class="aud-pro">Control</span></button>
+          <button type="button" data-set="ad" aria-pressed="false" class="warn"><span class="aud-gen"><span class="l-en">With Alzheimer's</span><span class="l-nl">Bij alzheimer</span></span><span class="aud-pro">AD (schematic)</span></button>
+        </div>
+        <span class="readout" data-ro></span>
+      </div>
+      <p class="viz-cap aud-gen l-en">From the recordings we work out which brain areas keep pace with each other. Each dot is a brain area, each line a working connection: <b>the thicker the line, the stronger the teamwork</b>. The large dots are busy junctions, called <b>hubs</b>. Switch to Alzheimer's: connections weaken, and the hubs are hit hardest.</p>
+      <p class="viz-cap aud-gen l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen. Elke stip is een hersengebied, elke lijn een werkende verbinding: <b>hoe dikker de lijn, hoe sterker de samenwerking</b>. De grote stippen zijn drukke knooppunten, <b>hubs</b> genoemd. Schakel naar alzheimer: de verbindingen worden zwakker, en vooral de hubs worden geraakt.</p>
+      <p class="viz-cap aud-pro">Nodes are cortical regions, edge width encodes functional connectivity strength, node size encodes strength (weighted degree). The AD state illustrates preferential loss of hub connectivity, in line with activity-dependent degeneration models. Schematic topology, not data.</p>
+    </div>
+
+    <!-- 03 SIMULATE -->
+    <div class="viz-topic" data-topic="simulate">
+      <span class="eyebrow">03 · <span class="aud-gen"><span class="l-en">Simulating</span><span class="l-nl">Simuleren</span></span><span class="aud-pro">Simulate</span></span>
+      <h3><span class="aud-gen"><span class="l-en">A brain in the computer</span><span class="l-nl">Een brein in de computer</span></span><span class="aud-pro">Coupled oscillators and emergent synchrony</span></h3>
+      <div class="viz-stage"><canvas role="img" aria-label="Coupled oscillators"></canvas></div>
+      <div class="viz-ctrl">
+        <label class="rng"><span class="aud-gen"><span class="l-en">Interaction between areas</span><span class="l-nl">Samenwerking tussen gebieden</span></span><span class="aud-pro">Global coupling K</span>
+          <input type="range" min="0" max="4" step="0.05" value="0.5" data-k />
+        </label>
+        <span class="readout" data-ro></span>
+      </div>
+      <p class="viz-cap aud-gen l-en">In our computer model, every brain area is a rhythm — a dot that lights up and fades — that influences the others. <b>Move the slider.</b> With little interaction, every area keeps its own beat and the total signal stays small and messy. With more interaction the areas fall into step, and a clear shared rhythm appears, just like in real recordings. In the model we can test what goes wrong in disease, and what might help.</p>
+      <p class="viz-cap aud-gen l-nl">In ons computermodel is elk hersengebied een ritme — een stip die oplicht en dooft — dat de andere beïnvloedt. <b>Verschuif de schuifbalk.</b> Bij weinig samenwerking houdt elk gebied zijn eigen tempo en blijft het totaalsignaal klein en rommelig. Bij meer samenwerking gaan de gebieden in de maat lopen en ontstaat een duidelijk gezamenlijk ritme, net als in echte metingen. In het model testen we wat er bij ziekte misgaat, en wat zou kunnen helpen.</p>
+      <p class="viz-cap aud-pro">Kuramoto network of N = 22 phase oscillators with Gaussian-distributed natural frequencies and all-to-all coupling K. Above a critical coupling the population synchronises; the arrow shows the complex order parameter r·e<sup>iψ</sup>, the trace the resulting mean-field signal. Our neural mass models are far richer, but the same principle — macroscopic rhythms emerging from interacting local dynamics — underlies them.</p>
+    </div>
+
+    <!-- 04 STIMULATE -->
+    <div class="viz-topic" data-topic="stimulate">
+      <span class="eyebrow">04 · <span class="aud-gen"><span class="l-en">Stimulating</span><span class="l-nl">Stimuleren</span></span><span class="aud-pro">Stimulate</span></span>
+      <h3><span class="aud-gen"><span class="l-en">Gently nudging the brain</span><span class="l-nl">Het brein een zetje geven</span></span><span class="aud-pro">Entrainment by periodic stimulation</span></h3>
+      <div class="viz-stage"><canvas role="img" aria-label="Stimulation"></canvas></div>
+      <div class="viz-ctrl">
+        <button type="button" class="btn-sm" data-stim></button>
+        <span class="readout" data-ro></span>
+      </div>
+      <p class="viz-cap aud-gen l-en">In some diseases the brain's rhythm becomes slower and less regular. With a gentle, rhythmic stimulus from outside the head — weak currents (tACS) or magnetic pulses (TMS) — we try to nudge it toward a healthier beat. <b>Press start</b> and watch the brain rhythm gradually follow along; stop, and it slowly drifts back. Whether, and how well, this helps patients is exactly what we are studying.</p>
+      <p class="viz-cap aud-gen l-nl">Bij sommige ziektes wordt het ritme van de hersenen trager en onregelmatiger. Met een zachte, ritmische prikkel van buitenaf — zwakke stroompjes (tACS) of magnetische pulsjes (TMS) — proberen we het een zetje te geven richting een gezonder ritme. <b>Druk op start</b> en zie hoe het hersenritme langzaam meegaat; stop, en het zakt weer terug. Of, en hoe goed, dit patiënten helpt, is precies wat we onderzoeken.</p>
+      <p class="viz-cap aud-pro">Schematic entrainment: a periodic drive pulls a slowed, irregular endogenous rhythm toward the drive frequency once the effective coupling exceeds the frequency mismatch (phase locking inside the Arnold tongue), and the effect decays after the drive stops. Illustrative only — not a model of a specific tACS or rTMS protocol.</p>
+    </div>
+
+    <div class="viz-foot">
+      <button type="button" class="viz-nav" data-step="-1"><span class="l-en">← Previous</span><span class="l-nl">← Vorige</span></button>
+      <span class="fine"><span class="aud-gen"><span class="l-en">Simplified illustration — not real measurement data.</span><span class="l-nl">Vereenvoudigde illustratie — geen echte meetgegevens.</span></span><span class="aud-pro">Schematic illustration — synthetic signals.</span></span>
+      <button type="button" class="viz-nav" data-step="1"><span class="l-en">Next →</span><span class="l-nl">Volgende →</span></button>
+    </div>
+  </div>
+</dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-/* ------------------------------------------------------------------
-   2D simplex noise (public-domain algorithm, Stefan Gustavson)
------------------------------------------------------------------- */
+/* ==================================================================
+   1. Decorative 3D wave field (hero).
+      If three.js fails to load, the rest of the page still works.
+================================================================== */
+if(window.THREE){
+/* 2D simplex noise (public-domain algorithm, Stefan Gustavson) */
 class Simplex{
   constructor(r=Math.random){
     this.perm=new Uint8Array(512);this.pm=new Uint8Array(512);
@@ -487,120 +943,143 @@ class Simplex{
 }
 Simplex.g=new Float32Array([1,1,0,-1,1,0,1,-1,0,-1,-1,0,1,0,1,-1,0,1,1,0,-1,-1,0,-1,0,1,1,0,-1,1,0,1,-1,0,-1,-1]);
 
-const REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* colour ramp: trough(dark teal) -> mid(teal) -> crest(violet) */
+const REDUCE_3D = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const C_LOW=new THREE.Color('#0a2233'), C_MID=new THREE.Color('#2DD4BF'), C_HI=new THREE.Color('#7C6BFF');
-function ramp(t,out){ // t in 0..1
-  if(t<0.5){out.copy(C_LOW).lerp(C_MID,t*2);}
-  else{out.copy(C_MID).lerp(C_HI,(t-0.5)*2);}
-}
+function ramp(t,out){ if(t<0.5){out.copy(C_LOW).lerp(C_MID,t*2);} else{out.copy(C_MID).lerp(C_HI,(t-0.5)*2);} }
 
-/* ------------------------------------------------------------------
-   Reusable low-poly wave field
------------------------------------------------------------------- */
 function makeWave(canvas,opts){
-  const o=Object.assign({seg:64,size:60,amp:2.6,speed:.18,camY:9,camZ:15,tilt:0,parallax:true,freq:.055},opts);
+  const o=Object.assign({seg:64,size:60,amp:2.6,speed:.18,camY:9,camZ:15,parallax:true,freq:.055,light:1},opts);
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
   renderer.setPixelRatio(Math.min(devicePixelRatio,2));
   const scene=new THREE.Scene();
   scene.fog=new THREE.FogExp2(0x070B16,0.032);
-
   const cam=new THREE.PerspectiveCamera(55,1,.1,200);
-  cam.position.set(0,o.camY,o.camZ);
-  cam.lookAt(0,-1,0);
+  cam.position.set(0,o.camY,o.camZ); cam.lookAt(0,-1,0);
 
-  const noise=new Simplex(()=>0.42); // fixed seed -> reproducible field
-  let seg=o.seg;
-  const geo=new THREE.PlaneGeometry(o.size,o.size,seg,seg);
+  const noise=new Simplex(()=>0.42);
+  const geo=new THREE.PlaneGeometry(o.size,o.size,o.seg,o.seg);
   geo.rotateX(-Math.PI/2);
   const pos=geo.attributes.position, cnt=pos.count;
   const bx=new Float32Array(cnt), bz=new Float32Array(cnt);
   for(let i=0;i<cnt;i++){bx[i]=pos.getX(i);bz[i]=pos.getZ(i);}
   const colors=new Float32Array(cnt*3);
   geo.setAttribute('color',new THREE.BufferAttribute(colors,3));
-
-  const mat=new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.62,metalness:.12});
-  const mesh=new THREE.Mesh(geo,mat);
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.62,metalness:.12}));
   scene.add(mesh);
-
-  // faint wireframe to emphasise the facets
-  const wire=new THREE.LineSegments(new THREE.WireframeGeometry(geo),
-    new THREE.LineBasicMaterial({color:0x2DD4BF,transparent:true,opacity:.06}));
+  const wire=new THREE.LineSegments(new THREE.WireframeGeometry(geo),new THREE.LineBasicMaterial({color:0x2DD4BF,transparent:true,opacity:.045}));
   mesh.add(wire);
-
-  scene.add(new THREE.AmbientLight(0x4a5578,0.9));
-  const d1=new THREE.DirectionalLight(0xffffff,1.15);d1.position.set(-8,12,6);scene.add(d1);
-  const d2=new THREE.DirectionalLight(0x7C6BFF,0.5);d2.position.set(10,6,-8);scene.add(d2);
+  scene.add(new THREE.AmbientLight(0x4a5578,o.light*0.9));
+  const d1=new THREE.DirectionalLight(0xffffff,o.light*1.15);d1.position.set(-8,12,6);scene.add(d1);
+  const d2=new THREE.DirectionalLight(0x7C6BFF,o.light*0.5);d2.position.set(10,6,-8);scene.add(d2);
 
   const tmp=new THREE.Color();
   function field(t){
     const amp=o.amp, f=o.freq;
     for(let i=0;i<cnt;i++){
       const x=bx[i], z=bz[i];
-      let h=noise.n2(x*f+t, z*f)*1.0;
+      let h=noise.n2(x*f+t, z*f);
       h+=noise.n2(x*f*2.1-t*0.6, z*f*2.1+t*0.3)*0.4;
-      h*=amp;
-      pos.setY(i,h);
-      const n=Math.min(1,Math.max(0,(h/amp+1.3)/2.6));
-      ramp(n,tmp);
+      h*=amp; pos.setY(i,h);
+      ramp(Math.min(1,Math.max(0,(h/amp+1.3)/2.6)),tmp);
       colors[i*3]=tmp.r;colors[i*3+1]=tmp.g;colors[i*3+2]=tmp.b;
     }
-    pos.needsUpdate=true;
-    geo.attributes.color.needsUpdate=true;
-    geo.computeVertexNormals();
-    wire.geometry.dispose();
-    wire.geometry=new THREE.WireframeGeometry(geo);
+    pos.needsUpdate=true; geo.attributes.color.needsUpdate=true; geo.computeVertexNormals();
+    wire.geometry.dispose(); wire.geometry=new THREE.WireframeGeometry(geo);
   }
-
   let px=0,py=0,tx=0,ty=0;
-  if(o.parallax){
-    window.addEventListener('pointermove',e=>{
-      tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5);
-    },{passive:true});
-  }
-
+  if(o.parallax){ window.addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5);},{passive:true}); }
   function resize(){
     const w=canvas.clientWidth,h=canvas.clientHeight;
-    if(canvas.width!==w*devicePixelRatio||canvas.height!==h*devicePixelRatio){
-      renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
-    }
+    if(canvas.width!==w*devicePixelRatio||canvas.height!==h*devicePixelRatio){renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
   }
-
   const start=performance.now();
   function frame(now){
-    resize();
-    const t=REDUCE?0:(now-start)/1000*o.speed;
-    field(t);
-    if(o.parallax){
-      px+=(tx-px)*.04;py+=(ty-py)*.04;
-      cam.position.x=px*6;cam.position.y=o.camY-py*3;
-      cam.lookAt(0,-1,0);
-    }
+    resize(); field(REDUCE_3D?0:(now-start)/1000*o.speed);
+    if(o.parallax){px+=(tx-px)*.04;py+=(ty-py)*.04;cam.position.x=px*6;cam.position.y=o.camY-py*3;cam.lookAt(0,-1,0);}
     renderer.render(scene,cam);
-    if(!REDUCE) requestAnimationFrame(frame);
+    if(!REDUCE_3D) requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return {resize};
+}
+makeWave(document.getElementById('wave'),{seg: innerWidth<640?40:70, amp:2.7, camY:9, camZ:15, light:.62});
 }
 
-/* hero wave */
-makeWave(document.getElementById('wave'),{seg: innerWidth<640?40:70, amp:2.7, camY:9, camZ:15});
-/* small accent wave in the approach figure */
-makeWave(document.getElementById('mini'),{seg:34,size:44,amp:2.2,camY:8,camZ:12,speed:.22,parallax:false});
+/* ==================================================================
+   Translations for content loaded from people.html / publications.html / publications.js.
+   Static texts there use l-en / l-nl / aud-gen / aud-pro classes (handled by CSS);
+   this covers what CSS cannot: generated labels, <option> texts, placeholders, topic names.
+================================================================== */
+window.DBL=(function(){
+  const UI={
+    'pubs.count':{en:'{n} publications',nl:'{n} publicaties'},
+    'pubs.none':{en:'No matching publications.',nl:'Geen publicaties gevonden.'},
+    'pubs.more':{en:'Load more',nl:'Meer laden'},
+    'pubs.view':{en:'View →',nl:'Bekijk →'},
+    'pubs.synced':{en:'Source: Amsterdam UMC Pure · topic labels are automatic',nl:'Bron: Amsterdam UMC Pure · onderwerpen worden automatisch toegekend'},
+    'pubs.unsynced':{en:'Initial catalogue; Pure synchronisation has not yet run.',nl:'Voorlopige lijst; de koppeling met Pure heeft nog niet gedraaid.'},
+    'pubs.allTopics':{en:'All topics',nl:'Alle onderwerpen'},
+    'pubs.allMembers':{en:'All members',nl:'Alle teamleden'},
+    'pubs.allYears':{en:'All years',nl:'Alle jaren'},
+    'pubs.heading':{en:'Publications',nl:'Publicaties'},
+    'pubs.filter':{en:'Filter by topic',nl:'Filter op onderwerp'},
+    'pubs.pure':{en:'Full publication record on Pure ↗',nl:'Volledige publicatielijst op Pure ↗'},
+    'people.unavailable':{en:'The team section is temporarily unavailable.',nl:'Het teamoverzicht is tijdelijk niet beschikbaar.'}
+  };
+  const TOPIC_NL={
+    'Alzheimer’s disease':'Ziekte van Alzheimer','Biomarkers':'Biomarkers','Brain networks':'Hersennetwerken',
+    'Brain stimulation':'Hersenstimulatie','Computational modelling':'Computermodellen','EEG':'EEG',
+    'Electric-field modelling':'Modellering van het elektrisch veld','Epilepsy':'Epilepsie',
+    'Excitation–inhibition':'Excitatie–inhibitie','MEG':'MEG','MEG / EEG':'MEG / EEG',
+    'Multiple sclerosis':'Multiple sclerose','Neural oscillations':'Hersenritmes','Neuroimaging':'Beeldvorming',
+    'OPM-MEG':'OPM-MEG','Other':'Overig','Other neurological disease':'Overige neurologische ziekten',
+    'Parkinson’s disease':'Ziekte van Parkinson','TMS':'TMS','tACS':'tACS','tDCS':'tDCS'
+  };
+  const lang=()=>document.documentElement.dataset.lang==='nl'?'nl':'en';
+  function t(key,vars){ const e=UI[key]; let s=e?(e[lang()]||e.en):key; if(vars) for(const k in vars) s=s.replace('{'+k+'}',vars[k]); return s; }
+  function topic(name){ return lang()==='nl'?(TOPIC_NL[name]||name):name; }
+  function translate(scope){
+    scope=scope||document;
+    scope.querySelectorAll('[data-i18n]').forEach(e=>{ e.textContent=t(e.dataset.i18n); });
+    scope.querySelectorAll('[data-ph-en]').forEach(e=>{ e.placeholder=lang()==='nl'?e.dataset.phNl:e.dataset.phEn; });
+    /* topic filters: in the catalogue and in each profile */
+    scope.querySelectorAll('#pub-topic option, .publication-filter select option').forEach(o=>{
+      if(o.dataset.en===undefined) o.dataset.en=o.value;
+      o.textContent=o.value===''?t('pubs.allTopics'):topic(o.dataset.en);
+    });
+    scope.querySelectorAll('#pub-author option[value=""]').forEach(o=>{ o.textContent=t('pubs.allMembers'); });
+    scope.querySelectorAll('#pub-filter-year option[value=""]').forEach(o=>{ o.textContent=t('pubs.allYears'); });
+  }
+  return {t,topic,translate};
+})();
 
-/* ------------------------------------------------------------------
-   UI behaviour
------------------------------------------------------------------- */
+/* Team section: loaded from people.html */
+(function(){
+  const box=document.getElementById('people-container'); if(!box) return;
+  fetch('people.html')
+    .then(r=>{ if(!r.ok) throw new Error('Could not load people.html'); return r.text(); })
+    .then(html=>{
+      box.innerHTML=html;
+      box.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+      window.DBL.translate(box);
+      if(location.hash==='#people') document.getElementById('people')?.scrollIntoView();
+    })
+    .catch(err=>{
+      console.error(err);
+      box.innerHTML='<section class="band" id="people"><div class="wrap"><h2><span class="l-en">People</span><span class="l-nl">Mensen</span></h2><p data-i18n="people.unavailable"></p></div></section>';
+      window.DBL.translate(box);
+    });
+})();
+
+/* ==================================================================
+   2. Page behaviour: nav, reveal, audience + language switches
+================================================================== */
+const root=document.documentElement, mainEl=document.getElementById('main');
 const nav=document.getElementById('nav');
 addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
 
-document.getElementById('menuBtn').addEventListener('click',()=>{
-  document.getElementById('navlinks').classList.toggle('open');
-});
-document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{
-  document.getElementById('navlinks').classList.remove('open');
-}));
+const menuBtn=document.getElementById('menuBtn'), navlinks=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>{ const o=navlinks.classList.toggle('open'); menuBtn.setAttribute('aria-expanded',String(o)); });
+navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ navlinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }));
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 
@@ -608,6 +1087,359 @@ const io=new IntersectionObserver(es=>{
   es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+function applyView(aud,lang,userAction){
+  const eff=(aud==='pro')?'en':lang;
+  root.setAttribute('data-aud',aud); root.setAttribute('data-ulang',lang); root.setAttribute('data-lang',eff); root.lang=eff;
+  document.querySelectorAll('.aud-switch button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.aud===aud)));
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+  if(userAction){
+    try{localStorage.setItem('dbl-aud',aud);localStorage.setItem('dbl-lang',lang);}catch(e){}
+    try{const u=new URL(location.href);u.searchParams.set('view',aud);if(aud==='gen')u.searchParams.set('lang',lang);else u.searchParams.delete('lang');history.replaceState(null,'',u);}catch(e){}
+    mainEl.classList.remove('swap'); void mainEl.offsetWidth; mainEl.classList.add('swap');
+  }
+  document.querySelectorAll('.reveal:not(.in)').forEach(el=>{
+    const r=el.getBoundingClientRect(); if(r.top<innerHeight&&r.bottom>0) el.classList.add('in');
+  });
+  if(window.VIZUI) VIZUI.relabel();
+  window.DBL.translate(document);
+  document.dispatchEvent(new CustomEvent('dbl:view',{detail:{aud,lang:eff}}));
+}
+document.querySelectorAll('.aud-switch button').forEach(b=>b.addEventListener('click',()=>{
+  if(root.dataset.aud!==b.dataset.aud) applyView(b.dataset.aud, root.dataset.ulang||'en', true);
+}));
+document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>{
+  if(root.dataset.ulang!==b.dataset.lang) applyView(root.dataset.aud||'gen', b.dataset.lang, true);
+}));
+applyView(root.dataset.aud||'gen', root.dataset.ulang||'en', false);
+
+/* ==================================================================
+   3. Research illustrations (canvas 2D, run only while the pop-out is open)
+================================================================== */
+const LBL={
+  measure:{en:'Measuring',nl:'Meten',pro:'Measure'},
+  analyse:{en:'Analysing',nl:'Analyseren',pro:'Analyse'},
+  simulate:{en:'Simulating',nl:'Simuleren',pro:'Simulate'},
+  stimulate:{en:'Stimulating',nl:'Stimuleren',pro:'Stimulate'},
+  me_ro:{en:'{n} sensors · each line is one sensor',nl:'{n} sensoren · elke lijn is één sensor',pro:'{n} channels (synthetic)'},
+  an_ro:{en:'Total connection strength: <b>{p}%</b>',nl:'Totale verbindingssterkte: <b>{p}%</b>',pro:'Mean connectivity: <b>{p}%</b> of control'},
+  an_hub:{en:'hub',nl:'hub',pro:'hub'},
+  sim_sum:{en:'TOTAL SIGNAL — what EEG/MEG would pick up',nl:'TOTAALSIGNAAL — wat EEG/MEG zou meten',pro:'MEAN FIELD  Σ cos θᵢ / N'},
+  sim_ro:{en:'In step: <b>{p}%</b>',nl:'In de maat: <b>{p}%</b>',pro:'Order parameter r = <b>{r}</b>'},
+  st_stim:{en:'STIMULATION',nl:'STIMULATIE',pro:'EXTERNAL DRIVE'},
+  st_brain:{en:'BRAIN RHYTHM',nl:'HERSENRITME',pro:'ENDOGENOUS RHYTHM'},
+  st_ro:{en:'Following the stimulus: <b>{p}%</b>',nl:'Beweegt mee: <b>{p}%</b>',pro:'Phase locking: <b>{p}%</b>'},
+  st_start:{en:'▶ Start stimulation',nl:'▶ Start stimulatie',pro:'▶ Drive on'},
+  st_stop:{en:'■ Stop',nl:'■ Stop',pro:'■ Drive off'}
+};
+function T(k){ const e=LBL[k]; if(!e) return k; if(root.dataset.aud==='pro') return e.pro||e.en; return e[root.dataset.lang]||e.en; }
+
+const INK='rgba(232,236,246,', MUTE='rgba(138,147,173,';
+function col(t,a){ t=Math.max(0,Math.min(1,t)); return `rgba(${Math.round(45+79*t)},${Math.round(212-105*t)},${Math.round(191+64*t)},${a})`; }
+function mix(c1,c2,t,a){ return `rgba(${Math.round(c1[0]+(c2[0]-c1[0])*t)},${Math.round(c1[1]+(c2[1]-c1[1])*t)},${Math.round(c1[2]+(c2[2]-c1[2])*t)},${a})`; }
+function mono(ctx,px){ ctx.font=`${px}px "IBM Plex Mono", ui-monospace, monospace`; }
+function rng(seed){ return function(){ seed|=0; seed=seed+0x6D2B79F5|0; let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+
+/* side view of a head facing right, with a faint brain */
+function drawHead(ctx,cx,cy,r){
+  ctx.save();
+  ctx.lineWidth=1.5; ctx.strokeStyle=INK+'.45)'; ctx.fillStyle='rgba(17,26,50,.92)';
+  ctx.beginPath(); ctx.arc(cx,cy,r,0,Math.PI*2); ctx.fill(); ctx.stroke();
+  const a1=-0.06,a2=0.24;
+  ctx.beginPath(); ctx.moveTo(cx+r*Math.cos(a1),cy+r*Math.sin(a1)); ctx.lineTo(cx+r*1.13,cy+r*0.13); ctx.lineTo(cx+r*Math.cos(a2),cy+r*Math.sin(a2)); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx-r*0.36,cy+r*0.93); ctx.lineTo(cx-r*0.42,cy+r*1.34); ctx.moveTo(cx+r*0.3,cy+r*0.95); ctx.lineTo(cx+r*0.33,cy+r*1.34); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(cx-r*0.06,cy-r*0.16,r*0.7,r*0.52,0,0,Math.PI*2); ctx.strokeStyle=col(.6,.35); ctx.lineWidth=1.2; ctx.stroke();
+  ctx.beginPath();
+  for(let k=0;k<3;k++){ const yy=cy-r*0.38+k*r*0.2; for(let x=-0.55;x<=0.43;x+=0.04){ const px=cx+r*x, py=yy+Math.sin(x*17+k*1.3)*r*0.035; x===-0.55?ctx.moveTo(px,py):ctx.lineTo(px,py);} }
+  ctx.strokeStyle=col(.5,.16); ctx.stroke();
+  ctx.restore();
+}
+function trace(ctx,buf,head,x0,x1,y0,amp,stroke,lw,dash){
+  const m=buf.length; ctx.beginPath();
+  for(let k=0;k<m;k++){ const v=buf[(head+k)%m]; const x=x0+(x1-x0)*k/(m-1), y=y0-v*amp; k?ctx.lineTo(x,y):ctx.moveTo(x,y); }
+  ctx.strokeStyle=stroke; ctx.lineWidth=lw; ctx.setLineDash(dash||[]); ctx.stroke(); ctx.setLineDash([]); ctx.lineWidth=1;
+}
+
+const VIZ={};
+
+/* ---- 01 MEASURE: sensors on a head, one scrolling trace per sensor ---- */
+VIZ.measure={
+  mode:'eeg', N:6,
+  names:{eeg:['F3','Fz','C3','Cz','P3','O1'],meg:['MEG 1','MEG 2','MEG 3','MEG 4','MEG 5','MEG 6']},
+  sig(i,tau){
+    const f=1.25+0.12*i;
+    return 0.55*Math.sin(6.283*f*tau+i*1.7)*(0.7+0.3*Math.sin(6.283*0.19*tau+i))
+         + 0.22*Math.sin(6.283*3.3*tau+2.1*i) + 0.12*Math.sin(6.283*7.1*tau+0.7*i);
+  },
+  set(v){ this.mode=v; },
+  draw(c,t){
+    const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
+    const narrow=w<560, N=this.N, meg=this.mode==='meg';
+    let hx,hy,hr,tx0,tx1,ty0,ty1;
+    if(narrow){ hr=Math.min(w*0.19,h*0.12); hx=w*0.5; hy=hr*1.45+8; tx0=18; tx1=w-52; ty0=hy+hr*1.5; ty1=h-12; }
+    else { const lw=Math.min(w*0.36,280); hr=Math.min(lw*0.3,h*0.27); hx=lw*0.5; hy=h*0.5; tx0=lw+34; tx1=w-60; ty0=20; ty1=h-20; }
+    if(meg){ ctx.beginPath(); ctx.arc(hx,hy,hr*1.2,Math.PI*1.0,Math.PI*2.0); ctx.lineWidth=hr*0.17; ctx.strokeStyle=MUTE+'.2)'; ctx.stroke(); ctx.lineWidth=1; }
+    drawHead(ctx,hx,hy,hr);
+    const rowH=(ty1-ty0)/N, speed=narrow?70:95;
+    for(let i=0;i<N;i++){
+      const a=Math.PI*(1.12+0.76*i/(N-1)), rr=meg?hr*1.2:hr;
+      const sx=hx+rr*Math.cos(a), sy=hy+rr*Math.sin(a);
+      const y0=ty0+(i+0.5)*rowH, amp=rowH*0.36, k=i/(N-1);
+      if(!narrow){
+        const mx=(sx+tx0)/2;
+        ctx.beginPath(); ctx.moveTo(sx,sy); ctx.bezierCurveTo(mx,sy,mx,y0,tx0-6,y0); ctx.strokeStyle=col(k,.18); ctx.stroke();
+        const u=(t*0.45+i*0.16)%1, iu=1-u;
+        const bx=iu*iu*iu*sx+3*iu*iu*u*mx+3*iu*u*u*mx+u*u*u*(tx0-6);
+        const by=iu*iu*iu*sy+3*iu*iu*u*sy+3*iu*u*u*y0+u*u*u*y0;
+        ctx.beginPath(); ctx.arc(bx,by,2,0,6.283); ctx.fillStyle=col(k,.8); ctx.fill();
+      }
+      const v=this.sig(i,t);
+      ctx.beginPath(); ctx.arc(sx,sy,8+Math.abs(v)*6,0,6.283); ctx.strokeStyle=col(k,.28); ctx.stroke();
+      ctx.beginPath(); if(meg) ctx.rect(sx-4.5,sy-4.5,9,9); else ctx.arc(sx,sy,5,0,6.283); ctx.fillStyle=col(k,1); ctx.fill();
+      ctx.beginPath();
+      for(let x=tx0;x<=tx1;x+=2){ const y=y0-this.sig(i,t-(x-tx0)/speed)*amp; x===tx0?ctx.moveTo(x,y):ctx.lineTo(x,y); }
+      ctx.strokeStyle=col(k,.95); ctx.lineWidth=1.6; ctx.stroke(); ctx.lineWidth=1;
+      mono(ctx,10.5); ctx.fillStyle=MUTE+'.95)'; ctx.textAlign='left'; ctx.fillText(this.names[this.mode][i],tx1+10,y0+4);
+    }
+  },
+  readout(){ return T('me_ro').replace('{n}',this.N); }
+};
+
+/* ---- 02 ANALYSE: a brain network; Alzheimer mode weakens links, hubs most ---- */
+VIZ.analyse={
+  target:0, d:0, pct:100,
+  init(){
+    if(this.nodes) return;
+    const P=[[-.36,-.72],[.36,-.72],[-.62,-.36],[.62,-.36],[-.22,-.32],[.22,-.32],[-.76,.08],[.76,.08],
+             [-.25,.12],[.25,.12],[-.56,.5],[.56,.5],[-.18,.58],[.18,.58],[-.32,.86],[.32,.86]];
+    this.nodes=P; this.hubs=new Set([8,9,12,13]); this.edges=[];
+    const R=rng(7);
+    for(let i=0;i<P.length;i++) for(let j=i+1;j<P.length;j++){
+      const dd=Math.hypot(P[i][0]-P[j][0],P[i][1]-P[j][1]);
+      const hub=this.hubs.has(i)||this.hubs.has(j);
+      if(dd<0.58||(hub&&dd<1.0)) this.edges.push({i,j,hub,b:hub?0.72+0.28*R():0.38+0.34*R(),ph:R()});
+    }
+  },
+  set(v){ this.target=(v==='ad')?1:0; },
+  step(dt){ this.init(); this.d+=(this.target-this.d)*Math.min(1,dt*2.2); },
+  draw(c,t){
+    this.init();
+    const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
+    const ry=Math.min(h*0.42,w*0.46), rx=ry*0.82, cx=w/2, cy=h/2+4;
+    ctx.lineWidth=1.4; ctx.strokeStyle=INK+'.22)'; ctx.fillStyle='rgba(17,26,50,.55)';
+    for(const s of[-1,1]){ ctx.beginPath(); ctx.ellipse(cx+s*rx*0.51,cy,rx*0.49,ry,0,0,6.283); ctx.fill(); ctx.stroke(); }
+    ctx.lineWidth=1;
+    const pos=this.nodes.map(([u,v])=>[cx+u*rx*0.92,cy+v*ry*0.88]);
+    const d=this.d, str=new Array(pos.length).fill(0); let tot=0,tot0=0;
+    for(const e of this.edges){ e.w=e.b*(1-d*(e.hub?0.65:0.22)); tot+=e.w; tot0+=e.b; str[e.i]+=e.w; str[e.j]+=e.w; }
+    for(const e of this.edges){
+      const [x1,y1]=pos[e.i],[x2,y2]=pos[e.j];
+      const g=ctx.createLinearGradient(x1,y1,x2,y2);
+      g.addColorStop(0,col(.15,.1+.6*e.w)); g.addColorStop(1,col(.9,.1+.6*e.w));
+      ctx.strokeStyle=g; ctx.lineWidth=.4+3.4*e.w*e.w;
+      ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+      const u=(t*(.2+.5*e.w)+e.ph)%1;
+      ctx.beginPath(); ctx.arc(x1+(x2-x1)*u,y1+(y2-y1)*u,1+1.8*e.w,0,6.283); ctx.fillStyle=INK+(.1+.75*e.w*e.w)+')'; ctx.fill();
+    }
+    ctx.lineWidth=1;
+    for(let k=0;k<pos.length;k++){
+      const [x,y]=pos[k], hub=this.hubs.has(k), rr=2.4+1.7*Math.sqrt(str[k]);
+      if(hub){
+        ctx.beginPath(); ctx.arc(x,y,rr+5+2*Math.sin(t*3+k),0,6.283);
+        ctx.fillStyle=mix([45,212,191],[242,166,90],d,.14); ctx.fill();
+        ctx.beginPath(); ctx.arc(x,y,rr,0,6.283); ctx.fillStyle=mix([232,236,246],[242,166,90],d,.95); ctx.fill();
+      } else {
+        ctx.beginPath(); ctx.arc(x,y,rr,0,6.283); ctx.fillStyle=col((y-cy+ry)/(2*ry),.95); ctx.fill();
+      }
+    }
+    /* legend */
+    mono(ctx,10.5); ctx.textAlign='left'; ctx.fillStyle=MUTE+'.95)';
+    const lx=14, ly=h-16;
+    ctx.beginPath(); ctx.arc(lx+5,ly-4,5,0,6.283); ctx.fillStyle=mix([232,236,246],[242,166,90],d,.95); ctx.fill();
+    ctx.fillStyle=MUTE+'.95)'; ctx.fillText('= '+T('an_hub'),lx+16,ly);
+    this.pct=Math.round(100*tot/tot0);
+  },
+  readout(){ return T('an_ro').replace('{p}',this.pct); }
+};
+
+/* ---- 03 SIMULATE: Kuramoto network of coupled oscillators ---- */
+VIZ.simulate={
+  K:0.5, N:22,
+  init(){
+    if(this.th) return;
+    const R=rng(3); this.w=[]; this.th=[];
+    for(let i=0;i<this.N;i++){
+      const g=Math.sqrt(-2*Math.log(R()+1e-9))*Math.cos(6.283*R());
+      this.w.push(6.283*0.55+0.9*g); this.th.push(6.283*R());
+    }
+    this.buf=new Float32Array(260); this.bi=0; this.acc=0; this.r=0; this.psi=0; this.rs=0;
+    for(let k=0;k<this.buf.length;k++) this.tick();
+    this.rs=this.r;
+  },
+  tick(){ /* advance exactly 1/60 s and record one sample */
+    const n=this.N, sub=3, h=1/60/sub;
+    for(let s=0;s<sub;s++){
+      let cr=0,ci=0; for(const a of this.th){cr+=Math.cos(a);ci+=Math.sin(a);} cr/=n; ci/=n;
+      const r=Math.hypot(cr,ci), psi=Math.atan2(ci,cr);
+      for(let i=0;i<n;i++) this.th[i]+=h*(this.w[i]+this.K*r*Math.sin(psi-this.th[i]));
+      this.r=r; this.psi=psi;
+    }
+    let mc=0; for(const a of this.th) mc+=Math.cos(a);
+    this.buf[this.bi]=mc/n; this.bi=(this.bi+1)%this.buf.length;
+  },
+  step(dt){
+    this.init();
+    this.acc+=dt;
+    while(this.acc>=1/60){ this.acc-=1/60; this.tick(); }
+    this.rs+=(this.r-this.rs)*Math.min(1,dt*2);
+  },
+  draw(c,t){
+    this.init();
+    const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
+    const narrow=w<560, n=this.N;
+    let cx,cy,R,tx0,tx1,ty,amp;
+    if(narrow){ R=Math.min(w*0.3,h*0.24); cx=w/2; cy=R+22; tx0=16; tx1=w-16; ty=cy+R+(h-(cy+R))/2+6; amp=(h-(cy+R))*0.28; }
+    else { R=Math.min(h*0.36,w*0.2); cx=w*0.26; cy=h/2; tx0=w*0.52; tx1=w-22; ty=h/2+8; amp=h*0.28; }
+    const pts=[]; for(let i=0;i<n;i++){ const a=-Math.PI/2+6.283*i/n; pts.push([cx+R*Math.cos(a),cy+R*Math.sin(a)]); }
+    const ka=Math.min(1,this.K/3);
+    ctx.beginPath(); for(let i=0;i<n;i++) for(let j=i+1;j<n;j++){ ctx.moveTo(pts[i][0],pts[i][1]); ctx.lineTo(pts[j][0],pts[j][1]); }
+    ctx.strokeStyle=col(.5,.02+.07*ka); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx,cy,R*0.6,0,6.283); ctx.strokeStyle=MUTE+'.22)'; ctx.setLineDash([3,4]); ctx.stroke(); ctx.setLineDash([]);
+    for(let i=0;i<n;i++){
+      const b=(1+Math.cos(this.th[i]))/2, [x,y]=pts[i];
+      ctx.beginPath(); ctx.arc(x,y,4+5*b,0,6.283); ctx.fillStyle=col(i/n,.22+.78*b); ctx.fill();
+    }
+    const L=R*0.6*this.r, ax=cx+L*Math.cos(this.psi), ay=cy+L*Math.sin(this.psi);
+    ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(ax,ay); ctx.strokeStyle=INK+'.9)'; ctx.lineWidth=2.4; ctx.stroke(); ctx.lineWidth=1;
+    ctx.beginPath(); ctx.arc(ax,ay,4,0,6.283); ctx.fillStyle=INK+'1)'; ctx.fill();
+    ctx.beginPath(); ctx.arc(cx,cy,2.5,0,6.283); ctx.fillStyle=MUTE+'.8)'; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(tx0,ty); ctx.lineTo(tx1,ty); ctx.strokeStyle=MUTE+'.16)'; ctx.stroke();
+    trace(ctx,this.buf,this.bi,tx0,tx1,ty,amp,col(.3,.95),2.2);
+    mono(ctx,10.5); ctx.fillStyle=MUTE+'.95)'; ctx.textAlign='left'; ctx.fillText(T('sim_sum'),tx0,ty-amp-14);
+  },
+  readout(){ this.init(); return T('sim_ro').replace('{p}',Math.round(100*this.rs)).replace('{r}',this.rs.toFixed(2)); }
+};
+
+/* ---- 04 STIMULATE: periodic drive entrains a slow, irregular rhythm ---- */
+VIZ.stimulate={
+  on:false, s:0,
+  init(){
+    if(this.buf) return;
+    this.th=0; this.ths=0; this.L=0; this.tt=0; this.acc=0; this.bi=0; this.lastPh=0;
+    this.buf=new Float32Array(300); this.sbuf=new Float32Array(300); this.rings=[];
+    for(let k=0;k<300;k++) this.tick();
+  },
+  toggle(){ this.on=!this.on; },
+  tick(){ /* advance exactly 1/60 s and record one sample */
+    const dt=1/60; this.tt+=dt; const t=this.tt;
+    this.s+=((this.on?1:0)-this.s)*dt*(this.on?0.9:0.3);
+    const w0=6.283*(0.42+0.06*Math.sin(t*0.7)+0.04*Math.sin(t*1.9+1)), ws=6.283*0.95, eps=6.283*0.85*this.s;
+    const sub=3, h=dt/sub;
+    for(let k=0;k<sub;k++){ this.th+=h*(w0+eps*Math.sin(this.ths-this.th)); this.ths+=h*ws; }
+    this.L+=(Math.cos(this.ths-this.th)*this.s-this.L)*dt*1.1;
+    const irr=1-this.s;
+    const A=1+0.45*irr*Math.sin(t*1.45)*Math.sin(t*0.69+1);
+    const v=A*Math.sin(this.th)+0.28*irr*Math.sin(t*14.1)+0.12*irr*Math.sin(t*23.7+2);
+    this.buf[this.bi]=v*0.78; this.sbuf[this.bi]=this.s>0.02?this.s*Math.sin(this.ths):0; this.bi=(this.bi+1)%300;
+    if(this.on){ const ph=Math.floor(this.ths/6.283); if(ph!==this.lastPh){ this.lastPh=ph; this.rings.push(0); } }
+  },
+  step(dt){
+    this.init();
+    this.acc+=dt;
+    while(this.acc>=1/60){ this.acc-=1/60; this.tick(); }
+    this.rings=this.rings.map(r=>r+dt).filter(r=>r<1.4);
+  },
+  draw(c,t){
+    this.init();
+    const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
+    const narrow=w<560;
+    let hx,hy,hr,tx0,tx1,yS,yB,amp;
+    if(narrow){ hr=Math.min(w*0.16,h*0.11); hx=w/2; hy=hr*1.95+6; tx0=16; tx1=w-16; const top=hy+hr*1.45; yS=top+(h-top)*0.27; yB=top+(h-top)*0.72; amp=(h-top)*0.15; }
+    else { const lw=Math.min(w*0.34,260); hr=Math.min(lw*0.3,h*0.25); hx=lw*0.5; hy=h*0.57; tx0=lw+34; tx1=w-22; yS=h*0.3; yB=h*0.7; amp=h*0.13; }
+    drawHead(ctx,hx,hy,hr);
+    const glow=this.s*(0.5+0.5*Math.sin(this.ths));
+    ctx.beginPath(); ctx.ellipse(hx-hr*0.06,hy-hr*0.16,hr*0.68,hr*0.5,0,0,6.283); ctx.fillStyle=col(.85,.05+.25*glow); ctx.fill();
+    const cyC=hy-hr*1.4;
+    for(const r of this.rings){
+      ctx.beginPath(); ctx.arc(hx,cyC,hr*0.28+r*hr*1.05,Math.PI*0.18,Math.PI*0.82);
+      ctx.strokeStyle=col(.85,Math.max(0,.65*(1-r/1.4))); ctx.lineWidth=2; ctx.stroke();
+    }
+    ctx.lineWidth=2.2; ctx.strokeStyle=this.on?col(.85,.95):INK+'.45)';
+    for(const s of[-1,1]){ ctx.beginPath(); ctx.arc(hx+s*hr*0.22,cyC,hr*0.21,0,6.283); ctx.stroke(); }
+    ctx.beginPath(); ctx.moveTo(hx,cyC-hr*0.21); ctx.lineTo(hx,cyC-hr*0.44); ctx.stroke(); ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(tx0,yS); ctx.lineTo(tx1,yS); ctx.moveTo(tx0,yB); ctx.lineTo(tx1,yB); ctx.strokeStyle=MUTE+'.16)'; ctx.stroke();
+    trace(ctx,this.sbuf,this.bi,tx0,tx1,yS,amp,col(.9,.85),1.6,[5,4]);
+    trace(ctx,this.buf,this.bi,tx0,tx1,yB,amp,col(.15,1),2.3);
+    mono(ctx,10.5); ctx.fillStyle=MUTE+'.95)'; ctx.textAlign='left';
+    ctx.fillText(T('st_stim'),tx0,yS-amp-12); ctx.fillText(T('st_brain'),tx0,yB-amp-14);
+  },
+  readout(){ this.init(); return T('st_ro').replace('{p}',Math.max(0,Math.round(100*this.L))); }
+};
+
+/* ---- pop-out controller ---- */
+(function(){
+  const dlg=document.getElementById('viz'); if(!dlg||typeof dlg.showModal!=='function') return;
+  const order=['measure','analyse','simulate','stimulate'];
+  let cur=null, raf=0, last=0, canv=null, frameN=0, opener=null;
+
+  function setup(cv){
+    const r=cv.getBoundingClientRect(), d=Math.min(devicePixelRatio||1,2);
+    cv.width=Math.max(1,Math.round(r.width*d)); cv.height=Math.max(1,Math.round(r.height*d));
+    const ctx=cv.getContext('2d'); ctx.setTransform(d,0,0,d,0,0);
+    return {cv,ctx,w:r.width,h:r.height};
+  }
+  function section(tp){ return dlg.querySelector(`.viz-topic[data-topic="${tp}"]`); }
+  function relabel(){
+    if(!cur) return;
+    dlg.setAttribute('aria-label',T(cur));
+    const sb=section('stimulate').querySelector('[data-stim]');
+    sb.textContent=VIZ.stimulate.on?T('st_stop'):T('st_start'); sb.classList.toggle('on',VIZ.stimulate.on);
+    const ro=section(cur).querySelector('[data-ro]'); if(ro&&VIZ[cur].readout) ro.innerHTML=VIZ[cur].readout();
+  }
+  function loop(now){
+    const dt=Math.min(0.05,Math.max(0,(now-last)/1000)); last=now;
+    const v=VIZ[cur]; if(v.step) v.step(dt); v.draw(canv,now/1000);
+    if(++frameN%8===0) relabel();
+    raf=requestAnimationFrame(loop);
+  }
+  function show(tp){
+    cur=tp;
+    dlg.querySelectorAll('.viz-topic').forEach(s=>s.classList.toggle('on',s.dataset.topic===tp));
+    canv=setup(section(tp).querySelector('canvas'));
+    relabel();
+    cancelAnimationFrame(raf); last=performance.now(); raf=requestAnimationFrame(loop);
+  }
+  function open(tp,btn){
+    opener=btn||null;
+    if(!dlg.open){ dlg.showModal(); root.classList.add('modal-open'); }
+    show(tp);
+  }
+  dlg.addEventListener('close',()=>{
+    cancelAnimationFrame(raf); cur=null; root.classList.remove('modal-open');
+    VIZ.stimulate.on=false;
+    if(opener) opener.focus();
+  });
+  dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
+  document.getElementById('vizClose').addEventListener('click',()=>dlg.close());
+  dlg.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
+    const i=(order.indexOf(cur)+Number(b.dataset.step)+order.length)%order.length; show(order[i]);
+  }));
+  document.querySelectorAll('.rcard').forEach(b=>b.addEventListener('click',()=>open(b.dataset.topic,b)));
+
+  /* controls */
+  dlg.querySelectorAll('.viz-topic .seg').forEach(seg=>{
+    const tp=seg.closest('.viz-topic').dataset.topic;
+    seg.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+      VIZ[tp].set(b.dataset.set);
+    }));
+  });
+  const k=dlg.querySelector('[data-k]'); k.addEventListener('input',()=>{ VIZ.simulate.K=parseFloat(k.value); });
+  dlg.querySelector('[data-stim]').addEventListener('click',()=>{ VIZ.stimulate.toggle(); relabel(); });
+
+  addEventListener('resize',()=>{ if(cur) canv=setup(section(cur).querySelector('canvas')); });
+  window.VIZUI={relabel};
+})();
 </script>
 <script src="publications.js" defer></script>
 </body>
