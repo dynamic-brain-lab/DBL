@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Replication and validation of two novel magnetoencephalography functional connectivity measures",
+    "year": 2026,
+    "url": "https://doi.org/10.1162/IMAG.a.1113",
+    "source": "Scheijbeler EP, Molleson M, Schoonhoven DN, van Nifterick AM, Hillebrand A, de Haan W, Stam CJ, Gouw AA · Imaging Neuroscience 4",
+    "members": [
+      "Arjan Hillebrand",
+      "Alida A. Gouw",
+      "Willem de Haan",
+      "Anne M. van Nifterick",
+      "Elliz P. Scheijbeler"
+    ],
+    "topics": [
+      "Brain networks",
+      "MEG",
+      "Neuroimaging"
+    ]
+  },
+  {
+    "title": "Functional network disruption in cognitively unimpaired autosomal dominant Alzheimer's disease: a magnetoencephalography study",
+    "year": 2024,
+    "url": "https://academic.oup.com/braincomms/article/6/6/fcae423/7908456",
+    "source": "van Nifterick AM, et al. · Brain Communications 6(6):fcae423",
+    "members": [
+      "Anne M. van Nifterick"
+    ],
+    "topics": [
+      "Alzheimer’s disease",
+      "Brain networks",
+      "MEG",
+      "Neuroimaging"
+    ]
+  },
+  {
+    "title": "Resting-state oscillations reveal disturbed excitation–inhibition ratio in Alzheimer's disease patients",
+    "year": 2023,
+    "url": "https://www.nature.com/articles/s41598-023-33973-8",
+    "source": "van Nifterick AM, et al. · Scientific Reports 13:7419",
+    "members": [
+      "Anne M. van Nifterick"
+    ],
+    "topics": [
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ]
+  },
+  {
+    "title": "A multiscale brain network model links neuronal hyperactivity to large-scale oscillatory slowing",
+    "year": 2022,
+    "url": "https://doi.org/10.1186/s13195-022-01041-4",
+    "source": "van Nifterick AM, Gouw AA, van Kesteren RE, Scheltens P, Stam CJ, de Haan W · Alzheimer's Research & Therapy 14:101",
+    "members": [
+      "Alida A. Gouw",
+      "Willem de Haan",
+      "Anne M. van Nifterick"
+    ],
+    "topics": [
+      "Brain networks",
+      "Computational modelling",
+      "Excitation–inhibition"
+    ]
+  },
+  {
+    "title": "Network-level permutation entropy of resting-state MEG recordings: a novel biomarker for early-stage disease?",
+    "year": 2022,
+    "url": "https://doi.org/10.1162/netn_a_00224",
+    "source": "Scheijbeler EP, van Nifterick AM, Stam CJ, Hillebrand A, Gouw AA, de Haan W · Network Neuroscience 6(2):382–400",
+    "members": [
+      "Arjan Hillebrand",
+      "Alida A. Gouw",
+      "Willem de Haan",
+      "Anne M. van Nifterick",
+      "Elliz P. Scheijbeler"
+    ],
+    "topics": [
+      "Biomarkers",
+      "Brain networks",
+      "MEG"
+    ]
+  },
+  {
+    "title": "Frequency-dependent functional connectivity within resting-state networks: an atlas-based MEG beamformer solution",
+    "year": 2012,
+    "url": "https://doi.org/10.1016/j.neuroimage.2011.11.005",
+    "source": "Hillebrand A, Barnes GR, Bosboom JL, Berendse HW, Stam CJ · NeuroImage 59(4):3909–3921",
+    "members": [
+      "Arjan Hillebrand"
+    ],
+    "topics": [
+      "Brain networks",
+      "MEG"
+    ]
+  },
+  {
+    "title": "Activity dependent degeneration explains hub vulnerability",
+    "year": 2012,
+    "url": "https://doi.org/10.1371/journal.pcbi.1002582",
+    "source": "de Haan W, Mott K, van Straaten ECW, Scheltens P, Stam CJ · PLoS Computational Biology 8(8):e1002582",
+    "members": [
+      "Willem de Haan"
+    ],
+    "topics": [
+      "Brain networks"
+    ]
+  },
+  {
+    "title": "Heterogeneity of small vessel disease: a systematic review of MRI and histopathology correlations",
+    "year": 2011,
+    "url": "https://doi.org/10.1136/jnnp.2009.204685",
+    "source": "Gouw AA, Seewann A, van der Flier WM, Barkhof F, Rozemuller AM, Scheltens P, Geurts JJG · J Neurol Neurosurg Psychiatry 82(2):126–135",
+    "members": [
+      "Alida A. Gouw"
+    ],
+    "topics": [
+      "Other neurological disease"
+    ]
+  },
+  {
+    "title": "A new approach to neuroimaging with magnetoencephalography",
+    "year": 2005,
+    "url": "https://doi.org/10.1002/hbm.20102",
+    "source": "Hillebrand A, Singh KD, Holliday IE, Furlong PL, Barnes GR · Human Brain Mapping 25(2):199–211",
+    "members": [
+      "Arjan Hillebrand"
+    ],
+    "topics": [
+      "MEG",
+      "Neuroimaging"
+    ]
+  },
+  {
+    "title": "Not as inert as assumed: Physical and perceptual characterization of a widely used rTMS sham coil",
+    "year": 2026,
+    "url": "",
+    "source": "",
+    "members": [
+      "Hidde Woerdman"
+    ],
+    "topics": [
+      "Brain stimulation",
+      "TMS",
+      "Brain stimulation"
+    ]
+  },
+  {
+    "title": "CSF Proteomic Profiles Associated With White Matter Integrity in Cognitively Normal Older Adults With and Without Amyloid Pathology",
+    "year": 2026,
+    "url": "",
+    "source": "",
+    "members": [
+      "Senne Lageman"
+    ],
+    "topics": [
+      "Alzheimer’s disease",
+      "Biomarkers",
+      "Neuroimaging"
+    ]
+  },
+  {
+    "title": "Explaining cognitive function in multiple sclerosis through networks of grey and white matter features",
+    "year": 2025,
+    "url": "",
+    "source": "",
+    "members": [
+      "Senne Lageman"
+    ],
+    "topics": [
+      "Brain networks",
+      "Multiple sclerosis",
+      "Neuroimaging",
+      "Other neurological disease"
+    ]
+  },
+  {
+    "title": "Connectome-guided personalization of optimal tDCS intervention selection in Alzheimer’s disease: A modeling study",
+    "year": 2026,
+    "url": "",
+    "source": "",
+    "members": [
+      "Annel Koomen"
+    ],
+    "topics": [
+      "Alzheimer’s disease",
+      "Brain networks",
+      "Brain stimulation",
+      "Computational modelling",
+      "tDCS"
+    ]
+  }
+]
