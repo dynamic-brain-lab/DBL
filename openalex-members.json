@@ -1,0 +1,19 @@
+{
+  "_help": "How sync_openalex.py finds each member. Best: fill in 'orcid' (e.g. 0000-0002-1234-5678). Otherwise give OpenAlex author ids in 'openalex' (e.g. A5012345678; several if OpenAlex split someone into more than one profile). With neither, the script searches OpenAlex by name and keeps only papers on which that name carries an Amsterdam affiliation. Run 'python sync_openalex.py --lookup' to see candidate ids. Names must match data-member in people.html. 'skip': true leaves a member's hand-written list untouched.",
+  "since": 2015,
+  "affiliation_pattern": "amsterdam|vumc|vrije universiteit|vu university|\\bvu\\b",
+  "members": {
+    "Arjan Hillebrand":      {"orcid": "", "openalex": [], "search": "Arjan Hillebrand"},
+    "Alida A. Gouw":         {"orcid": "", "openalex": [], "search": "Alida A. Gouw"},
+    "Willem de Haan":        {"orcid": "", "openalex": [], "search": "Willem de Haan"},
+    "Anne M. van Nifterick": {"orcid": "", "openalex": [], "search": "Anne van Nifterick"},
+    "Elliz P. Scheijbeler":  {"orcid": "", "openalex": [], "search": "Elliz Scheijbeler"},
+    "Senne Lageman":         {"orcid": "", "openalex": [], "search": "Senne Lageman"},
+    "Annel Koomen":          {"orcid": "", "openalex": [], "search": "Annel Koomen"},
+    "Nadia van der Krogt":   {"orcid": "", "openalex": [], "search": "Nadia van der Krogt"},
+    "Hidde Woerdman":        {"orcid": "", "openalex": [], "search": "Hidde Woerdman"},
+    "Saar van der Wurff":    {"orcid": "", "openalex": [], "search": "Saar van der Wurff"},
+    "Theodoros Pilisdis":    {"orcid": "", "openalex": [], "search": "Theodoros Pilisdis"},
+    "Cees J. Stam":          {"orcid": "", "openalex": [], "search": "Cornelis J. Stam"}
+  }
+}

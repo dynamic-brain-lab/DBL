@@ -1,6 +1,43 @@
-# Publications
-Copy these files into the repository root, preserving `.github/workflows/pure.yml`. The existing index must already load publications.js and contain publications-container. Selected papers are edited in publications.html. Recent papers use publications.json. Verify every profile URL in pure-members.json; null entries are skipped. The scheduled workflow runs Mondays and can be manually run from Actions. Public Pure HTML parsing is experimental; confirm portal permission and test pagination and counts before relying on it. If any configured profile has no parseable records the sync fails without replacing the catalogue; temporarily set genuinely empty profiles to null. Topic tags use title keywords; dates are year-only. The initial JSON is the old catalogue, not a verified Pure import. GitHub Pages branch deployments may not trigger from a GITHUB_TOKEN commit; configure a Pages deployment workflow or approved token if needed. Branch protection may prevent pushes. No credentials are required for public pages, but an approved Pure API is preferable if available.
+# Publications and collaboration network
 
+## How it works
+- `publications.json` is the catalogue of recent papers. It feeds three parts of the site: the searchable list
+  under Publications (`publications.js`), the per-person lists in the team profiles, and the
+  "Who works with whom" network (`network.js`).
+- `sync_openalex.py` refreshes `publications.json` from **OpenAlex** (openalex.org), a free and open database
+  of research papers. It replaced the Pure scraper, which stopped working because the Amsterdam UMC Pure portal
+  does not allow automated downloads.
+- `.github/workflows/publications.yml` runs the sync on the 1st of every month, and on demand from the
+  Actions tab ("Update publications from OpenAlex" → "Run workflow").
+- Selected papers at the top of the Publications section are still edited by hand in `publications.html`.
 
-## Individual profiles
-Upload people.html too. The existing publications.js loads the same catalogue for each profile, using data-member names. Configured profiles replace their manual lists after a successful Pure import; unconfigured profiles retain manual lists. Empty synced profiles hide the Publications heading. No index change if publications.js is already loaded. Missing profile URLs remain null. Existing manual records for unconfigured members are retained by the importer.
+## One-time setup
+1. **API key (free).** Create an account at openalex.org, copy the key from openalex.org/settings/api, and add it
+   in GitHub: Settings → Secrets and variables → Actions → New repository secret, name `OPENALEX_API_KEY`.
+   The monthly run uses a few dozen requests, far inside the free daily allowance.
+2. **ORCIDs (recommended).** In `openalex-members.json`, fill in each member's ORCID. With an ORCID the
+   match is exact. Without one, the script searches by name and keeps only papers on which that name has an
+   Amsterdam affiliation; this works well for distinctive names, but check the result.
+   To see which OpenAlex profiles the script would pick, run locally:
+   `pip install requests && OPENALEX_API_KEY=... python sync_openalex.py --lookup`
+3. Run the workflow once by hand and check the counts it prints per member in the Actions log.
+
+## Settings in openalex-members.json
+- `since`: first year to include (default 2015).
+- Per member: `orcid`, or `openalex` author ids (several if OpenAlex split one person into more profiles),
+  `search` (the name used for searching), or `"skip": true` to keep a hand-written list.
+- Names must match `data-member` in `people.html` and the keys in `pure-members.json`.
+- Members who cannot be found (e.g. new PhD candidates with no papers yet) keep any entries
+  written by hand in `publications.json`.
+
+## The network
+- One circle per person in `pure-members.json` (order and names come from there); size = number of papers.
+- A line joins two people who share papers; thicker = more shared papers. Click a circle for that
+  person's shared papers grouped by collaborator, or a line for the papers of that pair. A period
+  filter (all years / last 5 / last 2) is above the graph.
+- It updates automatically whenever `publications.json` changes. No other maintenance is needed.
+
+## Safety
+If OpenAlex is unreachable or returns nothing, the script stops with an error and leaves
+`publications.json` unchanged, so the website never loses its list. GitHub Pages branch deployments may not
+start from a commit made by the workflow's token; if the site does not refresh, add a Pages deployment workflow.

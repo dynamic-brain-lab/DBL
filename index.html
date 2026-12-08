@@ -705,6 +705,10 @@ dialog.viz[open]{animation:pop .3s ease}
 <!-- Loaded from people.html (see the script at the end of this file). -->
 <div id="people-container"></div>
 
+<!-- ============ COLLABORATION NETWORK ============ -->
+<!-- Built from publications.json by network.js. -->
+<section class="band" id="network"><div class="wrap"><div id="network-container"></div></div></section>
+
 <!-- ============ PUBLICATIONS ============ -->
 <section class="band" id="publications" style="background:var(--abyss)">
   <div class="wrap">
@@ -1056,8 +1060,8 @@ window.DBL=(function(){
     'pubs.none':{en:'No matching publications.',nl:'Geen publicaties gevonden.'},
     'pubs.more':{en:'Load more',nl:'Meer laden'},
     'pubs.view':{en:'View →',nl:'Bekijk →'},
-    'pubs.synced':{en:'Source: Amsterdam UMC Pure · topic labels are automatic',nl:'Bron: Amsterdam UMC Pure · onderwerpen worden automatisch toegekend'},
-    'pubs.unsynced':{en:'Initial catalogue; Pure synchronisation has not yet run.',nl:'Voorlopige lijst; de koppeling met Pure heeft nog niet gedraaid.'},
+    'pubs.synced':{en:'Source: OpenAlex, updated automatically every month · topic labels are automatic',nl:'Bron: OpenAlex, maandelijks automatisch bijgewerkt · onderwerpen worden automatisch toegekend'},
+    'pubs.unsynced':{en:'Initial catalogue; the automatic update has not yet run.',nl:'Voorlopige lijst; de automatische update heeft nog niet gedraaid.'},
     'pubs.allTopics':{en:'All topics',nl:'Alle onderwerpen'},
     'pubs.allMembers':{en:'All members',nl:'Alle teamleden'},
     'pubs.allYears':{en:'All years',nl:'Alle jaren'},
@@ -1501,5 +1505,6 @@ VIZ.stimulate={
 })();
 </script>
 <script src="publications.js" defer></script>
+<script src="network.js" defer></script>
 </body>
 </html>

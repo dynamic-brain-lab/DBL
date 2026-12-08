@@ -1,6 +1,6 @@
 /* Publications for the Dynamic Brain Lab site.
    1. Loads publications.html into #publications-container and builds the searchable catalogue
-      from publications.json (kept up to date from Pure by sync_pure.py).
+      from publications.json (kept up to date from OpenAlex by sync_openalex.py).
    2. Builds the per-person publication lists in the team profiles (people.html), for members
       listed in pure-members.json, once the catalogue has been synced from Pure.
    Labels follow the site language (window.DBL, defined in index.html); both parts re-render
@@ -10,7 +10,7 @@
 const PUB_I18N = window.DBL || {
   t: (key, vars) => ({
     'pubs.count': '{n} publications', 'pubs.none': 'No matching publications.', 'pubs.more': 'Load more',
-    'pubs.view': 'View →', 'pubs.synced': 'Source: Amsterdam UMC Pure · topic labels are automatic',
+    'pubs.view': 'View →', 'pubs.synced': 'Source: OpenAlex, updated automatically every month · topic labels are automatic',
     'pubs.allTopics': 'All topics', 'pubs.allMembers': 'All members', 'pubs.allYears': 'All years',
     'pubs.heading': 'Publications', 'pubs.filter': 'Filter by topic', 'pubs.pure': 'Full publication record on Pure ↗'
   }[key] || key).replace('{n}', vars && vars.n),
@@ -44,7 +44,7 @@ function pubSort(a, b) {
     for (const t of [...new Set(topics)].sort()) q('pub-topic').add(new Option(t, t));
     for (const a of [...new Set(data.flatMap(r => r.members))].sort()) q('pub-author').add(new Option(a, a));
     for (const y of [...new Set(data.map(r => r.year))].sort((a, b) => b - a)) q('pub-filter-year').add(new Option(y, y));
-    const synced = data.length && data.every(r => r.pure);
+    const synced = data.length && data.some(r => r.synced || r.pure);
     if (synced) q('pub-status').dataset.i18n = 'pubs.synced';
 
     let limit = 50;
@@ -106,7 +106,7 @@ function pubSort(a, b) {
     const configResponse = await fetch('pure-members.json');
     if (!configResponse.ok) throw Error('Member configuration unavailable');
     const members = await configResponse.json();
-    const synced = data.some(r => r.pure === true);
+    const synced = data.some(r => r.synced === true || r.pure === true);
     const redraws = [];
 
     function build() {
