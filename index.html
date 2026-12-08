@@ -350,58 +350,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 </section>
 
 <!-- ============ PEOPLE ============ -->
-<section class="band" id="people">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">The team</span>
-      <h2>People</h2>
-      <p>The lab is based at the Clinical Neurophysiology &amp; MEG Center of Amsterdam UMC, location VUmc, and works closely with the Alzheimer Center Amsterdam. Physicists, clinicians and data scientists, moving between the recorded brain and the simulated one.</p>
-    </div>
-    <div class="people reveal">
-      <div class="person">
-        <div class="avatar"></div>
-        <h3>Arjan Hillebrand</h3>
-        <p class="role">Prof. dr. ir. · Amsterdam UMC Principal Investigator</p>
-        <p>Physicist and full professor at Amsterdam UMC. Developed the atlas-based beamforming approach to MEG network analysis, and works on OPM-based MEG, phase lag index connectivity and individualised network models across neurological disease.</p>
-        <a class="gs" href="https://scholar.google.com/citations?user=jJWcYSoAAAAJ" target="_blank" rel="noopener">Google Scholar →</a>
-      </div>
-      <div class="person">
-        <div class="avatar"></div>
-        <h3>Alida A. Gouw</h3>
-        <p class="role">MD PhD · Amsterdam UMC Principal Investigator</p>
-        <p>Clinical neurophysiologist. Works on EEG and MEG biomarkers, their reproducibility, and their use as outcome measures in clinical trials, alongside earlier work on the pathological substrates of cerebral small vessel disease.</p>
-        <a class="gs" href="https://scholar.google.com/citations?user=oDE7SzUAAAAJ" target="_blank" rel="noopener">Google Scholar →</a>
-      </div>
-      <div class="person">
-        <div class="avatar"></div>
-        <h3>Willem de Haan</h3>
-        <p class="role">MD PhD · Amsterdam UMC Principal Investigator</p>
-        <p>Neurologist and clinical neurophysiologist. Among the first to describe specific patterns of brain network damage in neurodegenerative disease; develops computational brain network models to guide stimulation-based treatment.</p>
-        <a class="gs" href="https://scholar.google.com/citations?user=qUEBZWQAAAAJ" target="_blank" rel="noopener">Google Scholar →</a>
-      </div>
-      <div class="person">
-        <div class="avatar"></div>
-        <h3>Anne M. van Nifterick</h3>
-        <p class="role">PhD</p>
-        <p>Multiscale modeling of neuronal hyperexcitability and oscillatory slowing, and the excitation–inhibition ratio as read out from resting-state MEG.</p>
-        <a class="gs" href="https://scholar.google.com/citations?user=nhqGhRQAAAAJ" target="_blank" rel="noopener">Google Scholar →</a>
-      </div>
-      <div class="person">
-        <div class="avatar"></div>
-        <h3>Elliz P. Scheijbeler</h3>
-        <p class="role">PhD</p>
-        <p>EEG and MEG biomarkers from diagnosis to intervention — machine-learning support for memory-clinic diagnosis, the link between biomarkers, amyloid pathology and E/I balance, and which measures track change over time in trials.</p>
-        <a class="gs" href="https://scholar.google.com/citations?hl=en&amp;view_op=search_authors&amp;mauthors=Elliz+Scheijbeler" target="_blank" rel="noopener">Google Scholar →</a>
-      </div>
-      <div class="person add">
-        <div class="avatar">+</div>
-        <h3>Join us</h3>
-        <p class="role">Open positions</p>
-        <p>We recruit PhD candidates and postdocs across neurophysiology, modeling and stimulation. Get in touch.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<div id="people-container"></div>
 
 <!-- ============ PROJECTS ============ -->
 <section class="band" id="projects" style="background:var(--abyss)">
@@ -417,12 +366,12 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
         <p>Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
         <div class="yrs">Ongoing</div>
       </div>
-      <div class="project">
+      <div class="project" id="tmsla" style="scroll-margin-top:100px">
         <div class="acr">TMSLA<span>RCT · recruiting</span></div>
         <p>A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease — an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="https://www.tmsla.nl/" target="_blank" rel="noopener" style="color:var(--tide)">tmsla.nl</a></p>
         <div class="yrs">Recruiting</div>
       </div>
-      <div class="project">
+      <div class="project" id="elektra" style="scroll-margin-top:100px">
         <div class="acr">ELEKTRA<span>ZonMw</span></div>
         <p>Personalised, adaptive home-based transcranial alternating current stimulation — moving tACS out of the lab and into a closed-loop protocol patients can run themselves.</p>
         <div class="yrs">2026 – 2029</div>
@@ -439,76 +388,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 <!-- ============ PUBLICATIONS ============ -->
 <section class="band" id="publications">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Selected work</span>
-      <h2>Publications</h2>
-      <p>Methodological foundations and recent findings, spanning MEG source analysis, network biomarkers and computational modeling.</p>
-    </div>
-
-    <div class="pubs reveal">
-      <a class="pub" href="https://doi.org/10.1162/IMAG.a.1113" target="_blank" rel="noopener">
-        <span class="yr">2026</span>
-        <div class="meta">
-          <h3>Replication and validation of two novel magnetoencephalography functional connectivity measures</h3>
-          <div class="src">Scheijbeler EP, Molleson M, Schoonhoven DN, van Nifterick AM, Hillebrand A, de Haan W, Stam CJ, Gouw AA · Imaging Neuroscience 4</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://academic.oup.com/braincomms/article/6/6/fcae423/7908456" target="_blank" rel="noopener">
-        <span class="yr">2024</span>
-        <div class="meta">
-          <h3>Functional network disruption in cognitively unimpaired autosomal dominant Alzheimer's disease: a magnetoencephalography study</h3>
-          <div class="src">van Nifterick AM, et al. · Brain Communications 6(6):fcae423</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://www.nature.com/articles/s41598-023-33973-8" target="_blank" rel="noopener">
-        <span class="yr">2023</span>
-        <div class="meta">
-          <h3>Resting-state oscillations reveal disturbed excitation–inhibition ratio in Alzheimer's disease patients</h3>
-          <div class="src">van Nifterick AM, et al. · Scientific Reports 13:7419</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1186/s13195-022-01041-4" target="_blank" rel="noopener">
-        <span class="yr">2022</span>
-        <div class="meta">
-          <h3>A multiscale brain network model links neuronal hyperactivity to large-scale oscillatory slowing</h3>
-          <div class="src">van Nifterick AM, Gouw AA, van Kesteren RE, Scheltens P, Stam CJ, de Haan W · Alzheimer's Research &amp; Therapy 14:101</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1162/netn_a_00224" target="_blank" rel="noopener">
-        <span class="yr">2022</span>
-        <div class="meta">
-          <h3>Network-level permutation entropy of resting-state MEG recordings: a novel biomarker for early-stage disease?</h3>
-          <div class="src">Scheijbeler EP, van Nifterick AM, Stam CJ, Hillebrand A, Gouw AA, de Haan W · Network Neuroscience 6(2):382–400</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1016/j.neuroimage.2011.11.005" target="_blank" rel="noopener">
-        <span class="yr">2012</span>
-        <div class="meta">
-          <h3>Frequency-dependent functional connectivity within resting-state networks: an atlas-based MEG beamformer solution</h3>
-          <div class="src">Hillebrand A, Barnes GR, Bosboom JL, Berendse HW, Stam CJ · NeuroImage 59(4):3909–3921</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1371/journal.pcbi.1002582" target="_blank" rel="noopener">
-        <span class="yr">2012</span>
-        <div class="meta">
-          <h3>Activity dependent degeneration explains hub vulnerability</h3>
-          <div class="src">de Haan W, Mott K, van Straaten ECW, Scheltens P, Stam CJ · PLoS Computational Biology 8(8):e1002582</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1136/jnnp.2009.204685" target="_blank" rel="noopener">
-        <span class="yr">2011</span>
-        <div class="meta">
-          <h3>Heterogeneity of small vessel disease: a systematic review of MRI and histopathology correlations</h3>
-          <div class="src">Gouw AA, Seewann A, van der Flier WM, Barkhof F, Rozemuller AM, Scheltens P, Geurts JJG · J Neurol Neurosurg Psychiatry 82(2):126–135</div>
-        </div><span class="go">View →</span></a>
-
-      <a class="pub" href="https://doi.org/10.1002/hbm.20102" target="_blank" rel="noopener">
-        <span class="yr">2005</span>
-        <div class="meta">
-          <h3>A new approach to neuroimaging with magnetoencephalography</h3>
-          <div class="src">Hillebrand A, Singh KD, Holliday IE, Furlong PL, Barnes GR · Human Brain Mapping 25(2):199–211</div>
-        </div><span class="go">View →</span></a>
-    </div>
+    <div id="publications-container"></div>
 
     <div class="reveal" style="margin-top:70px;padding-top:50px;border-top:1px solid var(--line)">
       <span class="eyebrow">Support</span>
@@ -555,6 +435,28 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </div>
 </footer>
+
+<script>
+// Load the team section from its own HTML file.
+const peopleContainer = document.getElementById('people-container');
+fetch('people.html')
+  .then(response => {
+    if (!response.ok) throw new Error('Could not load people.html');
+    return response.text();
+  })
+  .then(html => {
+    peopleContainer.innerHTML = html;
+    // Reveal dynamically loaded content, even if the animation script fails.
+    peopleContainer.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    if (location.hash === '#people') {
+      document.getElementById('people')?.scrollIntoView();
+    }
+  })
+  .catch(error => {
+    console.error(error);
+    peopleContainer.innerHTML = '<section class="band" id="people"><div class="wrap"><h2>People</h2><p>The team section is temporarily unavailable.</p></div></section>';
+  });
+</script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -707,5 +609,6 @@ const io=new IntersectionObserver(es=>{
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
+<script src="publications.js" defer></script>
 </body>
 </html>
