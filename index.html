@@ -5,9 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>The Dynamic Brain Lab — Computational Neurophysiology, Amsterdam UMC</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<meta name="description" content="The Dynamic Brain Lab at Amsterdam UMC studies how communication in brain networks fails in diseases such as Alzheimer's and epilepsy — with EEG and MEG, computational models and non-invasive brain stimulation." />
+<meta name="theme-color" content="#070B16" />
+<link rel="canonical" href="https://leeghart.github.io/DBL/" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+<!-- Link previews (LinkedIn, X, WhatsApp, Slack …) -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="The Dynamic Brain Lab" />
+<meta property="og:title" content="The Dynamic Brain Lab — Amsterdam UMC" />
+<meta property="og:description" content="The brain is a communication network. We study how and when communication fails — with EEG and MEG, computational models and non-invasive brain stimulation." />
+<meta property="og:url" content="https://leeghart.github.io/DBL/" />
+<meta property="og:image" content="https://leeghart.github.io/DBL/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="The Dynamic Brain Lab — The brain is a communication network. We study how and when communication fails." />
+<meta name="twitter:card" content="summary_large_image" />
 
 <script>
 /* Audience ("gen" = general public, "pro" = peers) and language ("nl"/"en", general view only).
@@ -27,6 +41,26 @@
 </script>
 
 <style>
+/* Fonts are hosted with the site (fonts/, SIL Open Font License) so no visitor data goes to third-party font servers. */
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/space-grotesk-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/space-grotesk-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/space-grotesk-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/space-grotesk-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{
   /* palette — deep indigo base, teal→violet accents (phase-map coloring) */
   --void:#070B16;
@@ -429,6 +463,7 @@ dialog.viz[open]{animation:pop .3s ease}
   main.swap,dialog.viz[open]{animation:none}
 }
 
+[hidden]{display:none !important}
 :focus-visible{outline:2px solid var(--tide);outline-offset:3px;border-radius:4px}
 </style>
 </head>
@@ -966,8 +1001,8 @@ function makeWave(canvas,opts){
   geo.setAttribute('color',new THREE.BufferAttribute(colors,3));
   const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.62,metalness:.12}));
   scene.add(mesh);
-  const wire=new THREE.LineSegments(new THREE.WireframeGeometry(geo),new THREE.LineBasicMaterial({color:0x2DD4BF,transparent:true,opacity:.045}));
-  mesh.add(wire);
+  /* faint wireframe: a second mesh sharing the same geometry, so it follows the waves without rebuilding anything */
+  scene.add(new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:0x2DD4BF,wireframe:true,transparent:true,opacity:.045})));
   scene.add(new THREE.AmbientLight(0x4a5578,o.light*0.9));
   const d1=new THREE.DirectionalLight(0xffffff,o.light*1.15);d1.position.set(-8,12,6);scene.add(d1);
   const d2=new THREE.DirectionalLight(0x7C6BFF,o.light*0.5);d2.position.set(10,6,-8);scene.add(d2);
@@ -983,8 +1018,7 @@ function makeWave(canvas,opts){
       ramp(Math.min(1,Math.max(0,(h/amp+1.3)/2.6)),tmp);
       colors[i*3]=tmp.r;colors[i*3+1]=tmp.g;colors[i*3+2]=tmp.b;
     }
-    pos.needsUpdate=true; geo.attributes.color.needsUpdate=true; geo.computeVertexNormals();
-    wire.geometry.dispose(); wire.geometry=new THREE.WireframeGeometry(geo);
+    pos.needsUpdate=true; geo.attributes.color.needsUpdate=true; /* flat shading needs no vertex normals */
   }
   let px=0,py=0,tx=0,ty=0;
   if(o.parallax){ window.addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5);},{passive:true}); }
@@ -992,14 +1026,21 @@ function makeWave(canvas,opts){
     const w=canvas.clientWidth,h=canvas.clientHeight;
     if(canvas.width!==w*devicePixelRatio||canvas.height!==h*devicePixelRatio){renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
   }
-  const start=performance.now();
+  /* run only while the canvas is on screen and the tab is visible */
+  let visible=true, raf=0, clock=0, last=0;
   function frame(now){
-    resize(); field(REDUCE_3D?0:(now-start)/1000*o.speed);
+    raf=0;
+    if(last) clock+=Math.min(now-last,100); last=now;
+    resize(); field(REDUCE_3D?0:clock/1000*o.speed);
     if(o.parallax){px+=(tx-px)*.04;py+=(ty-py)*.04;cam.position.x=px*6;cam.position.y=o.camY-py*3;cam.lookAt(0,-1,0);}
     renderer.render(scene,cam);
-    if(!REDUCE_3D) requestAnimationFrame(frame);
+    if(!REDUCE_3D) schedule();
   }
-  requestAnimationFrame(frame);
+  function schedule(){ if(!raf && visible && !document.hidden) raf=requestAnimationFrame(frame); }
+  function pause(){ if(raf){ cancelAnimationFrame(raf); raf=0; } last=0; }
+  new IntersectionObserver(es=>{ visible=es[0].isIntersecting; visible?schedule():pause(); }).observe(canvas);
+  document.addEventListener('visibilitychange',()=>{ document.hidden?pause():schedule(); });
+  raf=requestAnimationFrame(frame);
 }
 makeWave(document.getElementById('wave'),{seg: innerWidth<640?40:70, amp:2.7, camY:9, camZ:15, light:.62});
 }
@@ -1052,13 +1093,31 @@ window.DBL=(function(){
   return {t,topic,translate};
 })();
 
-/* Team section: loaded from people.html */
+/* Team section: loaded from people.html.
+   Placeholder fields ("Email: pending", "Biography to be added", "To be added") stay in the file
+   for editors but are hidden on the site; a heading whose content is all hidden is hidden too. */
+function hidePlaceholders(box){
+  const enText=el=>((el.querySelector('.l-en')||el).textContent||'').trim();
+  const isPlaceholder=t=>/:\s*pending$/i.test(t)||/^(biography to be added\.?|to be added|biografie volgt\.?|volgt)$/i.test(t);
+  box.querySelectorAll('.profile-links > span, .profile-body p, .profile-body li').forEach(el=>{
+    if(isPlaceholder(enText(el))) el.hidden=true;
+  });
+  box.querySelectorAll('.profile-body ul').forEach(ul=>{
+    if(![...ul.children].some(li=>!li.hidden)){ ul.hidden=true; }
+  });
+  box.querySelectorAll('.profile-body h4').forEach(h=>{
+    const parts=[]; let n=h.nextElementSibling;
+    while(n && n.tagName!=='H4'){ parts.push(n); n=n.nextElementSibling; }
+    if(parts.length && parts.every(e=>e.hidden || (e.tagName==='P' && e.hidden))) h.hidden=true;
+  });
+}
 (function(){
   const box=document.getElementById('people-container'); if(!box) return;
   fetch('people.html')
     .then(r=>{ if(!r.ok) throw new Error('Could not load people.html'); return r.text(); })
     .then(html=>{
       box.innerHTML=html;
+      hidePlaceholders(box);
       box.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
       window.DBL.translate(box);
       if(location.hash==='#people') document.getElementById('people')?.scrollIntoView();
