@@ -1063,7 +1063,7 @@ dialog.viz[open]{animation:pop .3s ease}
       nodes.map((b,j)=>({j,d:(a.x-b.x)**2+(a.y-b.y)**2+(a.z-b.z)**2}))
         .sort((p,q)=>p.d-q.d).slice(1,4).forEach(({j})=>{
           const k=i<j?i+'-'+j:j+'-'+i; if(key.has(k)) return; key.add(k);
-          edges.push({a:i,b:j,glow:0});
+          edges.push({a:i,b:j,glow:0,bend:R()<.32?0:(R()*2-1)*.34,ph:R()*6.28});
         });
     });
     adj=nodes.map(()=>[]);
@@ -1080,7 +1080,28 @@ dialog.viz[open]{animation:pop .3s ease}
 
   /* camera */
   let rot=0, tiltX=0, tiltY=0, px=0, py=0;
-  addEventListener('pointermove',e=>{ px=(e.clientX/innerWidth-.5); py=(e.clientY/innerHeight-.5); },{passive:true});
+  /* the reader's pointer steers the activity: moving it wakes the nodes nearby,
+     clicking or tapping on an empty spot sets off a larger cascade */
+  const ptr={x:0,y:0,inside:false,trail:0};
+  let burstUntil=0;
+  addEventListener('pointermove',e=>{
+    px=(e.clientX/innerWidth-.5); py=(e.clientY/innerHeight-.5);
+    const r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+    const inside=x>=0&&y>=0&&x<=r.width&&y<=r.height;
+    if(inside&&ptr.inside) ptr.trail+=Math.hypot(x-ptr.x,y-ptr.y);
+    ptr.x=x; ptr.y=y; ptr.inside=inside;
+  },{passive:true});
+  cv.parentElement.addEventListener('pointerdown',e=>{
+    if(e.target.closest('a,button,input,select,label')) return;
+    const r=cv.getBoundingClientRect(); ptr.x=e.clientX-r.left; ptr.y=e.clientY-r.top; ptr.inside=true;
+    burstUntil=time+1.4;
+    nearest(ptr.x,ptr.y,4,220).forEach(i=>fire(i,-1));
+  });
+  function nearest(x,y,k,maxD){
+    if(!P.length) return [];
+    return nodes.map((n,i)=>({i,d:Math.hypot(P[i].x-x,P[i].y-y)})).filter(o=>o.d<maxD&&nodes[o.i].ref<=0)
+      .sort((a,b)=>a.d-b.d).slice(0,k).map(o=>o.i);
+  }
   const P=[];
   function project(){
     const cx=mobile?W*0.5:W*0.68, cy=mobile?H*0.36:H*0.46;
@@ -1104,7 +1125,8 @@ dialog.viz[open]{animation:pop .3s ease}
     n.act=1; n.ref=1.6;                            /* refractory: no re-firing for a while */
     for(const k of adj[i]){
       const e=edges[k], j=e.a===i?e.b:e.a; if(j===from) continue;
-      if(R()<.5) signals.push({k,from:i,to:j,u:0,v:.9+R()*.8});
+      const damp=Math.max(.2,1-signals.length/90);
+      if(R()<(time<burstUntil?.8:.46)*damp) signals.push({k,from:i,to:j,u:0,v:.9+R()*.8});
     }
   }
 
@@ -1115,6 +1137,8 @@ dialog.viz[open]{animation:pop .3s ease}
     tiltX+=((py*.25)-tiltX)*.04; tiltY+=((px*.35)-tiltY)*.04;
     /* spontaneous firing: a few seeds per second, cascades do the rest */
     if(time>nextSpont){ fire(Math.floor(R()*nodes.length),-1); nextSpont=time+.2+R()*.55; }
+    /* every ~70 px of pointer movement fires the node closest to it */
+    while(ptr.trail>95){ ptr.trail-=95; nearest(ptr.x,ptr.y,1,150).forEach(i=>fire(i,-1)); }
     nodes.forEach(n=>{ n.act*=Math.exp(-dt/.55); n.ref=Math.max(0,n.ref-dt); });
     edges.forEach(e=>{ e.glow*=Math.exp(-dt/.45); });
     for(let s=signals.length-1;s>=0;s--){
@@ -1122,16 +1146,20 @@ dialog.viz[open]{animation:pop .3s ease}
       const e=edges[g.k]; e.glow=Math.max(e.glow,1-g.u*.35);
       if(g.u>=1){ signals.splice(s,1); fire(g.to,g.from); }
     }
-    if(signals.length>220) signals.splice(0,signals.length-220);
+    if(signals.length>160) signals.splice(0,signals.length-160);
   }
 
+  function ctrl(e,A,B){
+    const dx=B.x-A.x, dy=B.y-A.y, b=e.bend*(1+.18*Math.sin(time*.7+e.ph));
+    e.cx=(A.x+B.x)/2-dy*b; e.cy=(A.y+B.y)/2+dx*b;
+  }
   function draw(){
     ctx.clearRect(0,0,W,H);
     project();
     /* links: always a faint web, bright while a signal passes */
     ctx.lineCap='round';
     for(const e of edges){
-      const A=P[e.a], B=P[e.b];
+      const A=P[e.a], B=P[e.b]; ctrl(e,A,B);
       const base=.06+.1*((A.depth+B.depth)/2);
       const a=(base+e.glow*.75)*Math.min(A.calm,B.calm);
       if(a<.012) continue;
@@ -1139,16 +1167,17 @@ dialog.viz[open]{animation:pop .3s ease}
       if(e.glow>.05){
         ctx.globalCompositeOperation='lighter';
         ctx.strokeStyle=`rgba(${c},${a*.35})`; ctx.lineWidth=3.2*((A.f+B.f)/2);
-        ctx.beginPath(); ctx.moveTo(A.x,A.y); ctx.lineTo(B.x,B.y); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(A.x,A.y); ctx.quadraticCurveTo(e.cx,e.cy,B.x,B.y); ctx.stroke();
       } else ctx.globalCompositeOperation='source-over';
       ctx.strokeStyle=`rgba(${c},${a})`; ctx.lineWidth=.6+.5*e.glow;
-      ctx.beginPath(); ctx.moveTo(A.x,A.y); ctx.lineTo(B.x,B.y); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(A.x,A.y); ctx.quadraticCurveTo(e.cx,e.cy,B.x,B.y); ctx.stroke();
     }
     ctx.globalCompositeOperation='lighter';
     /* travelling signals */
     for(const g of signals){
-      const A=P[g.from], B=P[g.to], u=g.u;
-      const x=A.x+(B.x-A.x)*u, y=A.y+(B.y-A.y)*u, sz=14*((A.f+B.f)/2);
+      const A=P[g.from], B=P[g.to], e=edges[g.k], u=g.u, v=1-u;
+      /* follow the same curve as the link */
+      const x=v*v*A.x+2*v*u*e.cx+u*u*B.x, y=v*v*A.y+2*v*u*e.cy+u*u*B.y, sz=14*((A.f+B.f)/2);
       ctx.globalAlpha=.9*Math.min(A.calm,B.calm);
       ctx.drawImage(sprites[nodes[g.from].hue],x-sz/2,y-sz/2,sz,sz);
     }
@@ -1156,7 +1185,8 @@ dialog.viz[open]{animation:pop .3s ease}
     nodes.forEach((n,i)=>{
       const p=P[i], tw=.75+.25*Math.sin(time*1.3+n.tw);
       const sz=(7+12*p.depth+30*n.act)*p.f;
-      ctx.globalAlpha=Math.min(1,(.35+.5*p.depth)*tw+n.act)*p.calm;
+      const near=ptr.inside?Math.max(0,1-Math.hypot(p.x-ptr.x,p.y-ptr.y)/130):0;
+      ctx.globalAlpha=Math.min(1,(.35+.5*p.depth)*tw+n.act+near*.45)*Math.max(p.calm,near*.8);
       ctx.drawImage(sprites[n.hue],p.x-sz/2,p.y-sz/2,sz,sz);
     });
     ctx.globalAlpha=1; ctx.globalCompositeOperation='source-over';
