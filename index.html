@@ -1592,8 +1592,8 @@ function mix(c1,c2,t,a){ return `rgba(${Math.round(c1[0]+(c2[0]-c1[0])*t)},${Mat
 function mono(ctx,px){ ctx.font=`${px}px "IBM Plex Mono", ui-monospace, monospace`; }
 function rng(seed){ return function(){ seed|=0; seed=seed+0x6D2B79F5|0; let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
 
-/* Side view of a head facing right, drawn like an old anatomical engraving:
-   ivory ink lines, a cut-away brain with gyri, cerebellum and brainstem, and hatched shading.
+/* Side view of a head facing right, painted like a classic medical atlas plate:
+   shaded skin, the skull opened to show the cortex with embossed gyri, cerebellum and brainstem.
    Coordinates are in units of the cranium radius (cranium = unit circle around 0,0), so the
    EEG/MEG sensors placed on that circle sit on the scalp. Rendered once per size and cached. */
 const HEAD_INK='rgba(236,226,202,';
@@ -1636,68 +1636,112 @@ function renderHead(r){
   const c=cv.getContext('2d'); c.setTransform(r*d,0,0,r*d,-X0*r*d,-Y0*r*d);
   const px=1/r;                                   /* one screen pixel in head units */
   let seed=917; const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
-  const hatch=(spacing,angle,x0,y0,x1,y1)=>{
-    c.beginPath();
-    const dx=Math.cos(angle), dy=Math.sin(angle), L=4;
-    for(let t=-3;t<3;t+=spacing){ const ox=-dy*t, oy=dx*t; c.moveTo(ox-dx*L,oy-dy*L); c.lineTo(ox+dx*L,oy+dy*L); }
-  };
-
-  /* head: dark ground, hatched shading toward the back of the skull and under the jaw */
-  headPath(c); c.fillStyle='rgba(14,18,32,.96)'; c.fill();
-  c.save(); headPath(c); c.clip();
-  let g=c.createLinearGradient(-1,0,1.1,0); g.addColorStop(0,HEAD_INK+'.30)'); g.addColorStop(.45,HEAD_INK+'.10)'); g.addColorStop(.75,HEAD_INK+'0)');
-  hatch(.034,-0.9); c.strokeStyle=g; c.lineWidth=.8*px; c.stroke();
-  g=c.createLinearGradient(0,.7,0,1.45); g.addColorStop(0,HEAD_INK+'0)'); g.addColorStop(1,HEAD_INK+'.32)');
-  hatch(.03,0.55); c.strokeStyle=g; c.stroke();
-  c.restore();
-
-  /* cut-away brain */
-  c.save(); brainPath(c); c.fillStyle='rgba(20,24,40,.98)'; c.fill(); c.clip();
-  g=c.createLinearGradient(0,-.9,0,.4); g.addColorStop(0,HEAD_INK+'0)'); g.addColorStop(1,HEAD_INK+'.22)');
-  hatch(.028,-0.6); c.strokeStyle=g; c.lineWidth=.7*px; c.stroke();
-  /* gyri: meandering sulci, short and folded like the cortex */
+  const rg=(x,y,r0,stops)=>{ const g=c.createRadialGradient(x,y,0,x,y,r0); stops.forEach(([o,s])=>g.addColorStop(o,s)); return g; };
+  const lg=(x0,y0,x1,y1,stops)=>{ const g=c.createLinearGradient(x0,y0,x1,y1); stops.forEach(([o,s])=>g.addColorStop(o,s)); return g; };
   c.lineCap='round'; c.lineJoin='round';
-  for(let k=0;k<95;k++){
-    let x=-0.88+R()*1.7, y=-0.88+R()*1.25, a=R()*6.28, turn=(R()<.5?-1:1)*(.35+R()*.5);
-    c.beginPath(); c.moveTo(x,y);
-    const n=5+Math.floor(R()*7);
-    for(let m=0;m<n;m++){ a+=turn+(R()-.5)*.9; if(R()<.25) turn=-turn; const st=.022+R()*.02;
-      const nx=x+Math.cos(a)*st, ny=y+Math.sin(a)*st; c.quadraticCurveTo(x+Math.cos(a-turn*.5)*st*.6,y+Math.sin(a-turn*.5)*st*.6,nx,ny); x=nx; y=ny; }
-    c.strokeStyle=HEAD_INK+(.3+R()*.3)+')'; c.lineWidth=(.7+R()*.6)*px; c.stroke();
-  }
-  /* the two landmark fissures */
-  c.beginPath(); c.moveTo(0.55,0.17); c.bezierCurveTo(0.30,0.05,0.0,0.02,-0.32,-0.10);
-  c.strokeStyle=HEAD_INK+'.75)'; c.lineWidth=1.6*px; c.stroke();
-  c.beginPath(); c.moveTo(0.04,-0.85);
-  for(let t=0;t<=1;t+=.05){ const x=0.04+0.2*t+Math.sin(t*14)*0.018, y=-0.85+0.8*t; c.lineTo(x,y); }
-  c.lineWidth=1.3*px; c.stroke();
+
+  /* ---- skin: light from the upper front, shadow toward the back and under the jaw ---- */
+  headPath(c);
+  c.fillStyle=rg(.55,-.35,1.9,[[0,'#ecccb4'],[.35,'#d2a88e'],[.7,'#a87a65'],[1,'#6e4b40']]); c.fill();
+  c.save(); headPath(c); c.clip();
+  c.fillStyle=lg(0,.55,0,1.45,[[0,'rgba(60,35,30,0)'],[1,'rgba(60,35,30,.55)']]); c.fillRect(-2,-2,4,4);
+  c.fillStyle=lg(-1,0,-.3,0,[[0,'rgba(50,30,28,.45)'],[1,'rgba(50,30,28,0)']]); c.fillRect(-2,-2,4,4);
+  /* soft modelling of cheek and jaw */
+  c.fillStyle=rg(.72,.42,.32,[[0,'rgba(200,120,105,.28)'],[1,'rgba(200,120,105,0)']]); c.fillRect(-2,-2,4,4);
+  c.beginPath(); c.moveTo(.30,.46); c.bezierCurveTo(.33,.62,.36,.74,.46,.86); c.quadraticCurveTo(.7,.95,.95,.92);
+  c.strokeStyle='rgba(90,55,45,.22)'; c.lineWidth=.05; c.stroke();
   c.restore();
-  brainPath(c); c.strokeStyle=HEAD_INK+'.8)'; c.lineWidth=1.3*px; c.stroke();
 
-  /* cerebellum with its fine parallel folia, and the brainstem */
+  /* ---- skull cut open: a rim of bone around the brain ---- */
+  c.save(); c.translate(-.04,0); c.scale(1.075,1.08); brainPath(c); c.restore();
+  c.fillStyle=lg(0,-.95,0,.4,[[0,'#f1e7d4'],[1,'#c9b494']]); c.fill();
+  c.save(); c.translate(-.04,0); c.scale(1.075,1.08); brainPath(c); c.restore(); c.save(); c.clip();
+  for(let k=0;k<260;k++){ c.beginPath(); c.arc(-1+R()*2,-1+R()*1.4,(.4+R())*px,0,6.283); c.fillStyle='rgba(150,120,90,'+(.25+R()*.3)+')'; c.fill(); }
+  c.restore();
+  c.save(); c.translate(-.04,0); c.scale(1.075,1.08); brainPath(c); c.restore();
+  c.strokeStyle='rgba(110,80,60,.7)'; c.lineWidth=1*px; c.stroke();
+
+  /* ---- cerebral cortex: lit pink-grey surface with embossed gyri ---- */
+  c.save(); brainPath(c);
+  c.fillStyle=rg(.25,-.55,1.35,[[0,'#f4d6c8'],[.45,'#dcae9f'],[.8,'#b07d73'],[1,'#7e5250']]); c.fill(); c.clip();
+  const sulcus=(pts,w)=>{
+    const path=()=>{ c.beginPath(); c.moveTo(pts[0][0],pts[0][1]); for(let i=1;i<pts.length-1;i++){ const mx=(pts[i][0]+pts[i+1][0])/2, my=(pts[i][1]+pts[i+1][1])/2; c.quadraticCurveTo(pts[i][0],pts[i][1],mx,my); } };
+    c.save(); c.translate(.7*px,.9*px); path(); c.strokeStyle='rgba(255,238,228,.55)'; c.lineWidth=w*.55; c.stroke(); c.restore();
+    path(); c.strokeStyle='rgba(98,50,52,.62)'; c.lineWidth=w; c.stroke();
+    c.save(); c.translate(-.5*px,-.6*px); path(); c.strokeStyle='rgba(70,32,36,.35)'; c.lineWidth=w*.45; c.stroke(); c.restore();
+  };
+  /* sulci as the zero contour of a smooth warped field: like real cortex they wind and fold,
+     but never cross each other (marching squares over the brain's bounding box) */
+  { const F=(x,y)=>{ const u=x+.08*Math.sin(7*y+1.3), v=y+.08*Math.sin(6*x+.4);
+        return Math.sin(14*u+2.2*Math.sin(5.5*v))+Math.sin(15*v+2.6*Math.sin(6.2*u+1))+.55*Math.sin(20*(u-v)+2); };
+    const gx0=-.92,gy0=-.9,gx1=.86,gy1=.4, n=190, m=Math.round(n*(gy1-gy0)/(gx1-gx0)), hx=(gx1-gx0)/n, hy=(gy1-gy0)/m;
+    const val=[]; for(let j=0;j<=m;j++){ val.push([]); for(let i=0;i<=n;i++) val[j].push(F(gx0+i*hx,gy0+j*hy)); }
+    const segs=[];
+    const lerp=(x0,y0,a0,x1,y1,a1)=>{ const t=a0/(a0-a1); return [x0+(x1-x0)*t,y0+(y1-y0)*t]; };
+    for(let j=0;j<m;j++) for(let i=0;i<n;i++){
+      const x=gx0+i*hx,y=gy0+j*hy, a=val[j][i],b=val[j][i+1],cc=val[j+1][i+1],dd=val[j+1][i], pts=[];
+      if((a>0)!==(b>0)) pts.push(lerp(x,y,a,x+hx,y,b));
+      if((b>0)!==(cc>0)) pts.push(lerp(x+hx,y,b,x+hx,y+hy,cc));
+      if((cc>0)!==(dd>0)) pts.push(lerp(x+hx,y+hy,cc,x,y+hy,dd));
+      if((dd>0)!==(a>0)) pts.push(lerp(x,y+hy,dd,x,y,a));
+      if(pts.length>=2) segs.push(pts[0],pts[1]); if(pts.length===4) segs.push(pts[2],pts[3]);
+    }
+    const strokeSegs=(dx,dy,style,w)=>{ c.beginPath(); for(let k=0;k<segs.length;k+=2){ c.moveTo(segs[k][0]+dx,segs[k][1]+dy); c.lineTo(segs[k+1][0]+dx,segs[k+1][1]+dy); } c.strokeStyle=style; c.lineWidth=w; c.stroke(); };
+    strokeSegs(1.1*px,1.3*px,'rgba(255,236,226,.5)',1.4*px);     /* lit lip of each gyrus */
+    strokeSegs(0,0,'rgba(104,52,54,.7)',2.4*px);                 /* the sulcus */
+    strokeSegs(-.5*px,-.6*px,'rgba(66,28,32,.45)',1.1*px);        /* its shadowed depth */
+  }
+  /* landmarks: lateral (Sylvian) fissure and central sulcus */
+  const sylv=[[.56,.18],[.40,.10],[.22,.06],[.02,.0],[-.18,-.06],[-.34,-.14],[-.40,-.22]];
+  sulcus(sylv,3.2*px);
+  const cen=[]; for(let t=0;t<=1;t+=.07) cen.push([0.06+0.16*t+Math.sin(t*15)*0.02,-0.86+0.84*t]);
+  sulcus(cen,2.6*px);
+  /* temporal lobe shading under the fissure, and a dark inner edge for volume */
+  brainPath(c); c.strokeStyle='rgba(90,45,45,.45)'; c.lineWidth=.07; c.stroke();
+  c.restore();
+  brainPath(c); c.strokeStyle='rgba(80,42,40,.85)'; c.lineWidth=1.2*px; c.stroke();
+
+  /* ---- posterior fossa opened too: bone behind the cerebellum, then brainstem and cerebellum ---- */
+  c.save(); c.translate(-0.47,0.43); c.rotate(-0.2); c.beginPath(); c.ellipse(0,0,.42,.24,0,0,6.283);
+  c.fillStyle=lg(0,-.2,0,.25,[[0,'#eadfca'],[1,'#bda786']]); c.fill(); c.strokeStyle='rgba(110,80,60,.7)'; c.lineWidth=1*px; c.stroke(); c.restore();
+  c.beginPath(); c.moveTo(-0.22,0.28); c.bezierCurveTo(-0.23,0.45,-0.25,0.56,-0.27,0.66); c.lineTo(-0.12,0.66);
+  c.bezierCurveTo(-0.10,0.56,-0.07,0.45,-0.05,0.33); c.closePath();
+  c.fillStyle=lg(-.27,0,-.05,0,[[0,'#a9786c'],[.6,'#e2c0b0'],[1,'#c4978a']]); c.fill();
+  c.fillStyle=lg(0,.45,0,.66,[[0,'rgba(190,140,120,0)'],[1,'rgba(176,128,108,1)']]); c.fill();
   c.save(); c.translate(-0.56,0.42); c.rotate(-0.25);
-  c.beginPath(); c.ellipse(0,0,.28,.15,0,0,6.283); c.fillStyle='rgba(20,24,40,.98)'; c.fill();
-  c.strokeStyle=HEAD_INK+'.8)'; c.lineWidth=1.2*px; c.stroke();
-  c.clip(); c.beginPath();
-  for(let k=-6;k<=6;k++){ c.moveTo(-.3,k*.024); c.quadraticCurveTo(0,k*.024+.05,.3,k*.024); }
-  c.strokeStyle=HEAD_INK+'.38)'; c.lineWidth=.7*px; c.stroke(); c.restore();
-  c.beginPath(); c.moveTo(-0.22,0.31); c.bezierCurveTo(-0.24,0.6,-0.28,0.85,-0.31,1.2);
-  c.moveTo(-0.05,0.35); c.bezierCurveTo(-0.08,0.6,-0.13,0.85,-0.16,1.2);
-  c.strokeStyle=HEAD_INK+'.55)'; c.lineWidth=1.1*px; c.stroke();
+  c.beginPath(); c.ellipse(0,0,.28,.15,0,0,6.283);
+  c.fillStyle=rg(.05,-.08,.34,[[0,'#e8c4b6'],[.7,'#b58276'],[1,'#7e5250']]); c.fill();
+  c.strokeStyle='rgba(80,42,40,.85)'; c.lineWidth=1.1*px; c.stroke();
+  c.clip();
+  for(let k=-6;k<=6;k++){
+    c.beginPath(); c.moveTo(-.3,k*.024+.004); c.quadraticCurveTo(0,k*.024+.054,.3,k*.024+.004); c.strokeStyle='rgba(255,236,226,.4)'; c.lineWidth=.7*px; c.stroke();
+    c.beginPath(); c.moveTo(-.3,k*.024); c.quadraticCurveTo(0,k*.024+.05,.3,k*.024); c.strokeStyle='rgba(90,45,48,.6)'; c.lineWidth=1*px; c.stroke();
+  }
+  c.restore();
 
-  /* face details: ear, eye, brow, nostril, lips, jaw */
+  /* ---- face: ear, eye, brow, nostril, lips ---- */
   c.beginPath();
   c.moveTo(0.08,0.10); c.bezierCurveTo(0.0,0.05,-0.12,0.12,-0.11,0.24);
   c.bezierCurveTo(-0.10,0.38,-0.06,0.49,0.01,0.50); c.bezierCurveTo(0.06,0.51,0.10,0.46,0.09,0.41);
-  c.moveTo(0.03,0.16); c.bezierCurveTo(-0.05,0.17,-0.06,0.30,-0.02,0.38);
-  c.moveTo(0.80,0.16); c.quadraticCurveTo(0.87,0.11,0.94,0.155); c.quadraticCurveTo(0.87,0.19,0.80,0.16);
-  c.moveTo(0.76,0.07); c.quadraticCurveTo(0.88,0.02,0.99,0.05);
-  c.moveTo(1.10,0.40); c.quadraticCurveTo(1.06,0.37,1.03,0.40);
-  c.moveTo(0.98,0.585); c.lineTo(1.05,0.585);
-  c.moveTo(0.30,0.46); c.bezierCurveTo(0.33,0.62,0.36,0.74,0.46,0.86); c.quadraticCurveTo(0.7,0.95,0.95,0.92);
-  c.strokeStyle=HEAD_INK+'.6)'; c.lineWidth=1.05*px; c.stroke();
+  c.bezierCurveTo(0.08,0.30,0.12,0.16,0.08,0.10);
+  c.fillStyle=rg(-.04,.25,.3,[[0,'#c99a84'],[1,'#9c6c5a']]); c.fill();
+  c.strokeStyle='rgba(90,55,45,.75)'; c.lineWidth=1*px; c.stroke();
+  c.beginPath(); c.moveTo(0.03,0.16); c.bezierCurveTo(-0.05,0.17,-0.06,0.30,-0.02,0.38); c.strokeStyle='rgba(90,55,45,.6)'; c.stroke();
+  /* eye: lid, sclera and iris */
+  c.save(); c.beginPath(); c.moveTo(0.80,0.16); c.quadraticCurveTo(0.87,0.11,0.94,0.155); c.quadraticCurveTo(0.87,0.19,0.80,0.16); c.closePath();
+  c.fillStyle='#efe4da'; c.fill(); c.clip();
+  c.beginPath(); c.arc(0.905,0.152,.026,0,6.283); c.fillStyle='#4f6c78'; c.fill();
+  c.beginPath(); c.arc(0.905,0.152,.011,0,6.283); c.fillStyle='#1c2226'; c.fill();
+  c.fillStyle='rgba(90,55,45,.35)'; c.fillRect(.78,.1,.2,.035); c.restore();
+  c.beginPath(); c.moveTo(0.80,0.16); c.quadraticCurveTo(0.87,0.11,0.94,0.155); c.strokeStyle='rgba(60,35,30,.85)'; c.lineWidth=1.3*px; c.stroke();
+  c.beginPath(); c.moveTo(0.77,0.07); c.quadraticCurveTo(0.88,0.02,0.99,0.05); c.strokeStyle='rgba(80,50,40,.6)'; c.lineWidth=2.2*px; c.stroke();
+  c.beginPath(); c.moveTo(1.10,0.40); c.quadraticCurveTo(1.06,0.37,1.03,0.40); c.strokeStyle='rgba(70,40,35,.7)'; c.lineWidth=1.2*px; c.stroke();
+  c.beginPath(); c.moveTo(1.08,0.44); c.bezierCurveTo(1.07,0.48,1.11,0.51,1.10,0.55); c.lineTo(1.05,0.585);
+  c.bezierCurveTo(1.09,0.60,1.09,0.63,1.08,0.66); c.bezierCurveTo(1.04,0.64,1.0,0.60,0.98,0.585); c.bezierCurveTo(1.0,0.54,1.03,0.47,1.08,0.44);
+  c.fillStyle='rgba(176,104,98,.8)'; c.fill();
+  c.beginPath(); c.moveTo(0.98,0.585); c.lineTo(1.05,0.585); c.strokeStyle='rgba(90,45,40,.8)'; c.lineWidth=1*px; c.stroke();
 
-  headPath(c); c.strokeStyle=HEAD_INK+'.85)'; c.lineWidth=1.5*px; c.stroke();
+  headPath(c); c.strokeStyle='rgba(70,42,36,.9)'; c.lineWidth=1.3*px; c.stroke();
   return _headCache[key]={cv,X0,Y0,d};
 }
 function drawHead(ctx,cx,cy,r){
@@ -1715,7 +1759,8 @@ const VIZ={};
 /* ---- 01 MEASURE: sensors on a head, one scrolling trace per sensor ---- */
 VIZ.measure={
   mode:'eeg', N:6,
-  names:{eeg:['F3','Fz','C3','Cz','P3','O1'],meg:['MEG 1','MEG 2','MEG 3','MEG 4','MEG 5','MEG 6']},
+  names:{eeg:['Fz','F3','Cz','C3','P3','O1'],meg:['MEG 1','MEG 2','MEG 3','MEG 4','MEG 5','MEG 6']},
+  pos:[[0.30,0],[0.27,1],[0.50,0],[0.53,1],[0.72,1],[0.92,1]],
   sig(i,tau){
     const f=1.25+0.12*i;
     return 0.55*Math.sin(6.283*f*tau+i*1.7)*(0.7+0.3*Math.sin(6.283*0.19*tau+i))
@@ -1729,20 +1774,24 @@ VIZ.measure={
     if(narrow){ hr=Math.min(w*0.19,h*0.12); hx=w*0.5; hy=hr*1.45+8; tx0=18; tx1=w-52; ty0=hy+hr*1.5; ty1=h-12; }
     else { const lw=Math.min(w*0.36,280); hr=Math.min(lw*0.3,h*0.27); hx=lw*0.5; hy=h*0.5; tx0=lw+34; tx1=w-60; ty0=20; ty1=h-20; }
     if(meg){ ctx.beginPath(); ctx.arc(hx,hy,hr*1.2,Math.PI*1.0,Math.PI*2.0); ctx.lineWidth=hr*0.17; ctx.strokeStyle=MUTE+'.2)'; ctx.stroke(); ctx.lineWidth=1; }
-    drawHead(ctx,hx,hy,hr);
     const rowH=(ty1-ty0)/N, speed=narrow?70:95;
+    const spot=i=>{ const [f,lat]=meg?[0.1+0.8*i/(N-1),0]:this.pos[i], a=-0.2-f*(Math.PI+0.1), rr=(meg?hr*1.2:hr)*(1-0.1*lat);
+      return [hx+rr*Math.cos(a), hy+rr*Math.sin(a), a]; };
+    /* cables first, so the head covers them: each leaves its electrode outward, then runs to its trace */
+    if(!narrow) for(let i=0;i<N;i++){
+      const [sx,sy,a]=spot(i), y0=ty0+(i+0.5)*rowH, k=i/(N-1), out=hr*0.9;
+      const c1x=sx+Math.cos(a)*out, c1y=sy+Math.sin(a)*out, c2x=tx0-90, c2y=y0, ex=tx0-6;
+      ctx.beginPath(); ctx.moveTo(sx,sy); ctx.bezierCurveTo(c1x,c1y,c2x,c2y,ex,y0); ctx.strokeStyle=col(k,.22); ctx.lineWidth=1.2; ctx.stroke(); ctx.lineWidth=1;
+      const u=(t*0.45+i*0.16)%1, iu=1-u;
+      const bx=iu*iu*iu*sx+3*iu*iu*u*c1x+3*iu*u*u*c2x+u*u*u*ex, by=iu*iu*iu*sy+3*iu*iu*u*c1y+3*iu*u*u*c2y+u*u*u*y0;
+      ctx.beginPath(); ctx.arc(bx,by,2,0,6.283); ctx.fillStyle=col(k,.8); ctx.fill();
+    }
+    drawHead(ctx,hx,hy,hr);
     for(let i=0;i<N;i++){
-      const a=Math.PI*(1.12+0.76*i/(N-1)), rr=meg?hr*1.2:hr;
-      const sx=hx+rr*Math.cos(a), sy=hy+rr*Math.sin(a);
+      /* position along the midline from nasion (front, right) to inion (back): 10-20 fractions;
+         lateral electrodes (F3, C3, P3, O1) sit a little lower on this side view */
+      const [sx,sy]=spot(i);
       const y0=ty0+(i+0.5)*rowH, amp=rowH*0.36, k=i/(N-1);
-      if(!narrow){
-        const mx=(sx+tx0)/2;
-        ctx.beginPath(); ctx.moveTo(sx,sy); ctx.bezierCurveTo(mx,sy,mx,y0,tx0-6,y0); ctx.strokeStyle=col(k,.18); ctx.stroke();
-        const u=(t*0.45+i*0.16)%1, iu=1-u;
-        const bx=iu*iu*iu*sx+3*iu*iu*u*mx+3*iu*u*u*mx+u*u*u*(tx0-6);
-        const by=iu*iu*iu*sy+3*iu*iu*u*sy+3*iu*u*u*y0+u*u*u*y0;
-        ctx.beginPath(); ctx.arc(bx,by,2,0,6.283); ctx.fillStyle=col(k,.8); ctx.fill();
-      }
       const v=this.sig(i,t);
       ctx.beginPath(); ctx.arc(sx,sy,8+Math.abs(v)*6,0,6.283); ctx.strokeStyle=col(k,.28); ctx.stroke();
       ctx.beginPath(); if(meg) ctx.rect(sx-4.5,sy-4.5,9,9); else ctx.arc(sx,sy,5,0,6.283); ctx.fillStyle=col(k,1); ctx.fill();
