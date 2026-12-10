@@ -410,6 +410,21 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
   .loc-credit{grid-column:1}
 }
 
+/* ---- mission ---- */
+.mission-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;align-items:center}
+.mission-text h2{margin:14px 0 22px}
+.mission-text p{color:var(--mute);font-size:1.05rem;line-height:1.7;margin:0 0 16px;max-width:640px}
+.tribute{margin:0;padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,rgba(58,134,255,.10),rgba(45,212,191,.05) 60%,transparent);position:relative}
+.tribute img{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin:0 0 18px;box-shadow:0 0 0 2px var(--void),0 0 0 4px rgba(58,134,255,.55),0 0 34px rgba(58,134,255,.35)}
+.tribute p{color:#b4bccf;font-size:15px;line-height:1.65;margin:10px 0 0}
+.tribute strong{color:var(--ink);font-weight:600}
+@media(max-width:900px){.mission-grid{grid-template-columns:1fr;gap:34px}}
+
+/* ---- section fade-in on scroll (added by script; content stays visible without it) ---- */
+.sfx>*{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*110ms)}
+.sfx.in>*{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.sfx>*{opacity:1;transform:none;transition:none}}
+
 /* ---- story / timeline ---- */
 #story{background:var(--void)}
 .timeline{list-style:none;margin:0;padding:34px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;position:relative}
@@ -582,6 +597,7 @@ dialog.viz[open]{animation:pop .3s ease}
 
   <div class="nav-links" id="navlinks">
     <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
+    <a href="#mission"><span class="l-en">Mission</span><span class="l-nl">Missie</span></a>
     <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
     <a href="#story"><span class="l-en">Story</span><span class="l-nl">Verhaal</span></a>
     <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
@@ -669,6 +685,31 @@ dialog.viz[open]{animation:pop .3s ease}
     </div>
 
 
+  </div>
+</section>
+
+<!-- ============ MISSION ============ -->
+<section class="band" id="mission">
+  <div class="wrap mission-grid">
+    <div class="mission-text">
+      <span class="eyebrow"><span class="aud-gen"><span class="l-en">Mission</span><span class="l-nl">Missie</span></span><span class="aud-pro">Mission</span></span>
+      <h2><span class="aud-gen"><span class="l-en">How does brain activity become thought?</span><span class="l-nl">Hoe wordt hersenactiviteit denken?</span></span><span class="aud-pro">Linking brain dynamics to cognition</span></h2>
+      <p class="aud-gen l-en">Our mission is to unravel how the activity of the brain relates to cognition: how remembering, paying attention and thinking arise from billions of nerve cells working together in rhythm — and what goes wrong when disease disturbs that teamwork.</p>
+      <p class="aud-gen l-nl">Onze missie is ontrafelen hoe de activiteit van het brein samenhangt met cognitie: hoe onthouden, opletten en denken ontstaan uit miljarden zenuwcellen die samen in een ritme werken — en wat er misgaat als ziekte dat samenspel verstoort.</p>
+      <p class="aud-pro">Our mission is to understand how large-scale brain dynamics relate to cognition — how oscillatory activity, functional connectivity and network organisation support memory, attention and thought — and how their disruption drives cognitive decline in neurological disease.</p>
+      <p class="aud-gen l-en">That cannot be done with existing tools alone. Innovation is part of the job: new ways to measure the brain, new ways to read its signals, and new models and treatments. We build the methods we need — and share them.</p>
+      <p class="aud-gen l-nl">Dat lukt niet met alleen de bestaande gereedschappen. Vernieuwing hoort bij het werk: nieuwe manieren om het brein te meten, om zijn signalen te lezen, en nieuwe modellen en behandelingen. We bouwen de methoden die we nodig hebben — en delen ze.</p>
+      <p class="aud-pro">This requires methodological innovation as much as application: new recording technology, connectivity and complexity measures that are robust to known confounds, mechanistic models that link scales, and interventions that test causality. We develop these methods and make them available to the field.</p>
+    </div>
+    <figure class="tribute">
+      <img src="img/people/cees-stam.webp" alt="Kees Stam" width="240" height="240" loading="lazy">
+      <figcaption>
+        <span class="eyebrow"><span class="l-en">Inspiration</span><span class="l-nl">Inspiratie</span></span>
+        <p class="aud-gen l-en">Much of this path was opened by <strong>Prof. Kees Stam</strong>. For decades he has been a great source of inspiration and an innovative force in clinical neurophysiology: he was among the first to study the brain as a network, developed new ways to measure how brain areas communicate, and inspired generations of researchers — including all of us.</p>
+        <p class="aud-gen l-nl">Veel van deze weg is gebaand door <strong>prof. Kees Stam</strong>. Al decennia is hij een grote inspirator en een innovatieve kracht in de klinische neurofysiologie: hij was een van de eersten die het brein als netwerk bestudeerden, ontwikkelde nieuwe manieren om te meten hoe hersengebieden communiceren, en inspireerde generaties onderzoekers — ook ons allemaal.</p>
+        <p class="aud-pro">Much of this work builds on <strong>Prof. Kees (C.J.) Stam</strong>, a great inspiration and innovative force in clinical neurophysiology over the past decades — from synchronization likelihood and the phase lag index to the early application of graph theory to EEG/MEG networks in neurological disease. He inspired generations of researchers, including all of us.</p>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
@@ -1017,6 +1058,7 @@ dialog.viz[open]{animation:pop .3s ease}
     <span>© <span id="yr"></span> The Dynamic Brain Lab · Amsterdam UMC</span>
     <div class="links">
       <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
+      <a href="#mission"><span class="l-en">Mission</span><span class="l-nl">Missie</span></a>
       <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
       <a href="#story"><span class="l-en">Story</span><span class="l-nl">Verhaal</span></a>
       <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
@@ -1540,6 +1582,21 @@ const io=new IntersectionObserver(es=>{
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+/* Sections fade in softly as they scroll into view; children follow one after another. */
+const sio=new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); sio.unobserve(e.target); } });
+},{threshold:0,rootMargin:'0px 0px -12% 0px'});
+function fadeSections(scope){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  scope.querySelectorAll('section.band > .wrap:not(.sfx)').forEach(w=>{
+    const r=w.getBoundingClientRect(); if(r.top<innerHeight*.9 && r.bottom>0) return;   /* already on screen: leave it */
+    [...w.children].forEach((ch,i)=>ch.style.setProperty('--d',Math.min(i,5)));
+    w.classList.add('sfx'); sio.observe(w);
+  });
+}
+fadeSections(document);
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{ if(n.nodeType===1) fadeSections(n.parentNode||document); }))).observe(document.getElementById('main'),{childList:true,subtree:true});
+
 function applyView(aud,lang,userAction){
   const eff=(aud==='pro')?'en':lang;
   root.setAttribute('data-aud',aud); root.setAttribute('data-ulang',lang); root.setAttribute('data-lang',eff); root.lang=eff;
@@ -1754,6 +1811,12 @@ function trace(ctx,buf,head,x0,x1,y0,amp,stroke,lw,dash){
   ctx.strokeStyle=stroke; ctx.lineWidth=lw; ctx.setLineDash(dash||[]); ctx.stroke(); ctx.setLineDash([]); ctx.lineWidth=1;
 }
 
+/* Draw the atlas head and shade its brain darker, so animated networks on top stay readable. */
+function headBackdrop(ctx,cx,cy,r,dim){
+  drawHead(ctx,cx,cy,r);
+  ctx.save(); ctx.translate(cx,cy); ctx.scale(r,r); brainPath(ctx); ctx.restore();
+  ctx.fillStyle='rgba(8,12,26,'+dim+')'; ctx.fill();
+}
 const VIZ={};
 
 /* ---- 01 MEASURE: sensors on a head, one scrolling trace per sensor ---- */
@@ -1824,11 +1887,11 @@ VIZ.analyse={
   draw(c,t){
     this.init();
     const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
-    const ry=Math.min(h*0.42,w*0.46), rx=ry*0.82, cx=w/2, cy=h/2+4;
-    ctx.lineWidth=1.4; ctx.strokeStyle=INK+'.22)'; ctx.fillStyle='rgba(17,26,50,.55)';
-    for(const s of[-1,1]){ ctx.beginPath(); ctx.ellipse(cx+s*rx*0.51,cy,rx*0.49,ry,0,0,6.283); ctx.fill(); ctx.stroke(); }
-    ctx.lineWidth=1;
-    const pos=this.nodes.map(([u,v])=>[cx+u*rx*0.92,cy+v*ry*0.88]);
+    /* side view of the head; the network sits on the opened brain (front = right) */
+    const hr=Math.min(w/2.55,(h-30)/2.1), cx=w/2-0.14*hr, cy=10+1.06*hr;   /* neck may run off the bottom */
+    headBackdrop(ctx,cx,cy,hr,.5);
+    const pos=this.nodes.map(([u,v])=>[cx+(-0.04+u*0.98)*hr,cy+(-0.27+v*0.58)*hr]);
+    const ry=0.5*hr;
     const d=this.d, str=new Array(pos.length).fill(0); let tot=0,tot0=0;
     for(const e of this.edges){ e.w=e.b*(1-d*(e.hub?0.65:0.22)); tot+=e.w; tot0+=e.b; str[e.i]+=e.w; str[e.j]+=e.w; }
     for(const e of this.edges){
@@ -1848,7 +1911,7 @@ VIZ.analyse={
         ctx.fillStyle=mix([45,212,191],[242,166,90],d,.14); ctx.fill();
         ctx.beginPath(); ctx.arc(x,y,rr,0,6.283); ctx.fillStyle=mix([232,236,246],[242,166,90],d,.95); ctx.fill();
       } else {
-        ctx.beginPath(); ctx.arc(x,y,rr,0,6.283); ctx.fillStyle=col((y-cy+ry)/(2*ry),.95); ctx.fill();
+        ctx.beginPath(); ctx.arc(x,y,rr,0,6.283); ctx.fillStyle=col((y-cy+0.27*hr+ry)/(2*ry),.95); ctx.fill();
       }
     }
     /* legend */
@@ -1896,17 +1959,20 @@ VIZ.simulate={
     this.init();
     const {ctx,w,h}=c; ctx.clearRect(0,0,w,h);
     const narrow=w<560, n=this.N;
-    let cx,cy,R,tx0,tx1,ty,amp;
-    if(narrow){ R=Math.min(w*0.3,h*0.24); cx=w/2; cy=R+22; tx0=16; tx1=w-16; ty=cy+R+(h-(cy+R))/2+6; amp=(h-(cy+R))*0.28; }
-    else { R=Math.min(h*0.36,w*0.2); cx=w*0.26; cy=h/2; tx0=w*0.52; tx1=w-22; ty=h/2+8; amp=h*0.28; }
-    const pts=[]; for(let i=0;i<n;i++){ const a=-Math.PI/2+6.283*i/n; pts.push([cx+R*Math.cos(a),cy+R*Math.sin(a)]); }
+    let hx,hy,hr,tx0,tx1,ty,amp;
+    if(narrow){ hr=Math.min(w/2.6,h*0.52/2.55); hx=w/2-0.14*hr; hy=1.06*hr+10; const b=hy+1.46*hr; tx0=16; tx1=w-16; ty=b+(h-b)/2+6; amp=(h-b)*0.28; }
+    else { hr=Math.min((h-20)/2.55,w*0.46/2.4); hx=14+1.02*hr; hy=h/2-0.2*hr; tx0=w*0.52; tx1=w-22; ty=h/2+8; amp=h*0.28; }
+    headBackdrop(ctx,hx,hy,hr,.55);
+    /* oscillators on a ring over the cortex; the arrow from the brain's centre is the order parameter */
+    const cx=hx-0.04*hr, cy=hy-0.25*hr, ex=0.64*hr, ey=0.42*hr, R=ey;
+    const pts=[]; for(let i=0;i<n;i++){ const a=-Math.PI/2+6.283*i/n; pts.push([cx+ex*Math.cos(a),cy+ey*Math.sin(a)]); }
     const ka=Math.min(1,this.K/3);
     ctx.beginPath(); for(let i=0;i<n;i++) for(let j=i+1;j<n;j++){ ctx.moveTo(pts[i][0],pts[i][1]); ctx.lineTo(pts[j][0],pts[j][1]); }
     ctx.strokeStyle=col(.5,.02+.07*ka); ctx.stroke();
-    ctx.beginPath(); ctx.arc(cx,cy,R*0.6,0,6.283); ctx.strokeStyle=MUTE+'.22)'; ctx.setLineDash([3,4]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.beginPath(); ctx.arc(cx,cy,R*0.6,0,6.283); ctx.strokeStyle=INK+'.3)'; ctx.setLineDash([3,4]); ctx.stroke(); ctx.setLineDash([]);
     for(let i=0;i<n;i++){
       const b=(1+Math.cos(this.th[i]))/2, [x,y]=pts[i];
-      ctx.beginPath(); ctx.arc(x,y,4+5*b,0,6.283); ctx.fillStyle=col(i/n,.22+.78*b); ctx.fill();
+      ctx.beginPath(); ctx.arc(x,y,3.5+4.5*b,0,6.283); ctx.fillStyle=col(i/n,.3+.7*b); ctx.fill();
     }
     const L=R*0.6*this.r, ax=cx+L*Math.cos(this.psi), ay=cy+L*Math.sin(this.psi);
     ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(ax,ay); ctx.strokeStyle=INK+'.9)'; ctx.lineWidth=2.4; ctx.stroke(); ctx.lineWidth=1;
