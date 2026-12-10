@@ -1038,6 +1038,118 @@ const REDUCE_3D = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const C_LOW=new THREE.Color('#0a2233'), C_MID=new THREE.Color('#2DD4BF'), C_HI=new THREE.Color('#7C6BFF');
 function ramp(t,out){ if(t<0.5){out.copy(C_LOW).lerp(C_MID,t*2);} else{out.copy(C_MID).lerp(C_HI,(t-0.5)*2);} }
 
+/* ------------------------------------------------------------------
+   A communication network riding on the waves: brain regions (points) laid out
+   as two hemispheres seen from above, links between them, small 'messages'
+   travelling along the links, and now and then a link that briefly fails.
+------------------------------------------------------------------ */
+function makeNetwork(scene,heightAt,opt){
+  const o=Object.assign({cx:9,cz:1.6,hw:1.85,hl:3.3,gap:.4,n:34,lift:.5,tilt:.9},opt);
+  /* tilt: the back of the 'brain' floats a little higher, so the shape reads from the low camera angle */
+  let seed=20261210; const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+
+  /* nodes: spread evenly inside two egg-shaped hemispheres */
+  const nodes=[];
+  for(let tries=0; nodes.length<o.n && tries<20000; tries++){
+    const side=nodes.length%2?1:-1;
+    const u=R()*2-1, v=R()*2-1;
+    const taper=1-0.22*v;                                   /* narrower at the back */
+    if(u*u+v*v>1) continue;
+    const x=o.cx+side*(o.gap/2+o.hw*(1+u*taper)*0.98), z=o.cz+v*o.hl;
+    if(nodes.some(n=>Math.hypot(n.x-x,n.z-z)<o.hl*0.24)) continue;
+    nodes.push({x,z,side});
+  }
+  /* links: each node to its nearest neighbours in the same hemisphere, plus a few across the midline */
+  const edges=[], key=new Set();
+  const add=(a,b,cross)=>{ const k=a<b?a+'-'+b:b+'-'+a; if(a===b||key.has(k)) return; key.add(k); edges.push({a,b,cross,fail:0}); };
+  nodes.forEach((n,i)=>{
+    nodes.map((m,j)=>({j,d:m.side===n.side?Math.hypot(m.x-n.x,m.z-n.z):1e9})).sort((p,q)=>p.d-q.d).slice(1,4).filter(e=>e.d<o.hl*0.62).forEach(e=>add(i,e.j,false));
+  });
+  const near=s=>nodes.map((n,i)=>({i,d:Math.abs(n.x-o.cx),z:n.z,s:n.side})).filter(n=>n.s===s).sort((p,q)=>p.d-q.d).slice(0,4).sort((p,q)=>p.z-q.z);
+  const L=near(-1), Rr=near(1);
+  for(let k=0;k<Math.min(L.length,Rr.length);k++) add(L[k].i,Rr[k].i,true);
+
+  /* soft round sprite for points */
+  const cv=document.createElement('canvas'); cv.width=cv.height=64;
+  const g=cv.getContext('2d'), rg=g.createRadialGradient(32,32,0,32,32,32);
+  rg.addColorStop(0,'rgba(255,255,255,1)'); rg.addColorStop(.25,'rgba(255,255,255,.85)'); rg.addColorStop(1,'rgba(255,255,255,0)');
+  g.fillStyle=rg; g.fillRect(0,0,64,64);
+  const sprite=new THREE.CanvasTexture(cv);
+
+  const TEAL=new THREE.Color('#2DD4BF'), VIOLET=new THREE.Color('#7C6BFF'), AMBER=new THREE.Color('#F2A65A'), c=new THREE.Color();
+  const span=o.hw*2+o.gap;
+  const tint=(x,out)=>out.copy(TEAL).lerp(VIOLET,Math.min(1,Math.max(0,(x-o.cx+span/2)/span)));
+
+  /* nodes */
+  const nPos=new Float32Array(nodes.length*3), nCol=new Float32Array(nodes.length*3);
+  nodes.forEach((n,i)=>{ tint(n.x,c); nCol.set([c.r,c.g,c.b],i*3); });
+  const nGeo=new THREE.BufferGeometry();
+  nGeo.setAttribute('position',new THREE.BufferAttribute(nPos,3)); nGeo.setAttribute('color',new THREE.BufferAttribute(nCol,3));
+  scene.add(new THREE.Points(nGeo,new THREE.PointsMaterial({size:.55,map:sprite,vertexColors:true,transparent:true,opacity:.9,depthWrite:false,blending:THREE.AdditiveBlending})));
+
+  /* links */
+  const ePos=new Float32Array(edges.length*6), eCol=new Float32Array(edges.length*6);
+  const eGeo=new THREE.BufferGeometry();
+  eGeo.setAttribute('position',new THREE.BufferAttribute(ePos,3)); eGeo.setAttribute('color',new THREE.BufferAttribute(eCol,3));
+  scene.add(new THREE.LineSegments(eGeo,new THREE.LineBasicMaterial({vertexColors:true,transparent:true,opacity:.55,depthWrite:false,blending:THREE.AdditiveBlending})));
+
+  /* faint outline of the two hemispheres */
+  const OL=48, outline=[];
+  for(const side of[-1,1]) for(let k=0;k<OL;k++){
+    const a=k/OL*Math.PI*2, v=Math.sin(a), u=Math.cos(a), taper=1-0.22*v;
+    outline.push({x:o.cx+side*(o.gap/2+o.hw*(1+u*taper)*1.06), z:o.cz+v*o.hl*1.08, side, k});
+  }
+  const oPos=new Float32Array(outline.length*2*3);
+  const oGeo=new THREE.BufferGeometry(); oGeo.setAttribute('position',new THREE.BufferAttribute(oPos,3));
+  scene.add(new THREE.LineSegments(oGeo,new THREE.LineBasicMaterial({color:0x8A93AD,transparent:true,opacity:.22,depthWrite:false})));
+
+  /* messages travelling along links */
+  const P=14, pulses=[], pPos=new Float32Array(P*3);
+  for(let k=0;k<P;k++) pulses.push({e:Math.floor(R()*edges.length),u:R(),v:.35+R()*.45,dir:R()<.5?1:-1});
+  const pGeo=new THREE.BufferGeometry(); pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+  scene.add(new THREE.Points(pGeo,new THREE.PointsMaterial({size:.42,map:sprite,color:0xE8ECF6,transparent:true,opacity:.85,depthWrite:false,blending:THREE.AdditiveBlending})));
+
+  let lastS=0, nextFail=3.5;
+  const y=new Float32Array(nodes.length);
+  return {update(t,s){
+    const dt=Math.max(0,Math.min(.1,s-lastS)); lastS=s;
+    nodes.forEach((n,i)=>{ y[i]=heightAt(n.x,n.z,t)*.8+o.lift-(n.z-o.cz)*o.tilt; nPos[i*3]=n.x; nPos[i*3+1]=y[i]; nPos[i*3+2]=n.z; });
+    nGeo.attributes.position.needsUpdate=true;
+    outline.forEach((q,i)=>{
+      const nx=outline[(q.side<0?0:OL)+((q.k+1)%OL)];
+      const y1=heightAt(q.x,q.z,t)*.8+o.lift-(q.z-o.cz)*o.tilt, y2=heightAt(nx.x,nx.z,t)*.8+o.lift-(nx.z-o.cz)*o.tilt;
+      oPos.set([q.x,y1,q.z,nx.x,y2,nx.z],i*6);
+    });
+    oGeo.attributes.position.needsUpdate=true;
+
+    /* every few seconds one link fails for a moment: it dims, turns amber, then recovers */
+    if(s>nextFail){ edges[Math.floor(R()*edges.length)].fail=1; nextFail=s+4+R()*4; }
+    edges.forEach((e,k)=>{
+      if(e.fail>0) e.fail=Math.max(0,e.fail-dt/2.2);
+      const A=nodes[e.a], B=nodes[e.b];
+      ePos.set([A.x,y[e.a],A.z,B.x,y[e.b],B.z],k*6);
+      const f=e.fail, dip=f>0?Math.sin(Math.PI*Math.min(1,f*1.15)):0;  /* 0→1→0 over the failure */
+      const base=e.cross?.55:.8;
+      tint(A.x,c); c.lerp(AMBER,dip).multiplyScalar(base*(1-0.75*dip)); eCol.set([c.r,c.g,c.b],k*6);
+      tint(B.x,c); c.lerp(AMBER,dip).multiplyScalar(base*(1-0.75*dip)); eCol.set([c.r,c.g,c.b],k*6+3);
+    });
+    eGeo.attributes.position.needsUpdate=true; eGeo.attributes.color.needsUpdate=true;
+
+    pulses.forEach((p,k)=>{
+      p.u+=dt*p.v;
+      if(p.u>=1 || edges[p.e].fail>0){            /* arrived (or link failed): hop to a link of the reached node */
+        const e=edges[p.e], at=p.dir>0?e.b:e.a;
+        const nextE=edges.map((x,i)=>i).filter(i=>i!==p.e&&(edges[i].a===at||edges[i].b===at)&&edges[i].fail===0);
+        p.e=nextE.length?nextE[Math.floor(R()*nextE.length)]:Math.floor(R()*edges.length);
+        p.dir=edges[p.e].a===at?1:-1; p.u=0; p.v=.35+R()*.45;
+      }
+      const e=edges[p.e], u=p.dir>0?p.u:1-p.u, A=nodes[e.a], B=nodes[e.b];
+      pPos[k*3]=A.x+(B.x-A.x)*u; pPos[k*3+1]=y[e.a]+(y[e.b]-y[e.a])*u+.02; pPos[k*3+2]=A.z+(B.z-A.z)*u;
+    });
+    pGeo.attributes.position.needsUpdate=true;
+  }};
+}
+
 function makeWave(canvas,opts){
   const o=Object.assign({seg:64,size:60,amp:2.6,speed:.18,camY:9,camZ:15,parallax:true,freq:.055,light:1},opts);
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
@@ -1064,13 +1176,16 @@ function makeWave(canvas,opts){
   const d2=new THREE.DirectionalLight(0x7C6BFF,o.light*0.5);d2.position.set(10,6,-8);scene.add(d2);
 
   const tmp=new THREE.Color();
+  function heightAt(x,z,t){
+    const f=o.freq;
+    return (noise.n2(x*f+t, z*f) + noise.n2(x*f*2.1-t*0.6, z*f*2.1+t*0.3)*0.4)*o.amp;
+  }
+  const net=o.network?makeNetwork(scene,heightAt,o.network):null;
   function field(t){
-    const amp=o.amp, f=o.freq;
+    const amp=o.amp;
     for(let i=0;i<cnt;i++){
       const x=bx[i], z=bz[i];
-      let h=noise.n2(x*f+t, z*f);
-      h+=noise.n2(x*f*2.1-t*0.6, z*f*2.1+t*0.3)*0.4;
-      h*=amp; pos.setY(i,h);
+      const h=heightAt(x,z,t); pos.setY(i,h);
       ramp(Math.min(1,Math.max(0,(h/amp+1.3)/2.6)),tmp);
       colors[i*3]=tmp.r;colors[i*3+1]=tmp.g;colors[i*3+2]=tmp.b;
     }
@@ -1087,7 +1202,8 @@ function makeWave(canvas,opts){
   function frame(now){
     raf=0;
     if(last) clock+=Math.min(now-last,100); last=now;
-    resize(); field(REDUCE_3D?0:clock/1000*o.speed);
+    const t=REDUCE_3D?0:clock/1000*o.speed;
+    resize(); field(t); if(net) net.update(t,REDUCE_3D?0:clock/1000);
     if(o.parallax){px+=(tx-px)*.04;py+=(ty-py)*.04;cam.position.x=px*6;cam.position.y=o.camY-py*3;cam.lookAt(0,-1,0);}
     renderer.render(scene,cam);
     if(!REDUCE_3D) schedule();
@@ -1098,7 +1214,8 @@ function makeWave(canvas,opts){
   document.addEventListener('visibilitychange',()=>{ document.hidden?pause():schedule(); });
   raf=requestAnimationFrame(frame);
 }
-makeWave(document.getElementById('wave'),{seg: innerWidth<640?40:70, amp:2.7, camY:9, camZ:15, light:.62});
+makeWave(document.getElementById('wave'),{seg: innerWidth<640?40:70, amp:2.7, camY:9, camZ:15, light:.62,
+  network: innerWidth<640 ? {cx:2.2,cz:-4.5,hw:1.5,hl:2.6,n:24} : {}});
 }
 
 /* ==================================================================
