@@ -37,6 +37,14 @@
   const initials = (name) => { const p = name.replace(/\b[A-Z]\.\s*/g, '').split(/\s+/).filter(w => /^[A-Z]/.test(w)); return (p[0][0] + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase(); };
   const shortName = (name) => name.replace(/\s+[A-Z]\.(\s*[A-Z]\.)*/g, '');
 
+  /* Portraits: taken from the People section (people.html), so a photo added there appears here too. */
+  const photoOf = (name) => {
+    for (const d of document.querySelectorAll('#people-container .person[data-member]'))
+      if (d.dataset.member === name) { const im = d.querySelector('img'); return im ? im.getAttribute('src') : null; }
+    return null;
+  };
+  document.addEventListener('dbl:people', () => { if (nodes.length) draw(); });
+
   /* ---------- styles (scoped to #network) ---------- */
   const css = el('style');
   css.textContent = `
@@ -52,6 +60,9 @@
 #network .net-node:focus-visible circle.ring,#network .net-node.on circle.ring{opacity:1}
 #network .net-node text{font-family:var(--body);fill:var(--ink);font-size:12.5px;text-anchor:middle;pointer-events:none;transition:opacity .2s;paint-order:stroke;stroke:var(--void);stroke-width:4px;stroke-linejoin:round}
 #network .net-node text.ini{fill:var(--void);font-weight:600;font-size:12px;dominant-baseline:central;stroke:none}
+#network .net-node image.face{pointer-events:none;transition:opacity .2s}
+#network .net-node circle.edge-ring{fill:none;stroke:var(--tide);stroke-width:1.5;opacity:.7;pointer-events:none}
+#network svg.focus .net-node.dim image.face,#network svg.focus .net-node.dim circle.edge-ring{opacity:.2}
 #network .net-node.none circle.body{fill:var(--panel);stroke:var(--line)}
 #network .net-node.none text.ini{fill:var(--mute)}
 #network svg.focus .net-node.dim circle.body,#network svg.focus .net-node.dim text{opacity:.2}
@@ -179,9 +190,17 @@
       const gr = sv('g', { class: 'net-node' + (n.papers.length ? '' : ' none'), tabindex: 0, role: 'button', transform: `translate(${n.x},${n.y})` });
       gr.setAttribute('aria-label', `${n.name}, ${count(n.papers.length)}`);
       gr.append(sv('circle', { class: 'ring', r: n.r + 5 }), sv('circle', { class: 'body', r: n.r }));
-      const ini = sv('text', { class: 'ini' }); ini.textContent = initials(n.name);
       const lab = sv('text', { y: n.r + 17 }); lab.textContent = shortName(n.name);
-      gr.append(ini, lab);
+      const src = photoOf(n.name);
+      if (src) {
+        /* portrait from the People section, cut to a circle */
+        const id = 'net-face-' + nodes.indexOf(n), cp = sv('clipPath', { id }); cp.append(sv('circle', { r: n.r }));
+        const img = sv('image', { href: src, x: -n.r, y: -n.r, width: 2 * n.r, height: 2 * n.r, preserveAspectRatio: 'xMidYMid slice', 'clip-path': `url(#${id})`, class: 'face' });
+        gr.append(cp, img, sv('circle', { class: 'edge-ring', r: n.r }), lab);
+      } else {
+        const ini = sv('text', { class: 'ini' }); ini.textContent = initials(n.name);
+        gr.append(ini, lab);
+      }
       gr.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(n); } });
       drag(gr, n);
       n.g = gr; svg.append(gr);

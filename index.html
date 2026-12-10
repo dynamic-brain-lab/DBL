@@ -312,6 +312,13 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 }
 .project:hover{border-color:rgba(58,134,255,.45)}
 .project[id]{scroll-margin-top:100px}
+/* background picture: dimmed and softened, strongest on the right, so the text on the left stays readable */
+.project.has-bg{position:relative;overflow:hidden;isolation:isolate}
+.project.has-bg::before{content:"";position:absolute;inset:-12px;z-index:-2;background:var(--bg) right center/cover no-repeat;filter:blur(var(--blur,1px)) saturate(.9) brightness(1.05);transition:transform .8s ease,filter .4s}
+.project.has-bg::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,9,18,.93) 0%,rgba(6,9,18,.8) 42%,rgba(6,9,18,.15) 100%)}
+.project.has-bg:hover::before{transform:scale(1.03);filter:blur(var(--blur,1px)) saturate(1.1) brightness(1.25)}
+.project.has-bg p{color:#b4bccf}
+@media(max-width:760px){.project.has-bg::after{background:rgba(6,9,18,.84)}}
 .project .acr{font-family:var(--display);font-weight:600;font-size:1.05rem;letter-spacing:.01em}
 .project .acr span{display:block;font-family:var(--mono);font-size:11px;color:var(--tide);letter-spacing:.1em;margin-top:6px;text-transform:uppercase}
 .project p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
@@ -319,11 +326,11 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 
 /* ---- funders ---- */
 .funders{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.funders span{
+.funders span,.funders a{
   font-family:var(--mono);font-size:12.5px;color:var(--mute);
   border:1px solid var(--line);border-radius:999px;padding:8px 15px;transition:color .2s,border-color .2s;
 }
-.funders span:hover{color:var(--ink);border-color:var(--tide)}
+.funders a:hover{color:var(--ink);border-color:var(--tide)}
 .note{font-size:13px;color:var(--mute);font-style:italic;margin-top:22px;line-height:1.55;max-width:640px}
 
 /* ---- participate ---- */
@@ -419,9 +426,6 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 .phase .era{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:color-mix(in srgb,var(--tide) calc(100% - var(--i)*33%),var(--pulse));text-transform:uppercase}
 .phase h3{font-size:1.18rem;line-height:1.3;margin:10px 0 10px}
 .phase p{color:var(--mute);font-size:14.8px;line-height:1.6;margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.chip{font-family:var(--mono);font-size:11.5px;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 10px;transition:border-color .2s,color .2s}
-.chip:hover{border-color:var(--pulse);color:#fff}
 .trend{margin:64px 0 0;padding:26px 28px 20px;background:var(--abyss);border:1px solid var(--line);border-radius:16px}
 .trend-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;margin-bottom:8px}
 .trend h3{font-size:1.1rem;margin:0}
@@ -664,7 +668,6 @@ dialog.viz[open]{animation:pop .3s ease}
       </div>
     </div>
 
-    <a class="why-next reveal" href="#research"><span class="aud-gen"><span class="l-en">That is why our research follows four steps: measure, analyse, simulate and stimulate</span><span class="l-nl">Daarom volgt ons onderzoek vier stappen: meten, analyseren, simuleren en stimuleren</span></span><span class="aud-pro">From this follow our four threads: measure, analyse, simulate, stimulate</span><i>→</i></a>
 
   </div>
 </section>
@@ -757,38 +760,34 @@ dialog.viz[open]{animation:pop .3s ease}
         <span class="era">2005 – 2012</span>
         <h3><span class="aud-gen"><span class="l-en">Seeing the network</span><span class="l-nl">Het netwerk zichtbaar maken</span></span><span class="aud-pro">Source-space network methods</span></h3>
         <p class=" aud-gen l-en">We developed ways to turn MEG recordings into maps of brain activity — and of which brain areas communicate with each other.</p><p class=" aud-gen l-nl">We ontwikkelden manieren om MEG-metingen om te zetten in kaarten van hersenactiviteit — en van welke hersengebieden met elkaar communiceren.</p><p class=" aud-pro">Beamformer source reconstruction and atlas-based, leakage-insensitive connectivity (PLI) made frequency-specific whole-brain networks measurable.</p>
-        <div class="chips"><a class="chip" href="https://doi.org/10.1002/hbm.20102" target="_blank" rel="noopener">Hillebrand 2005</a><a class="chip" href="https://doi.org/10.1016/j.neuroimage.2011.11.005" target="_blank" rel="noopener">Hillebrand 2012</a></div>
       </li>
       <li class="phase" style="--i:1">
         <span class="node" aria-hidden="true"></span>
         <span class="era"><span class="l-en">2010s</span><span class="l-nl">jaren 2010</span></span>
         <h3><span class="aud-gen"><span class="l-en">Networks in disease</span><span class="l-nl">Netwerken bij ziekte</span></span><span class="aud-pro">Network phenotypes of disease</span></h3>
         <p class=" aud-gen l-en">We mapped how brain networks change in Alzheimer's disease, epilepsy, MS and Parkinson's disease — and a computer model showed why the busiest hubs are hit hardest.</p><p class=" aud-gen l-nl">We brachten in kaart hoe hersennetwerken veranderen bij alzheimer, epilepsie, MS en parkinson — en een computermodel liet zien waarom juist de drukste knooppunten het hardst geraakt worden.</p><p class=" aud-pro">Graph-theoretic network analysis across neurological disease; a neural mass model showed that activity-dependent degeneration explains hub vulnerability in AD.</p>
-        <div class="chips"><a class="chip" href="https://doi.org/10.1371/journal.pcbi.1002582" target="_blank" rel="noopener">de Haan 2012</a></div>
       </li>
       <li class="phase" style="--i:2">
         <span class="node" aria-hidden="true"></span>
         <span class="era">2020 – 2023</span>
         <h3><span class="aud-gen"><span class="l-en">From pattern to mechanism</span><span class="l-nl">Van patroon naar mechanisme</span></span><span class="aud-pro">Mechanisms and markers</span></h3>
         <p class=" aud-gen l-en">Computer models linked overactive brain cells to the slowing of brain rhythms, and new measures captured the balance between excitation and inhibition.</p><p class=" aud-gen l-nl">Computermodellen verbonden overactieve hersencellen met het trager worden van hersenritmes, en nieuwe maten legden de balans tussen prikkeling en remming vast.</p><p class=" aud-pro">Multiscale neural mass models link neuronal hyperactivity to oscillatory slowing; MEG markers of E/I balance and network complexity for early-stage AD.</p>
-        <div class="chips"><a class="chip" href="https://doi.org/10.1186/s13195-022-01041-4" target="_blank" rel="noopener">van Nifterick 2022</a><a class="chip" href="https://doi.org/10.1162/netn_a_00224" target="_blank" rel="noopener">Scheijbeler 2022</a><a class="chip" href="https://doi.org/10.1038/s41598-023-33973-8" target="_blank" rel="noopener">van Nifterick 2023</a></div>
       </li>
       <li class="phase" style="--i:3">
         <span class="node" aria-hidden="true"></span>
         <span class="era"><span class="l-en">2024 – now</span><span class="l-nl">2024 – nu</span></span>
         <h3><span class="aud-gen"><span class="l-en">From mechanism to treatment</span><span class="l-nl">Van mechanisme naar behandeling</span></span><span class="aud-pro">Towards intervention</span></h3>
         <p class=" aud-gen l-en">Network changes turn out to start before symptoms, our measures hold up in new patient groups — and we now test model-guided brain stimulation in patients.</p><p class=" aud-gen l-nl">Netwerkveranderingen blijken al vóór de klachten te beginnen, onze maten houden stand in nieuwe patiëntgroepen — en we testen nu modelgestuurde hersenstimulatie bij patiënten.</p><p class=" aud-pro">Pre-symptomatic network changes in autosomal dominant AD, replicated connectivity markers, wearable OPM-MEG, and model-guided stimulation trials (TMSLA, ELEKTRA).</p>
-        <div class="chips"><a class="chip" href="https://doi.org/10.1093/braincomms/fcae423" target="_blank" rel="noopener">van Nifterick 2024</a><a class="chip" href="https://doi.org/10.1162/IMAG.a.1113" target="_blank" rel="noopener">Scheijbeler 2026</a><a class="chip" href="#tmsla">TMSLA</a><a class="chip" href="#elektra">ELEKTRA</a></div>
       </li>
     </ol>
 
     <figure class="trend reveal" id="trend" hidden>
       <div class="trend-head">
         <h3><span class="aud-gen"><span class="l-en">Where our work is heading</span><span class="l-nl">Waar ons werk naartoe gaat</span></span><span class="aud-pro">Shift in output</span></h3>
-        <div class="legend"><span><i style="background:var(--tide)"></i><span class="l-en">Computer models</span><span class="l-nl">Computermodellen</span></span><span><i style="background:var(--pulse)"></i><span class="l-en">Brain stimulation</span><span class="l-nl">Hersenstimulatie</span></span></div>
+        <div class="legend"><span><i style="background:#ECE2CA"></i><span class="l-en">EEG/MEG analysis</span><span class="l-nl">EEG/MEG-analyse</span></span><span><i style="background:var(--tide)"></i><span class="l-en">Computer models</span><span class="l-nl">Computermodellen</span></span><span><i style="background:var(--pulse)"></i><span class="l-en">Brain stimulation</span><span class="l-nl">Hersenstimulatie</span></span></div>
       </div>
-      <svg id="trend-svg" viewBox="0 0 720 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Share of publications per year on computer models and on brain stimulation"></svg>
-      <figcaption class=" aud-gen l-en">Share of our publications about computer models and about brain stimulation, per 3-year window (2015–2017 up to now). Based on automatic topic labels, so read it as a trend rather than exact numbers.</figcaption><figcaption class=" aud-gen l-nl">Aandeel van onze publicaties over computermodellen en over hersenstimulatie, per periode van 3 jaar (2015–2017 tot nu). Gebaseerd op automatische onderwerplabels: lees het als trend, niet als exacte getallen.</figcaption><figcaption class=" aud-pro">Proportion of lab publications labelled computational modelling / excitation–inhibition, and brain stimulation (TMS, tACS, tDCS, e-field modelling), 3-year trailing windows from 2015–2017; automatic labels from the publication catalogue.</figcaption>
+      <svg id="trend-svg" viewBox="0 0 720 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Share of publications on EEG/MEG analysis, computer models and brain stimulation"></svg>
+      <figcaption class=" aud-gen l-en">Share of our publications about EEG/MEG analysis, computer models and brain stimulation, per 3-year window (2015–2017 up to now). Based on automatic topic labels, so read it as a trend rather than exact numbers.</figcaption><figcaption class=" aud-gen l-nl">Aandeel van onze publicaties over EEG/MEG-analyse, computermodellen en hersenstimulatie, per periode van 3 jaar (2015–2017 tot nu). Gebaseerd op automatische onderwerplabels: lees het als trend, niet als exacte getallen.</figcaption><figcaption class=" aud-pro">Proportion of lab publications labelled EEG/MEG (incl. OPM-MEG), computational modelling / excitation–inhibition, and brain stimulation (TMS, tACS, tDCS, e-field modelling), 3-year trailing windows from 2015–2017; automatic labels from the publication catalogue.</figcaption>
     </figure>
   </div>
 </section>
@@ -804,28 +803,28 @@ dialog.viz[open]{animation:pop .3s ease}
       <p class="aud-pro">New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials.</p>
     </div>
     <div class="projects reveal">
-      <div class="project">
+      <div class="project has-bg" style="--bg:url(img/projects/opm-meg.webp)">
         <div class="acr">OPM-MEG<span><span class="l-en">with Cerca</span><span class="l-nl">met Cerca</span></span></div>
         <p class="aud-gen l-en">A new kind of brain scanner: a lightweight helmet instead of a large, fixed machine. It fits every head size, lets people move, and can pick up activity from deeper parts of the brain. Developed together with Cerca Magnetics, led by Arjan Hillebrand.</p>
         <p class="aud-gen l-nl">Een nieuw soort hersenscanner: een lichte helm in plaats van een groot, vast apparaat. Hij past op elk hoofd, je mag erin bewegen en hij kan activiteit uit diepere delen van de hersenen oppikken. Ontwikkeld samen met Cerca Magnetics, onder leiding van Arjan Hillebrand.</p>
         <p class="aud-pro">Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
         <div class="yrs"><span class="l-en">Ongoing</span><span class="l-nl">Lopend</span></div>
       </div>
-      <div class="project" id="tmsla">
+      <div class="project has-bg" style="--bg:url(img/projects/tmsla.webp)" id="tmsla">
         <div class="acr">TMSLA<span><span class="l-en">RCT · recruiting</span><span class="l-nl">RCT · werving loopt</span></span></div>
         <p class="aud-gen l-en">Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href="#participate" style="color:var(--tide)">Want to take part? →</a></p>
         <p class="aud-gen l-nl">Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href="#participate" style="color:var(--tide)">Wilt u meedoen? →</a></p>
         <p class="aud-pro">A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease — an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="#participate" style="color:var(--tide)">Refer a patient →</a></p>
         <div class="yrs"><span class="l-en">Recruiting</span><span class="l-nl">Werving</span></div>
       </div>
-      <div class="project" id="elektra">
+      <div class="project has-bg" style="--bg:url(img/projects/elektra.webp)" id="elektra">
         <div class="acr">ELEKTRA<span>ZonMw</span></div>
         <p class="aud-gen l-en">Brain stimulation at home: a personal treatment with weak electrical currents that adapts to the user's own brain activity, and that patients can apply themselves.</p>
         <p class="aud-gen l-nl">Hersenstimulatie thuis: een persoonlijke behandeling met zwakke stroompjes die zich aanpast aan de eigen hersenactiviteit, en die patiënten zelf kunnen toepassen.</p>
         <p class="aud-pro">Personalised, adaptive home-based transcranial alternating current stimulation — moving tACS out of the lab and into a closed-loop protocol patients can run themselves.</p>
         <div class="yrs">2026 – 2029</div>
       </div>
-      <div class="project">
+      <div class="project has-bg" style="--bg:url(img/projects/eeglab.webp)">
         <div class="acr">EEGlab<span><span class="l-en">Trial analysis</span><span class="l-nl">Trial-analyse</span></span></div>
         <p class="aud-gen l-en">For medicine studies that run in several hospitals at once, we analyse the brain measurements (EEG) centrally — without knowing who received which treatment, so the results stay objective.</p>
         <p class="aud-gen l-nl">Voor geneesmiddelenstudies die in meerdere ziekenhuizen tegelijk lopen, analyseren we de hersenmetingen (EEG) centraal — zonder te weten wie welke behandeling kreeg, zodat de resultaten objectief blijven.</p>
@@ -856,8 +855,8 @@ dialog.viz[open]{animation:pop .3s ease}
       <p class="l-en" style="color:var(--mute);max-width:620px;margin:0">Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.</p>
       <p class="l-nl" style="color:var(--mute);max-width:620px;margin:0">Ons werk wordt gesteund door publieke onderzoeksfinanciers. Daarnaast doet het EEGlab centrale, geblindeerde EEG-analyses voor klinische studies van bedrijven.</p>
       <div class="funders">
-        <span>ZonMw</span><span>NWO</span><span>Alzheimer Nederland</span><span>Stichting VUmc funds</span>
-        <span>Hersenstichting</span><span>Health~Holland</span><span>Collectebussenfonds</span><span>Amsterdam Neuroscience</span>
+        <a href="https://www.zonmw.nl/" target="_blank" rel="noopener">ZonMw</a><a href="https://www.nwo.nl/" target="_blank" rel="noopener">NWO</a><a href="https://www.alzheimer-nederland.nl/" target="_blank" rel="noopener">Alzheimer Nederland</a><span>Stichting VUmc funds</span>
+        <a href="https://www.hersenstichting.nl/" target="_blank" rel="noopener">Hersenstichting</a><a href="https://www.health-holland.com/" target="_blank" rel="noopener">Health~Holland</a><span>Collectebussenfonds</span><a href="https://amsterdamneuroscience.nl/" target="_blank" rel="noopener">Amsterdam Neuroscience</a>
       </div>
     </div>
   </div>
@@ -1453,10 +1452,10 @@ window.DBL=(function(){
 /* Story: trend chart, computed from the publication catalogue (kept current by the sync) */
 (function(){
   const fig=document.getElementById('trend'), svg=document.getElementById('trend-svg'); if(!fig||!svg) return;
-  const MODEL=['Computational modelling','Excitation–inhibition'], STIM=['Brain stimulation','TMS','tACS','tDCS','Electric-field modelling'];
+  const EM=['EEG','MEG','OPM-MEG'], MODEL=['Computational modelling','Excitation–inhibition'], STIM=['Brain stimulation','TMS','tACS','tDCS','Electric-field modelling'];
   fetch('publications.json').then(r=>r.ok?r.json():Promise.reject()).then(data=>{
     const by={};
-    data.forEach(p=>{ if(!p.year||p.year<2015) return; const b=by[p.year]||(by[p.year]={n:0,m:0,s:0}); b.n++;
+    data.forEach(p=>{ if(!p.year||p.year<2015) return; const b=by[p.year]||(by[p.year]={n:0,m:0,s:0,e:0}); b.n++; if(p.topics.some(t=>EM.includes(t))) b.e++;
       if(p.topics.some(t=>MODEL.includes(t))) b.m++; if(p.topics.some(t=>STIM.includes(t))) b.s++; });
     const all=Object.keys(by).map(Number).sort((a,b)=>a-b); if(all.length<4) return;
     /* small numbers per year: use a 3-year trailing window so the line shows the trend, not the noise */
@@ -1465,21 +1464,21 @@ window.DBL=(function(){
     const W=Math.max(300,Math.round(svg.getBoundingClientRect().width)||720),H=W<520?210:230,L=44,Rm=18,T=16,B=34,narrow=W<520;
     svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
     const share=k=>years.map(y=>win(y,k)/win(y,'n'));
-    const m=share('m'), s=share('s'), top=Math.max(.1,Math.ceil(Math.max(...m,...s)*20)/20), stepV=top<=.2?.05:.1;
+    const e=share('e'), m=share('m'), s=share('s'), top=Math.max(.1,Math.ceil(Math.max(...e,...m,...s)*20)/20), stepV=top<=.2?.05:.1;
     const X=i=>L+(W-L-Rm)*i/(years.length-1), Y=v=>T+(H-T-B)*(1-v/top);
     let out='';
     for(let v=0;v<=top+1e-9;v+=stepV){ out+=`<line x1="${L}" x2="${W-Rm}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(138,147,173,.14)"/>`;
       out+=`<text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="11" fill="#8A93AD">${Math.round(v*100)}%</text>`; }
     years.forEach((y,i)=>{ if(!narrow||i%2===(years.length-1)%2) out+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="#8A93AD">${y}</text>`; });
-    const line=(vals,col,id)=>{
+    const line=(vals,col,id,fa=.28)=>{
       const pts=vals.map((v,i)=>[X(i),Y(v)]);
       let d=`M${pts[0][0]},${pts[0][1]}`; for(let i=1;i<pts.length;i++){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i],cx=(x0+x1)/2; d+=` C${cx},${y0} ${cx},${y1} ${x1},${y1}`; }
       const area=d+` L${pts[pts.length-1][0]},${Y(0)} L${pts[0][0]},${Y(0)} Z`;
-      return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`+
+      return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity="${fa}"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`+
         `<path d="${area}" fill="url(#${id})"/><path d="${d}" fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round"/>`+
         pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="${col}"/>`).join('');
     };
-    svg.innerHTML=out+line(m,'#2DD4BF','gm')+line(s,'#3A86FF','gs');
+    svg.innerHTML=out+line(e,'#ECE2CA','ge',.07)+line(m,'#2DD4BF','gm')+line(s,'#3A86FF','gs');
     };
     fig.hidden=false; draw();
     let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,200)});
@@ -1513,6 +1512,7 @@ function hidePlaceholders(box){
       hidePlaceholders(box);
       box.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
       window.DBL.translate(box);
+      document.dispatchEvent(new Event('dbl:people'));
       if(location.hash==='#people') document.getElementById('people')?.scrollIntoView();
     })
     .catch(err=>{
