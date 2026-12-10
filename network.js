@@ -159,7 +159,7 @@
   function draw() {
     svg.replaceChildren();
     const defs = sv('defs', {}), g = sv('linearGradient', { id: 'net-grad', x1: 0, y1: 0, x2: 1, y2: 1 });
-    g.append(sv('stop', { offset: '0', 'stop-color': '#2DD4BF' }), sv('stop', { offset: '1', 'stop-color': '#7C6BFF' }));
+    g.append(sv('stop', { offset: '0', 'stop-color': '#2DD4BF' }), sv('stop', { offset: '1', 'stop-color': '#3A86FF' }));
     defs.append(g); svg.append(defs);
     const bg = sv('rect', { x: 0, y: 0, width: W, height: H, fill: 'transparent' });
     bg.addEventListener('click', () => select(null));
