@@ -14,7 +14,8 @@
     ],
     "openalex": "W7242523826",
     "synced": true,
-    "summary": "and Relevance: In this cross-sectional study of a Dutch national family-based dementia biobank, multigenerational recruitment and biomaterial collection across dementia subtypes and care settings established a resource for investigating genetic and biological factors underlying dementia."
+    "summary": "Researchers built a Dutch biobank of blood and cheek samples from 830 people in 403 families affected by memory-related diseases, and found that having a relative with dementia was linked to a higher chance of developing it, with blood markers of brain damage higher in affected people.",
+    "summary_nl": "Onderzoekers bouwden een Nederlandse biobank met bloed- en wangslijmmonsters van 830 mensen uit 403 families waarin geheugenziekten voorkomen, en ontdekten dat het hebben van een familielid met dementie samenhangt met een grotere kans om zelf dementie te krijgen, en dat bloedmerkers van hersenschade hoger zijn bij getroffen mensen."
   },
   {
     "title": "Unraveling Brain Networks in Chronic Pain and Spinal Cord Stimulation Through Magnetoencephalography and Graph Neural Networks",
@@ -50,7 +51,8 @@
     ],
     "openalex": "W7241620975",
     "synced": true,
-    "summary": "These findings suggest that relying solely on rMT-based dosing fails to account for the distinct anatomical characteristics of non-motor targets, limiting the accuracy of delivered dose and complicating the translation of biophysical dose into clinical response."
+    "summary": "Researchers used computer models of the electric field from magnetic brain stimulation in people with obsessive-compulsive disorder and found that the standard dosing method delivered uneven amounts of stimulation, especially to the area in front of the motor cortex, which may help explain inconsistent treatment results.",
+    "summary_nl": "Onderzoekers gebruikten computermodellen van het elektrische veld van magnetische hersenstimulatie bij mensen met dwangstoornis en ontdekten dat de standaard doseringsmethode ongelijke hoeveelheden stimulatie afleverde, vooral in het gebied voor de motorische cortex, wat kan verklaren waarom behandelresultaten uiteenlopen."
   },
   {
     "title": "Wearable quantum sensors for non-invasive imaging of brain activity",
@@ -66,7 +68,8 @@
     ],
     "openalex": "W7225774380",
     "synced": true,
-    "summary": "Background: Neurological and psychiatric diseases are a major societal challengeNon-invasive techniques to measure brain activity with high temporal and spatial resolution are neededThis can be achieved with cryogenic Magnetoencephalography (MEG) systems, yet these systems are bulky and expensiveNewly developed quantum sensors, optically pumped magnetometers(OPMs) can be placed directly on the scalp, offering: improved signal quality, wearable MEG system that accommodates different head sizes, greater freedom of movement during scanningApplications:Neuroscience in naturalistic settingsIdentifying disease mechanismsImproved diagnosis and prognosis, for example: early diagnosis of epilepsy, effect of ECT in depression, differential diagnosis of dementiaSystem Development:A state-of-the-art OPM-MEG system is developed within the BRAINCARE consortium, including:sixty-four 3-axial OPMsminiaturised electronicsadaptive helmetfast and accurate system calibrationadvanced noise cancellation techniquesAI-based signal analysisOutlook: Wearable OPM-MEG could open up new areas for neuroscientific research in naturalistic settings and support improved diagnosis and prognosis across a range of neurological and psychiatric disorders."
+    "summary": "Researchers built a wearable, helmet-based system with 64 sensors that sit on the scalp to measure brain activity, aiming to allow brain scans during everyday movement and to help diagnose brain and mind disorders.",
+    "summary_nl": "Onderzoekers bouwden een draagbaar, helmachtig systeem met 64 sensoren die op de hoofdhuid zitten om hersenactiviteit te meten, met als doel hersenscans tijdens dagelijkse bewegingen mogelijk te maken en hersen- en psychische aandoeningen beter te kunnen vaststellen."
   },
   {
     "title": "Effect of high-risk SORL1 variants on clinical presentation in symptomatic Alzheimer’s disease",
@@ -83,7 +86,8 @@
     ],
     "openalex": "W7225140762",
     "synced": true,
-    "summary": "These findings highlight that genetic screening is essential to identify SORL1 carriers in clinical practice."
+    "summary": "Researchers studied people with confirmed Alzheimer's disease who carried rare, high-risk changes in the SORL1 gene and found their symptoms, brain test results and survival were largely similar to those without the change.",
+    "summary_nl": "Onderzoekers keken naar mensen met bevestigde ziekte van Alzheimer die zeldzame, risicoverhogende veranderingen in het SORL1-gen droegen, en zagen dat hun klachten, hersenonderzoeksresultaten en overleving grotendeels gelijk waren aan die van mensen zonder deze verandering."
   },
   {
     "title": "Optically-pumped magnetometer-MEG (OPM-MEG) can detect and map epileptiform activity in diagnostic and presurgical paediatric cohorts",
@@ -101,7 +105,8 @@
     ],
     "openalex": "W7223475376",
     "synced": true,
-    "summary": "This study demonstrates that OPM-MEG can be used to detect interictal epileptiform activity in a diverse cohort of paediatric patients, in both focal and generalised epilepsies."
+    "summary": "Researchers tested a newer, wearable-style brain scanning method on 17 children, finding it was well tolerated and could detect abnormal brain electrical bursts linked to seizures in most of them.",
+    "summary_nl": "Onderzoekers testten een nieuwere, draagbare hersenscanmethode bij 17 kinderen; de methode werd goed verdragen en kon bij de meeste van hen abnormale elektrische hersenuitbarstingen die met epilepsie samenhangen opsporen."
   },
   {
     "title": "Interdependent Scaling Exponents in Resting-State MEG Reveal Multiscale Alterations in Alzheimer’s Disease",
@@ -118,7 +123,8 @@
     ],
     "openalex": "W7214055845",
     "synced": true,
-    "summary": "These findings indicate that scale-dependent organization in resting-state brain activity is maintained across imaging modalities while changing systematically with neurodegeneration."
+    "summary": "Researchers examined brain magnetic activity recorded at rest to find repeating patterns across scales in people along the Alzheimer's spectrum, and found that certain patterns differed between those with Alzheimer's dementia and those in earlier stages.",
+    "summary_nl": "Onderzoekers keken naar de magnetische hersenactiviteit in rust om patronen over verschillende schaalniveaus te vinden bij mensen op het spectrum van de ziekte van Alzheimer, en zagen dat sommige patronen verschilden tussen mensen met dementie door Alzheimer en mensen in eerdere stadia."
   },
   {
     "title": "Not as inert as assumed: Physical and perceptual characterization of a widely used rTMS sham coil",
@@ -136,7 +142,8 @@
     ],
     "openalex": "W7213939124",
     "synced": true,
-    "summary": "about the therapeutic effects of rTMS in randomized controlled trials depends heavily on the quality of the sham condition, since effect size estimates are directly tied to it."
+    "summary": "Researchers examined a widely used fake coil for magnetic brain stimulation and found it is not as inert as assumed.",
+    "summary_nl": "Onderzoekers bekeken een veelgebruikte nepspoel voor magnetische hersenstimulatie en ontdekten dat die niet zo neutraal is als gedacht."
   },
   {
     "title": "Selection criteria for selective dorsal rhizotomy and predictors of motor outcomes in individuals with spasticity: A scoping review",
@@ -168,7 +175,8 @@
     ],
     "openalex": "W7172350778",
     "synced": true,
-    "summary": "In conclusion, short-course exposure to 10 Hz tACS can be safely initiated in hospitalized older adults with delirium, with a high first-session completion rate while delivery of repeated daily sessions remained challenging."
+    "summary": "Researchers tested whether a gentle, painless brain stimulation device worn on the head is safe and practical for older hospitalized patients with delirium, finding it was well tolerated with only mild skin sensations.",
+    "summary_nl": "Onderzoekers testten of een zachte, pijnloze hersenstimulatie via apparaten op het hoofd veilig en praktisch is voor oudere opgenomen patiënten met delirium, en vonden dat het goed werd verdragen met alleen milde huidsensaties."
   },
   {
     "title": "Predicting Alzheimer progression using EEG-based digital twins",
@@ -188,7 +196,8 @@
     ],
     "openalex": "W7172260438",
     "synced": true,
-    "summary": "DADD represents a robust clinical tool, enabling scalable, affordable, non-invasive AD detection and prognostic stratification across diverse clinical settings."
+    "summary": "Researchers tested a computer model that builds a digital copy of a person's brain from a simple, non-invasive brain-activity recording, and found it predicted which people with memory concerns would develop Alzheimer's and when, as well as established tests did.",
+    "summary_nl": "Onderzoekers testten een computermodel dat een digitale kopie van iemands brein maakt op basis van een eenvoudige, niet-invasieve opname van hersenactiviteit, en ontdekten dat het net zo goed als bestaande tests voorspelde welke mensen met geheugenklachten later Alzheimer krijgen en wanneer."
   },
   {
     "title": "Connectome-Guided Personalization of Optimal TDCS Intervention Selection in Alzheimer's Disease: A Modeling Study",
@@ -209,7 +218,8 @@
     ],
     "openalex": "W7171619627",
     "synced": true,
-    "summary": "We conclude that connectome-guided personalization of tDCS effects lead to different strategies with potentially better intervention outcomes."
+    "summary": "Researchers used computer models of each patient's brain wiring and connections to find personalized brain stimulation targets for Alzheimer's patients, and found that most personalized models favored stimulating the front of the brain rather than the back.",
+    "summary_nl": "Onderzoekers gebruikten computermodellen van de hersenbedrading en hersenverbindingen van elke patiënt om gepersonaliseerde stimulatiedoelen voor patiënten met Alzheimer te vinden, en ontdekten dat de meeste gepersonaliseerde modellen de voorkant van de hersenen verkozen boven de achterkant."
   },
   {
     "title": "Non-invasive mapping of the temporal processing hierarchy in the human visual cortex",
@@ -225,7 +235,8 @@
     ],
     "openalex": "W4410325642",
     "synced": true,
-    "summary": "By bridging traditionally separate areas of research, our approach helps close longstanding gaps in our understanding of brain function."
+    "summary": "Researchers combined brain scans that show precise locations with scans that show rapid timing to map how different visual brain areas process images over time, finding that the primary visual cortex responds earlier than areas further along.",
+    "summary_nl": "Onderzoekers combineerden hersenscans die precieze locaties laten zien met scans die snelle timing laten zien, om in kaart te brengen hoe verschillende visuele hersengebieden beelden over de tijd verwerken, en ontdekten dat de primaire visuele cortex eerder reageert dan verder gelegen gebieden."
   },
   {
     "title": "CSF Proteomic Profiles Associated With White Matter Integrity in Cognitively Normal Older Adults With and Without Amyloid Pathology",
@@ -241,7 +252,8 @@
     ],
     "openalex": "W7133194625",
     "synced": true,
-    "summary": "Our findings provide new insights into the distinct biological mechanisms regulating WM integrity and its relationship with AD pathology."
+    "summary": "Researchers measured proteins in spinal fluid of healthy older adults and linked them to the health of the brain's wiring, finding different protein patterns tied to white matter damage, with some differing in people with amyloid build-up.",
+    "summary_nl": "Onderzoekers mmten eiwitten in het hersenvocht van gezonde oudere volwassenen en koppelden die aan de gezondheid van de bedrading van de hersenen, en vonden verschillende eiwitpatronen die samenhangen met schade aan de witte stof, waarvan sommige verschilden bij mensen met amyloïdophoping."
   },
   {
     "title": "EEG-Pype: An accessible MNE-Python pipeline with graphical user interface for preprocessing and analysis of resting-state electroencephalography data",
@@ -258,7 +270,8 @@
     ],
     "openalex": "W7133208668",
     "synced": true,
-    "summary": "EEG-Pype can be downloaded from: https://github.com/yorbenlodema/EEG-Pype and is not dependent on a specific operating system."
+    "summary": "The researchers built EEG-Pype, a free point-and-click program that lets people without coding skills clean and analyze resting brain-activity recordings, with saved settings and logs to support repeatable research.",
+    "summary_nl": "De onderzoekers ontwikkelden EEG-Pype, een gratis programma met klikbare schermen waarmee mensen zonder programmeerkennis hersenactiviteitsmetingen in rust kunnen opschonen en analyseren, met opgeslagen instellingen en logboeken voor herhaalbaar onderzoek."
   },
   {
     "title": "Replication and validation of two novel magnetoencephalography functional connectivity measures in Alzheimer’s disease",
@@ -281,7 +294,8 @@
     ],
     "openalex": "W7118391939",
     "synced": true,
-    "summary": "Since accumulating evidence identifies neuronal hyperexcitability as a key pathological process in early AD and a potential therapeutic target, these novel functional connectivity measures could play a valuable role in early disease detection and the evaluation of treatments aimed at restoring the excitation-inhibition balance in AD."
+    "summary": "Researchers tested two new brain-wave connectivity measures on resting brain recordings from two separate groups of Alzheimer's patients and healthy people, and found they reliably distinguished the two groups as well as or better than established methods.",
+    "summary_nl": "Onderzoekers testten twee nieuwe maten voor de verbinding tussen hersengolven op hersenopnames in rust van twee afzonderlijke groepen Alzheimerpatiënten en gezonde mensen, en vonden dat ze de twee groepen betrouwbaar onderscheidden, even goed als of beter dan gevestigde methoden."
   },
   {
     "title": "Adaptive helmet design for optically pumped magnetometry",
@@ -297,7 +311,8 @@
     ],
     "openalex": "W7116726522",
     "synced": true,
-    "summary": "This adjustable helmet provides a scalable and practical solution for OPM-MEG, facilitating broader adoption of wearable MEG in both research and clinical applications."
+    "summary": "Researchers built an adjustable brain-scanning helmet that fits people from childhood to old age, and tests showed its sensors were placed within about 2 millimetres of the intended spots.",
+    "summary_nl": "Onderzoekers bouwden een verstelbare hersenscanhelm die past bij mensen van kindertijd tot hoge leeftijd, en tests toonden aan dat de sensoren binnen ongeveer 2 millimeter van de beoogde plekken zaten."
   },
   {
     "title": "Reliability and state-dependency of EEG connectivity, complexity and network characteristics",
@@ -315,7 +330,8 @@
     ],
     "openalex": "W4415841664",
     "synced": true,
-    "summary": "Our results identify theta and alpha PE and alpha PLI as robust measures suitable for biomarker development, while urging caution for MST and AECc due to their limited stability across time and state."
+    "summary": "Researchers checked how steady brain-wave measures from EEG caps are over time and across mental states, finding that some measures, especially those from the theta and alpha frequency bands, held up well enough to be useful as biomarkers.",
+    "summary_nl": "Onderzoekers keken hoe stabiel hersengolfmaten van EEG-metingen zijn in de tijd en bij verschillende mentale toestanden, en vonden dat sommige maten, vooral die uit de theta- en alfafrequentiebanden, goed standhielden en bruikbaar kunnen zijn als biomarkers."
   },
   {
     "title": "Neighbourhood topology unveils pathological hubs in the brain networks of epilepsy-surgery patients",
@@ -332,7 +348,8 @@
     ],
     "openalex": "W4415750075",
     "synced": true,
-    "summary": "These results highlight the potential of neighbourhood-based analyses to uncover novel insights into brain connectivity in brain pathologies, and the need for individualized studies, with large enough cohorts, that account for patient-specific variability."
+    "summary": "Researchers studied brain connection maps from 91 epilepsy-surgery patients and found that highly connected brain hubs sometimes sit in the removed tissue and sometimes in nearby areas, varying from person to person and not predicting surgical success.",
+    "summary_nl": "Onderzoekers bestudeerden hersenverbindingskaarten van 91 patiënten die een epilepsie-operatie ondergingen en ontdekten dat sterk verbonden hersenknooppunten soms in het verwijderde weefsel liggen en soms in nabijgelegen gebieden, wat per persoon verschilt en het succes van de operatie niet voorspelt."
   },
   {
     "title": "Cerebrospinal fluid proteomic associations of APOE genotypes reveal distinct protective and risk mechanisms for Alzheimer's disease",
@@ -348,7 +365,8 @@
     ],
     "openalex": "W4415152692",
     "synced": true,
-    "summary": "These findings offer new insights into genotype-specific mechanisms in early AD."
+    "summary": "Researchers measured thousands of proteins in spinal fluid from people with and without early memory problems, finding that different versions of the APOE gene linked to Alzheimer's risk or protection are associated with distinct biological processes.",
+    "summary_nl": "Onderzoekers maten duizenden eiwitten in ruggenmergvocht van mensen met en zonder vroege geheugenproblemen en ontdekten dat verschillende varianten van het APOE-gen, die verband houden met risico op of bescherming tegen de ziekte van Alzheimer, samenhangen met verschillende biologische processen."
   },
   {
     "title": "Longitudinal changes in MEG-based brain network topology of ALS patients with cognitive/behavioral impairment—An exploratory study",
@@ -367,7 +385,8 @@
     ],
     "openalex": "W4408214932",
     "synced": true,
-    "summary": "In conclusion, our findings suggest that brain networks of ALSci/bi patients move along the ALS-bvFTD spectrum over time, from ALS-pure motor to bvFTD-like topology."
+    "summary": "Researchers tracked brain activity signals over five months in ALS patients with thinking or behaviour problems and found their brain networks shifted over time from resembling those of ALS patients with only movement problems toward those of frontotemporal dementia.",
+    "summary_nl": "Onderzoekers volgden vijf maanden lang de hersenactiviteit van patiënten met ALS en denk- of gedragsproblemen en zagen dat hun hersennetwerken in de loop van de tijd verschoven van die van patiënten met alleen bewegingsproblemen naar die van frontotemporale dementie."
   },
   {
     "title": "Identification of cerebrospinal fluid pharmacodynamic biomarkers and molecular correlates of brain activity in a Phase 2 clinical trial of the Alzheimer's disease drug candidate CT1812",
@@ -384,7 +403,8 @@
     ],
     "openalex": "W4411501151",
     "synced": true,
-    "summary": "Pharmacodynamic changes found in synapse, immune, vesicle, and lipoprotein biologies.SEQUEL proteomics findings replicated previous trial findings with CT1812."
+    "summary": "Researchers measured proteins in spinal fluid from people with Alzheimer's disease taking an experimental pill, CT1812, and found changes suggesting the drug reaches its target in the brain and is linked to better brain-wave connectivity.",
+    "summary_nl": "Onderzoekers mætten eiwitten in hersenvocht van mensen met de ziekte van Alzheimer die de experimentele pil CT1812 gebruikten, en vonden veranderingen die erop wijzen dat het medicijn zijn doel in de hersenen bereikt en samenhangt met betere verbindingen tussen hersengolven."
   },
   {
     "title": "Amplitude coupling is altered in delirium of various etiologies: Results from a retrospective multi-center case-control EEG study",
@@ -400,7 +420,8 @@
     ],
     "openalex": "W4408318540",
     "synced": true,
-    "summary": "We found modestly higher delta and beta band AECc in delirium compared to non-delirious control patients, regardless of the presumed etiology."
+    "summary": "Researchers examined brain-wave recordings from patients with delirium caused by surgery, stroke, or other medical illness and found that connections between brain regions in certain slow and fast wave bands were modestly stronger than in patients without delirium, regardless of cause.",
+    "summary_nl": "Onderzoekers keken naar hersenfilmpjes van patiënten met delirium veroorzaakt door een operatie, een beroerte of andere medische aandoening en vonden dat verbindingen tussen hersengebieden in bepaalde trage en snelle golfbanden iets sterker waren dan bij patiënten zonder delirium, ongeacht de oorzaak."
   },
   {
     "title": "TREM2 risk variants and associated endophenotypes in alzheimer’s disease",
@@ -417,7 +438,8 @@
     ],
     "openalex": "W4408205668",
     "synced": true,
-    "summary": "This study shows that while carriers of TREM2 risk variants cannot be distinguished based on clinical presentation at baseline compared to non-carriers, they do exhibit a faster global cognitive decline."
+    "summary": "Researchers compared people with Alzheimer's disease who carry rare TREM2 gene changes to those without them, finding no difference at the first visit but faster memory and thinking decline in carriers, mainly in certain variants.",
+    "summary_nl": "Onderzoekers vergeleken mensen met de ziekte van Alzheimer die zeldzame veranderingen in het TREM2-gen dragen met mensen zonder die veranderingen, en vonden bij de eerste visite geen verschil, maar wel sneller geheugen- en denkverlies bij dragers, vooral bij bepaalde varianten."
   },
   {
     "title": "Advancing treatment response prediction in first‐episode psychosis: integrating clinical and electroencephalography features",
@@ -434,7 +456,8 @@
     ],
     "openalex": "W4407082048",
     "synced": true,
-    "summary": "Both clinical and EEG characteristics can inform treatment response prediction in patients with FEP, but the combined model may not be beneficial over a clinical model."
+    "summary": "Researchers tested whether brain electrical recordings (EEG) added to clinical information could better predict how well first-episode psychosis patients respond to antipsychotic medication, and found that EEG gave only a small, non-significant improvement over clinical information alone.",
+    "summary_nl": "Onderzoekers testten of hersenelektrische metingen (EEG) naast klinische informatie beter konden voorspellen hoe goed patiënten met een eerste psychose reageren op antipsychotica, en vonden dat EEG alleen een kleine, niet-significante verbetering gaf ten opzichte van klinische informatie alleen."
   },
   {
     "title": "Explaining cognitive function in multiple sclerosis through networks of grey and white matter features: a joint independent component analysis",
@@ -451,7 +474,8 @@
     ],
     "openalex": "W4406383690",
     "synced": true,
-    "summary": "This highlights that cognitive domains are differentially affected by tissue-specific features in MS and that processes spanning GM and WM should be considered when explaining cognition."
+    "summary": "Researchers combined brain grey matter and white matter scans from people with multiple sclerosis and found that this combined approach explained thinking abilities better than looking at each tissue alone, though only for some cognitive skills.",
+    "summary_nl": "Onderzoekers combineerden scans van hersengrijze stof en witte stof bij mensen met multiple sclerose en ontdekten dat deze gecombineerde aanpak denkvaardigheden beter verklaarde dan elk weefsel afzonderlijk, maar alleen voor sommige vaardigheden."
   },
   {
     "title": "Translating neuronal network hyperexcitability in Alzheimer's disease",
@@ -468,7 +492,8 @@
     ],
     "openalex": "W4406123509",
     "synced": true,
-    "summary": "regarding mechanisms and progression of neuronal network hyperexcitability in individuals with AD, future studies should validate the quantitative measures and examine them collectively in larger sample sizes and in longitudinal studies."
+    "summary": "Using brain recordings from people, mice and computer models, this study found that overactive brain networks appear early in Alzheimer's disease and can be detected with short, non-invasive resting-state measurements.",
+    "summary_nl": "Door hersenmetingen bij mensen, muizen en computermodellen te combineren, vond deze studie dat overactieve hersennetwerken vroeg bij de ziekte van Alzheimer optreden en met korte, niet-invasieve metingen in rust kunnen worden opgespoord."
   },
   {
     "title": "Magnetoencephalography functional connectivity as a predictor of postoperative neurological and cognitive outcome in glioma",
@@ -485,7 +510,8 @@
     ],
     "openalex": "W7117355036",
     "synced": true,
-    "summary": "The research objective is to validate preoperative MEG-based functional connectivity as a predictor of postoperative neurological and cognitive outcome in glioma patients."
+    "summary": "This study examined whether brain activity patterns measured before surgery can predict how glioma patients recover in thinking ability and movement or speech after removing a brain tumor.",
+    "summary_nl": "Deze studie onderzocht of hersenactiviteit vóór de operatie kan voorspellen hoe patiënten met een glioom herstellen in denkvermogen en bewegen of spreken na het verwijderen van een hersentumor."
   },
   {
     "title": "Novel approaches to EEG and MEG in motor neurone disease: IFCN Handbook Chapter",
@@ -502,7 +528,8 @@
     ],
     "openalex": "W4412436900",
     "synced": true,
-    "summary": "We outline the advantages and limitations of these measurements, discuss the most clinically promising EEG/MEG studies of MNDs to date, and highlight future directions warranted to harness the full potential of these technologies for understanding and assessing MNDs."
+    "summary": "This review explains how brain-activity recordings from the scalp and head (EEG and MEG) can track broader brain network changes in motor neurone disease, and it discusses their promise for diagnosis and prognosis.",
+    "summary_nl": "Deze review legt uit hoe hersenactiviteit die via de hoofdhuid en het hoofd wordt gemeten (EEG en MEG) bredere veranderingen in hersennetwerken bij motorneuronziekte kan volgen, en bespreekt hun belofte voor diagnose en prognose."
   },
   {
     "title": "Quantitative electroencephalography characteristics in delirium with various etiologies: A multicenter study",
@@ -518,7 +545,8 @@
     ],
     "openalex": "W4413274654",
     "synced": true,
-    "summary": "Our findings demonstrate consistent patterns in spectral qEEG characteristics across delirium subtypes, suggesting a common neurophysiological pathway of global EEG slowing in delirium regardless of etiology."
+    "summary": "Researchers compared brain electrical activity recordings from 377 hospital patients, finding that people with delirium, regardless of its cause, showed a similar slowing of brain rhythms, while connectivity differences varied by cause.",
+    "summary_nl": "Onderzoekers vergeleken hersenactiviteitsmetingen van 377 ziekenhuispatiënten en vonden dat mensen met delirium, ongeacht de oorzaak, een vergelijkbare vertraging van hersenritmes lieten zien, terwijl verschillen in hersenverbindingen per oorzaak varieerden."
   },
   {
     "title": "Selection criteria and preoperative predictors of motor outcomes in individuals with spasticity after selective dorsal rhizotomy: a scoping review protocol",
@@ -534,7 +562,8 @@
     ],
     "openalex": "W7115180161",
     "synced": true,
-    "summary": "Where possible, the data will be separated into studies reporting on ambulatory individuals and non-ambulatory individuals, as the aim of SDR differs for those patient groups."
+    "summary": "This protocol describes a planned review of published studies on how people with muscle stiffness are chosen for a nerve-cutting surgery called selective dorsal rhizotomy, and whether those choices are linked to how well they move afterward.",
+    "summary_nl": "Dit protocol beschrijft een geplande overzichtsstudie van gepubliceerde onderzoeken naar hoe mensen met spierstijfheid worden geselecteerd voor een zenuwoperatie genaamd selectieve dorsale rhizotomie, en of die keuzes samenhangen met hoe goed zij daarna kunnen bewegen."
   },
   {
     "title": "The relationship between deviant brain activity and executive functioning in glioma patients",
@@ -550,7 +579,8 @@
     ],
     "openalex": "W4412883802",
     "synced": true,
-    "summary": "These results indicate that resting-state activity might not hold clinical relevance for EF in glioma patients, while it does become more deviant over time."
+    "summary": "Researchers measured brain activity in people with brain tumors (gliomas) and healthy people and found that activity in the tumor area changed over time, but it did not clearly relate to thinking and planning abilities in the patients.",
+    "summary_nl": "Onderzoekers meten de hersenactiviteit bij mensen met hersentumoren (gliomen) en gezonde mensen en ontdekten dat de activiteit rond de tumor in de loop van de tijd veranderde, maar dat deze niet duidelijk samenhing met het denk- en plannингsvermogen van de patiënten."
   },
   {
     "title": "Amyloid-β deposition predicts oscillatory slowing of magnetoencephalography signals and a reduction of functional connectivity over time in cognitively unimpaired adults",
@@ -571,7 +601,8 @@
     ],
     "openalex": "W4406627574",
     "synced": true,
-    "summary": "These findings suggest a role for neurophysiology in monitoring disease progression and potential treatment effects in pre-clinical Alzheimer's disease."
+    "summary": "Over four years, researchers tracked brain activity recordings and amyloid deposits in 110 healthy older adults and found that more amyloid was linked to slower brain rhythms and weaker communication between brain regions.",
+    "summary_nl": "Over vier jaar volgden onderzoekers hersenactiviteit en amyloïde-ophopingen bij 110 gezonde oudere volwassenen en vonden dat meer amyloïde samenhangt met langzamere hersenritmes en zwakkere communicatie tussen hersengebieden."
   },
   {
     "title": "Craving on the move: targeting smoking memories with a novel 3MDR–smoking cessation protocol",
@@ -587,7 +618,8 @@
     ],
     "openalex": "W4405215136",
     "synced": true,
-    "summary": "The 3-day 3MDR-SC intervention resulted in a reduction in cue-induced craving and smoking behavior and showed very good treatment adherence."
+    "summary": "Researchers tested a three-day program that helps smokers weaken memories linked to smoking, using eye-movement-style tasks, and found it reduced cravings and cigarette use, though adding a distraction task made no extra difference.",
+    "summary_nl": "Onderzoekers testten een programma van drie dagen dat rokers helpt herinneringen aan roken te verzwakken, met oogbewegingsachtige taken, en ontdekten dat het de trek en het aantal sigaretten verminderde, maar dat een afleidingstaak geen extra verschil maakte."
   },
   {
     "title": "DELirium treatment with Transcranial Electrical Stimulation (DELTES): study protocol for a multicentre, randomised, double-blind, sham-controlled trial",
@@ -603,7 +635,8 @@
     ],
     "openalex": "W4404001148",
     "synced": true,
-    "summary": "Trial results will be disseminated via peer-reviewed publications and conference presentations."
+    "summary": "Researchers are planning a trial in which hospital patients aged 50 and over with delirium receive daily mild electrical stimulation of the brain or a fake version, to see whether it is practical and whether it lowers slow brain activity; the study has not yet produced results.",
+    "summary_nl": "Onderzoekers plannen een onderzoek waarin patiënten van 50 jaar en ouder in het ziekenhuis met delirium dagelijks zachte elektrische stimulatie van de hersenen krijgen, of een nep-behandeling, om te zien of dit haalbaar is en of het trage hersenactiviteit vermindert; de studie heeft nog geen resultaten opgeleverd."
   },
   {
     "title": "Functional network disruption in cognitively unimpaired autosomal dominant Alzheimer’s disease: a magnetoencephalography study",
@@ -625,7 +658,8 @@
     ],
     "openalex": "W4404689985",
     "synced": true,
-    "summary": "These insights may prove useful for early diagnosis and intervention in the future."
+    "summary": "Researchers used brain-wave recordings to compare 11 people with a gene mutation causing early-onset Alzheimer's, who had no memory or thinking problems yet, with matched healthy people, and found slower brain rhythms and weaker communication between brain regions.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen om 11 mensen met een genmutatie die vroeg beginnende Alzheimer veroorzaakt, maar nog geen geheugen- of denkproblemen hadden, te vergelijken met gelijkende gezonde mensen, en vonden tragere hersenritmes en zwakkere communicatie tussen hersengebieden."
   },
   {
     "title": "David Ferrier’s “complex whole”: Early traces of a “brain network” concept",
@@ -641,7 +675,8 @@
     ],
     "openalex": "W4402836466",
     "synced": true,
-    "summary": "He referred to this perspective on the brain as a \"complex whole,\" which could be interpreted as an early precursor of the modern concept of brain networks."
+    "summary": "This study examined David Ferrier's classic 1876 book on brain functions and found that, alongside his ideas about localized brain functions, he suggested that brain regions must work together, an early hint of today's brain network concept.",
+    "summary_nl": "Deze studie onderzocht het klassieke boek over hersenfuncties van David Ferrier en liet zien dat hij, naast ideeën over afzonderlijke hersengebieden, al suggereerde dat hersengebieden samen moeten werken, een vroege aanzet tot het huidige concept van hersennetwerken."
   },
   {
     "title": "Population receptive field models capture the event-related magnetoencephalography response with millisecond resolution",
@@ -657,7 +692,8 @@
     ],
     "openalex": "W4402157769",
     "synced": true,
-    "summary": "In conclusion, pRF models can predict event-related MEG responses, enabling routine investigation of the spatiotemporal dynamics of human pRFs with millisecond resolution."
+    "summary": "Researchers combined brain scans that show where in the brain neurons respond to visual input with recordings of brain activity over time, and found that these location maps could predict the timing of responses to brief shapes down to milliseconds.",
+    "summary_nl": "Onderzoekers combineerden hersenscans die laten zien waar neuronen reageren op visuele informatie met metingen van hersenactiviteit in de tijd, en ontdekten dat deze locatiekaarten het tijdsverloop van reacties op korte vormen tot op de milliseconde konden voorspellen."
   },
   {
     "title": "Minimum spanning tree analysis of unimpaired individuals at risk of Alzheimer’s disease",
@@ -674,7 +710,8 @@
     ],
     "openalex": "W4401974951",
     "synced": true,
-    "summary": "Our results indicate that the network topology of cognitively unimpaired individuals with elevated plasma phosphorylated tau231 levels, a marker of Alzheimer's disease pathology and amyloid-β accumulation, is already altered, shifting towards a more integrated network increasing its vulnerability and hub-dependency, mostly in the alpha band."
+    "summary": "Researchers used brain recordings and a blood test to show that healthy older adults with higher levels of a blood marker linked to Alzheimer's disease already have brain activity networks that are more tightly connected.",
+    "summary_nl": "Onderzoekers gebruikten hersenmetingen en een bloedtest om aan te tonen dat gezonde oudere volwassenen met hogere niveaus van een bloedmerker die aan de ziekte van Alzheimer is gekoppeld, al hersennetwerken met sterkere onderlinge verbindingen hebben."
   },
   {
     "title": "A Pilot Electroencephalography Study of the Effect of CT1812 Treatment on Synaptic Activity in Patients with Mild to Moderate Alzheimer's Disease",
@@ -692,7 +729,8 @@
     ],
     "openalex": "W4401218694",
     "synced": true,
-    "summary": "CT1812 improved established EEG markers of spontaneous brain activity (spectral power, functional connectivity) in patients with mild-to-moderate AD, suggesting improved neuronal/synaptic function within a 4-week timespan."
+    "summary": "In a small trial of 15 people with mild to moderate Alzheimer's disease, a 4-week course of the drug CT1812 was tested against a dummy pill, and brain-wave measurements suggested some improvement in brain cell communication, though the main result was not statistically significant.",
+    "summary_nl": "In een kleine proef met 15 mensen met een milde tot matige ziekte van Alzheimer werd het medicijn CT1812 gedurende 4 weken getest tegen een neppil, en metingen van hersengolven wezen op enige verbetering in de communicatie tussen hersencellen, hoewel het belangrijkste resultaat niet statistisch significant was."
   },
   {
     "title": "Individualized epidemic spreading models predict epilepsy surgery outcomes: A pseudo-prospective study",
@@ -709,7 +747,8 @@
     ],
     "openalex": "W4391310380",
     "synced": true,
-    "summary": "Our results show that individualised computational models may inform surgical planning by suggesting alternative resections and providing information on the likelihood of a good outcome after a proposed resection."
+    "summary": "Researchers built computer models of how seizures spread through each patient's brain, and these models predicted whether epilepsy surgery would stop seizures in most of the 34 patients tested.",
+    "summary_nl": "Onderzoekers bouwden computermodellen van hoe aanvallen zich door het brein van elke patiënt verspreiden, en deze modellen voorspelden bij de meeste van de 34 geteste patiënten of een epilepsieoperatie de aanvallen zou stoppen."
   },
   {
     "title": "Clinical observation: Rhythmic and periodic EEG patterns in postanoxic coma can possibly be related to propofol discontinuation",
@@ -725,7 +764,8 @@
     ],
     "openalex": "W4399028820",
     "synced": true,
-    "summary": "Our findings suggest that RPP after propofol discontinuation could be propofol-related."
+    "summary": "Researchers reviewed brain-wave recordings from comatose patients after oxygen loss and found that repeating brain-wave patterns often appeared after the sedative propofol was stopped, and usually faded within an hour, suggesting they may be linked to the drug wearing off.",
+    "summary_nl": "Onderzoekers bekeken hersengolfregistraties van comateuze patiënten na zuurstoftekort en zagen dat zich herhalende hersengolfpatronen vaak optraden nadat het sederende middel propofol was gestopt, en meestal binnen een uur verdwenen, wat suggereert dat ze mogelijk samenhangen met het uitwerken van het medicijn."
   },
   {
     "title": "Network Hyperexcitability in Early-Stage Alzheimer’s Disease: Evaluation of Functional Connectivity Biomarkers in a Computational Disease Model",
@@ -744,7 +784,8 @@
     ],
     "openalex": "W4397000083",
     "synced": true,
-    "summary": "Novel FC measures, which are better in detecting rapid fluctuations in neural activity and connectivity, may be superior to well-known measures such as the AECc and PLI in detecting early phase neurophysiological abnormalities and in particular NH in AD."
+    "summary": "Researchers used a computer model of Alzheimer's disease to test which brain-activity measures best detect early overactivity in brain networks, and found that two newer measures spotted early changes more reliably than two well-known ones.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van de ziekte van Alzheimer om te testen welke meetmethoden van hersenactiviteit het best vroege overactiviteit in hersennetwerken opsporen, en vonden dat twee nieuwere methoden vroege veranderingen betrouwbaarder aantoonden dan twee bekende methoden."
   },
   {
     "title": "Risk factors for neurophysiological events related to intraoperative halo-femoral traction in spinal deformity surgery",
@@ -760,7 +801,8 @@
     ],
     "openalex": "W4393990413",
     "synced": true,
-    "summary": "Neurophysiologic events due to IOHFT were common, with the majority in patients with NMS."
+    "summary": "Researchers checked spinal surgery patients with scoliosis for nerve signal problems caused by a traction device, finding these occurred in 13% of cases, mostly in children with neuromuscular conditions, and that shorter patients were more at risk.",
+    "summary_nl": "Onderzoekers controleerden bij patiënten met scoliose die operatief werden behandeld op zenuwsignaalproblemen veroorzaakt door een trekapparaat; deze kwamen voor bij 13% van de gevallen, vooral bij kinderen met een neuromusculaire aandoening, en kleinere patiënten liepen meer risico."
   },
   {
     "title": "Hub overload and failure as a final common pathway in neurological brain network disorders",
@@ -776,7 +818,8 @@
     ],
     "openalex": "W4387398442",
     "synced": true,
-    "summary": "Early and reliable detection of hub pathology and disturbed connectivity in Alzheimer's disease with imaging and neurophysiological techniques opens up opportunities to detect patients with a network hyperexcitability profile, who could benefit from treatment with anti-epileptic drugs."
+    "summary": "This review looked at studies of highly connected brain regions, called network hubs, and found they are often affected in conditions such as epilepsy, stroke, multiple sclerosis and Alzheimer's disease.",
+    "summary_nl": "Deze review bekeek studies naar sterk verbonden hersengebieden, netwerkknooppunten genoemd, en vond dat deze vaak zijn aangedaan bij aandoeningen zoals epilepsie, beroerte, multiple sclerose en de ziekte van Alzheimer."
   },
   {
     "title": "Deep brain stimulation of the central thalamus restores arousal and motivation in a zolpidem-responsive patient with akinetic mutism after severe brain injury",
@@ -793,7 +836,8 @@
     ],
     "openalex": "W4391541373",
     "synced": true,
-    "summary": "The presence of hyperconnectivity after brain injury may be a possible future marker for a patient's responsiveness for restorative interventions, such as DBS, and suggests that lower degrees of overall brain synchronization may be conducive to cognition and behavioral responsiveness."
+    "summary": "Researchers stimulated a deep brain area called the central thalamus in one brain-injured patient, which woke him up and temporarily improved his speech, walking and eating, while brain activity became less overly synchronized.",
+    "summary_nl": "Onderzoekers stimuleerden in één hersenbeschadigde patiënt een diepe hersengebied, de centrale thalamus, waardoor hij wakker werd en zijn spreken, lopen en eten tijdelijk verbeterden, terwijl de hersenactiviteit minder sterk gelijkgeschakeld raakte."
   },
   {
     "title": "Phase 2A Learnings Incorporated into RewinD-LB, a Phase 2B Clinical Trial of Neflamapimod in Dementia with Lewy Bodies",
@@ -809,7 +853,8 @@
     ],
     "openalex": "W4391545845",
     "synced": true,
-    "summary": "In addition to use of a single dose regimen of neflamapimod (40mg TID), key distinctions between phase 2b and phase 2a include RewinD-LB (1) excluding patients with AD co-pathology, (2) having CDR-SB as the primary endpoint, and (3) having MRI studies to evaluate effects on basal forebrain atrophy."
+    "summary": "Researchers reviewed a earlier small trial of a experimental drug, neflamapimod, in people with a memory and movement condition called dementia with Lewy bodies, and used those lessons to design a larger follow-up trial that will test patients without Alzheimer's-related changes.",
+    "summary_nl": "Onderzoekers bekeken een eerdere kleine studie met een experimenteel medicijn, neflamapimod, bij mensen met een geheugen- en bewegingsziekte genaamd dementie met Lewy-lichaampjes, en gebruikten die lessen om een grotere vervolgstudie te ontwerpen onder patiënten zonder door Alzheimer veroorzaakte veranderingen."
   },
   {
     "title": "Functional brain alterations in symptomatic dermographism patients—An exploratory magnetoencephalography study",
@@ -826,7 +871,8 @@
     ],
     "openalex": "W4391613928",
     "synced": true,
-    "summary": "Our findings may be cautiously interpreted as aberrant itch processing, and suggest involvement of the central nervous system in the aetiology of SD."
+    "summary": "Researchers used brain scans to compare how the brains of people with skin-stroke-triggered hives and healthy people responded to histamine and skin stroking, finding that the brain activity patterns differed, suggesting the nervous system may play a role in this condition.",
+    "summary_nl": "Onderzoekers gebruikten hersenscans om te vergelijken hoe de hersenen van mensen met door huidstrelen opgewekte galbulten en gezonde mensen reageerden op histamine en het strelen van de huid, en vonden dat de hersenactiviteit verschilde, wat suggereert dat het zenuwstelsel een rol kan spelen bij deze aandoening."
   },
   {
     "title": "The relationship between pathological brain activity and functional network connectivity in glioma patients",
@@ -843,7 +889,8 @@
     ],
     "openalex": "W4391512402",
     "synced": true,
-    "summary": "Our results indicate that pathological activity and connectivity co-localize in a complex manner in glioma."
+    "summary": "Researchers measured brain activity and wiring in 84 glioma patients and 61 healthy people, finding that brain areas with unusually high activity had weaker local connections, suggesting tumors and nearby brain networks are closely linked.",
+    "summary_nl": "Onderzoekers maten hersenactiviteit en hersenverbindingen bij 84 patiënten met een glioom en 61 gezonde mensen, en zagen dat hersengebieden met ongewoon hoge activiteit zwakkere lokale verbindingen hadden, wat suggereert dat tumoren en de omliggende hersennetwerken nauw met elkaar verbonden zijn."
   },
   {
     "title": "Neurophysiological brain function predicts response to cognitive rehabilitation and mindfulness in multiple sclerosis: a randomized trial",
@@ -860,7 +907,8 @@
     ],
     "openalex": "W4391263499",
     "synced": true,
-    "summary": "Brain network function predicted better cognitive goal achievement after MBCT and CRT, and IPS improvements after MBCT."
+    "summary": "Researchers found that brain activity measured before treatment helped predict which people with multiple sclerosis would benefit from brain training or mindfulness-based therapy for thinking problems.",
+    "summary_nl": "Onderzoekers ontdekten dat hersenactiviteit, gemeten vóór de behandeling, kon voorspellen welke mensen met multiple sclerose baat zouden hebben bij hersentraining of mindfulnessgerichte therapie voor denkproblemen."
   },
   {
     "title": "Virtual neural network-guided optimization of non-invasive brain stimulation in Alzheimer’s disease",
@@ -880,7 +928,8 @@
     ],
     "openalex": "W4390938755",
     "synced": true,
-    "summary": "Follow-up studies will compare the general predictions to personalized virtual models and validate them with tDCS-magnetoencephalography (MEG) in a clinical AD patient cohort."
+    "summary": "Researchers used a computer model of the Alzheimer's brain to test 20 ways of placing electrodes for weak electrical brain stimulation, and found that stimulating a right-side parietal area with a reference electrode above the eye worked best.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van het Alzheimerbrein om 20 manieren te testen om elektroden te plaatsen voor zwakke elektrische hersenstimulatie, en ontdekten dat stimulatie van een gebied aan de rechterkant van de schedel, met een referentie-elektrode boven het oog, het beste werkte."
   },
   {
     "title": "De Virtuele Neurochirurg: computermodellen om epilepsiechirurgie te optimaliseren",
@@ -897,7 +946,8 @@
     ],
     "openalex": "W4391495498",
     "synced": true,
-    "summary": "Met deze modellen willen we de uitkomst van epilepsiechirurgie voorspellen, en uiteindelijk verbeteren."
+    "summary": "Researchers built computer models of how seizures spread through the brain and tested whether simulated removal of brain areas could help predict and eventually improve the results of epilepsy surgery.",
+    "summary_nl": "Onderzoekers bouwden computermodellen van hoe aanvallen zich door de hersenen verspreiden en testten of gesimuleerde verwijdering van hersengebieden kan helpen de uitkomst van epilepsiechirurgie te voorspellen en uiteindelijk te verbeteren."
   },
   {
     "title": "Longitudinal resting-state EEG in amyloid-positive patients along the Alzheimer’s disease continuum: considerations for clinical trials",
@@ -917,7 +967,8 @@
     ],
     "openalex": "W4387779790",
     "synced": true,
-    "summary": "Resting-state EEG measures could facilitate early detection of treatment effects on neuronal function in AD patients."
+    "summary": "Researchers tracked brain electrical activity over time in people with early Alzheimer's disease and found it slowed down, especially in temporal areas, suggesting these recordings could help test future treatments.",
+    "summary_nl": "Onderzoekers volgden de elektrische hersenactiviteit in de tijd bij mensen met de vroege stadia van de ziekte van Alzheimer en zagen dat deze trager werd, vooral in de slaapkwabben, wat suggereert dat deze metingen kunnen helpen bij het testen van toekomstige behandelingen."
   },
   {
     "title": "Surgical treatment options for spasticity in children and adolescents with hereditary spastic paraplegia",
@@ -933,7 +984,8 @@
     ],
     "openalex": "W4387244273",
     "synced": true,
-    "summary": "SDR is a feasible treatment option in carefully selected children with HSP, especially in walking patients."
+    "summary": "Researchers reviewed ten children with a hereditary condition causing stiff legs and found that a nerve-cutting surgery helped most walking children move better with little risk of complications.",
+    "summary_nl": "Onderzoekers bekeken tien kinderen met een erfelijke aandoening die stijve benen veroorzaakt en zagen dat een zenuwoperatie de meeste lopende kinderen beter liet bewegen, met weinig risico op complicaties."
   },
   {
     "title": "Comparing individual and group-level simulated neurophysiological brain connectivity using the Jansen and Rit neural mass model",
@@ -950,7 +1002,8 @@
     ],
     "openalex": "W4316022660",
     "synced": true,
-    "summary": "This work underlines the added value of FC simulations using individual instead of group-averaged SC for this particular computational model and could aid in a better understanding of mechanisms underlying individual functional network trajectories."
+    "summary": "Researchers used a computer model of brain activity, built from each person's brain wiring, to predict their brain signal connections, and found that using individual wiring predicted each person's patterns better than averaged group wiring did.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van hersenactiviteit, opgebouwd uit de hersenbedrading van elke persoon, om hun verbindingen tussen hersensignalen te voorspellen, en vonden dat individuele bedrading die patronen beter voorspelde dan gemiddelde groepsbedrading."
   },
   {
     "title": "Associations between psychotropic drugs and rsEEG connectivity and network characteristics: a cross-sectional study in hospital-admitted psychiatric patients",
@@ -966,7 +1019,8 @@
     ],
     "openalex": "W4386836873",
     "synced": true,
-    "summary": "Our exploratory, cross-sectional study suggests small but significant associations between single and multi-class use of antidepressants, antipsychotics and benzodiazepines and macroscale rsEEG functional connectivity and network topology characteristics."
+    "summary": "Researchers examined brain electrical activity recordings from 900 hospitalized psychiatric patients and found that common psychiatric medicines, especially when taken together, were linked to small changes in how brain regions communicate.",
+    "summary_nl": "Onderzoekers keken naar opnames van de elektrische hersenactiviteit van 900 psychiatrische patiënten die in het ziekenhuis waren opgenomen, en zagen dat veelgebruikte psychiatrische medicijnen, vooral wanneer ze samen werden gebruikt, samenhingen met kleine veranderingen in de manier waarop hersengebieden met elkaar communiceren."
   },
   {
     "title": "Local signal variability and functional connectivity: Sensitive measures of the excitation-inhibition ratio?",
@@ -987,7 +1041,8 @@
     ],
     "openalex": "W4386388322",
     "synced": true,
-    "summary": "These results suggest that abnormal functional connectivity and signal variability, as previously reported in patients across the AD continuum, can inform us about altered E-I ratios."
+    "summary": "Using computer simulations of brain activity, researchers found that changes in the balance between excitatory and inhibitory signals altered brain signal patterns and connectivity in ways that may help detect Alzheimer's disease.",
+    "summary_nl": "Met computersimulaties van hersenactiviteit ontdekten onderzoekers dat veranderingen in de balans tussen prikkelende en remmende signalen de patronen en verbindingen van hersensignalen veranderden, wat mogelijk kan helpen bij het opsporen van de ziekte van Alzheimer."
   },
   {
     "title": "Neurophysiological alterations in mice and humans carrying mutations in APP and PSEN1 genes",
@@ -1005,7 +1060,8 @@
     ],
     "openalex": "W4386047906",
     "synced": true,
-    "summary": "Both mice and humans carrying APP and/or PSEN1 mutations show abnormal neurophysiological activity, but several measures do not translate one-to-one between species."
+    "summary": "Researchers compared brain electrical activity in genetically modified mice and in people carrying Alzheimer's-linked gene mutations, finding abnormalities in both but several differences that did not carry over between species.",
+    "summary_nl": "Onderzoekers vergeleken de elektrische hersenactiviteit van genetisch gemodificeerde muizen en mensen met Alzheimer-gerelateerde genmutaties, en vonden afwijkingen bij beide, maar ook verschillen die niet één-op-één tussen de soorten gelden."
   },
   {
     "title": "The influence of very preterm birth on adolescent EEG connectivity, network organization and long-term outcome",
@@ -1022,7 +1078,8 @@
     ],
     "openalex": "W4385250191",
     "synced": true,
-    "summary": "This study shows that very preterm born adolescents may have altered functional connectivity and brain network organization in the beta frequency band."
+    "summary": "Researchers used brain-wave recordings taken at age 13 to compare how brain regions communicate in very preterm-born teenagers and term-born peers, finding stronger and less varied connections in the beta band, which were linked to poorer long-term functioning.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen op 13-jarige leeftijd om te vergelijken hoe hersengebieden met elkaar communiceren bij zeer vroeg geboren tieners en op tijd geboren leeftijdsgenoten, en vonden sterkere en minder gevarieerde verbindingen in het bètabereik, die samenhingen met een slechter functioneren op lange termijn."
   },
   {
     "title": "The role of epidemic spreading in seizure dynamics and epilepsy surgery",
@@ -1039,7 +1096,8 @@
     ],
     "openalex": "W4316022744",
     "synced": true,
-    "summary": "Overall, our findings indicate that spreading models based on patient-specific MEG connectivity can be used to predict surgical outcomes, with better fit results and greater reduction on seizure propagation linked to higher likelihood of seizure freedom after surgery."
+    "summary": "Researchers built a computer model of how seizures spread through each patient's brain network, and found that it could reproduce patients' seizure patterns and help predict whether epilepsy surgery would leave them seizure-free.",
+    "summary_nl": "Onderzoekers bouwden een computermodel van hoe aanvallen zich door het hersennetwerk van elke patiënt verspreiden, en ontdekten dat het de aanvalspatronen van patiënten kon nabootsen en kon helpen voorspellen of een epilepsieoperatie hen aanvalsvrij zou maken."
   },
   {
     "title": "Tau protein spreads through functionally connected neurons in Alzheimer’s disease: a combined MEG/PET study",
@@ -1059,7 +1117,8 @@
     ],
     "openalex": "W4379600994",
     "synced": true,
-    "summary": "These results suggest that in addition to structural connections, functional connections play an important role in tau spread, and highlight that neuronal dynamics play a key role in promoting this pathological process."
+    "summary": "Researchers found that the spread of tau, a protein linked to Alzheimer's disease, follows brain networks where regions work together in their electrical activity, and this pattern matters most in early stages of the disease.",
+    "summary_nl": "Onderzoekers ontdekten dat de verspreiding van tau, een eiwit dat met de ziekte van Alzheimer samenhangt, de hersennetwerken volgt waarin gebieden samen elektrisch actief zijn, en dat dit patroon vooral in de vroege stadia van de ziekte een rol speelt."
   },
   {
     "title": "Network Hyperexcitability in Early Alzheimer’s Disease: Is Functional Connectivity a Potential Biomarker?",
@@ -1080,7 +1139,8 @@
     ],
     "openalex": "W4376273323",
     "synced": true,
-    "summary": "was supported by fitting the model to empirical data."
+    "summary": "Researchers used a computer model of brain activity and brain recordings from people with memory complaints to show that measures of how brain regions work together change with overactive nerve activity, suggesting they could serve as markers of this early Alzheimer's change.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van hersenactiviteit en hersenmetingen van mensen met geheugenklachten om te laten zien dat maten van hoe hersengebieden samenwerken veranderen bij overactieve zenuwactiviteit, wat suggereert dat ze als merkers van deze vroege Alzheimerverandering kunnen dienen."
   },
   {
     "title": "Cortical and Subcortical Changes in MEG Activity Reflect Parkinson’s Progression over a Period of 7 Years",
@@ -1098,7 +1158,8 @@
     ],
     "openalex": "W4375955281",
     "synced": true,
-    "summary": "Our results suggest that spectral measures are promising candidates in the search for non-invasive markers of both early-stage PD and of the ongoing disease process."
+    "summary": "Researchers tracked brain activity recorded without surgery in early-stage Parkinson's patients and healthy people over seven years, and found that brain rhythms slowed as symptoms worsened, suggesting such recordings could help track the disease.",
+    "summary_nl": "Onderzoekers volgden zeven jaar lang de hersenactiviteit, zonder operatie gemeten, bij mensen met een vroege vorm van de ziekte van Parkinson en bij gezonde mensen, en zagen dat de hersenritmes vertraagden naarmate de klachten verergerden, wat suggereert dat zulke metingen kunnen helpen het ziekteverloop te volgen."
   },
   {
     "title": "Resting-state oscillations reveal disturbed excitation–inhibition ratio in Alzheimer’s disease patients",
@@ -1119,7 +1180,8 @@
     ],
     "openalex": "W4372782057",
     "synced": true,
-    "summary": "of fE/I results."
+    "summary": "Using brain-activity recordings taken while people rested, researchers found that patients with dementia from Alzheimer's disease showed a shift toward excess brain excitation, while people with earlier stages did not.",
+    "summary_nl": "Met hersenactiviteitsmetingen die werden gedaan terwijl mensen rustten, ontdekten onderzoekers dat patiënten met dementie door de ziekte van Alzheimer een verschuiving naar overmatige hersenprikkeling lieten zien, terwijl mensen in vroegere stadia dat niet lieten zien."
   },
   {
     "title": "The longitudinal relation between executive functioning and multilayer network topology in glioma patients",
@@ -1136,7 +1198,8 @@
     ],
     "openalex": "W4366084164",
     "synced": true,
-    "summary": "However, multilayer integration did not predict postoperative changes in executive functioning, which together with the fact that this correlate is also found in health and other diseases, limits its specific clinical relevance in glioma."
+    "summary": "This study examined brain wave connectivity in people with brain tumors and found that weaker integration of thinking-related brain networks was linked to poorer set shifting, a planning skill, both before and after surgery.",
+    "summary_nl": "Deze studie onderzocht de verbindingen tussen hersengolven bij mensen met hersentumoren en vond dat een zwakkere integratie van denkgerelateerde hersennetwerken samenhing met slechter mentaal wisselen, een planningsvaardigheid, zowel voor als na de operatie."
   },
   {
     "title": "Neurophysiological MEG markers of cognitive impairment and performance validity in multiple sclerosis",
@@ -1154,7 +1217,8 @@
     ],
     "openalex": "W4360942120",
     "synced": true,
-    "summary": "Neuronal slowing and altered rsFC can be considered cognitive markers in MS."
+    "summary": "Researchers used brain magnetic activity recordings to compare people with multiple sclerosis who had memory and thinking problems, and found that those with impairments showed slower brain activity and weaker connections between brain regions.",
+    "summary_nl": "Onderzoekers gebruikten opnames van magnetische hersenactiviteit om mensen met multiple sclerose met geheugen- en denkproblemen te vergelijken, en zagen dat mensen met beperkingen een tragere hersenactiviteit en zwakkere verbindingen tussen hersengebieden hadden."
   },
   {
     "title": "Non-invasive measurements of ictal and interictal epileptiform activity using optically pumped magnetometers",
@@ -1172,7 +1236,8 @@
     ],
     "openalex": "W4328125659",
     "synced": true,
-    "summary": "Wearable MEG thus provides an unprecedented opportunity for epilepsy, and given its patient-friendliness, we envisage that it will not only be used for presurgical evaluation of epilepsy patients, but also for diagnosis after a first seizure."
+    "summary": "Researchers tested wearable brain-activity sensors placed directly on the scalp in seven epilepsy patients and found their recordings of seizures and spikes closely matched those from a conventional large helmet-style system.",
+    "summary_nl": "Onderzoekers testten draagbare hersenactiviteitssensoren die direct op de hoofdhuid werden geplaatst bij zeven patiënten met epilepsie, en ontdekten dat hun opnamen van aanvallen en pieken sterk overeenkwamen met die van een conventioneel groot helmvormig systeem."
   },
   {
     "title": "Macroscale EEG characteristics in antipsychotic-naïve patients with first-episode psychosis and healthy controls",
@@ -1188,7 +1253,8 @@
     ],
     "openalex": "W4317749959",
     "synced": true,
-    "summary": "In conclusion, in this largest antipsychotic- naïve EEG sample to date in FEP patients, we found no differences in macroscale EEG characteristics between patients with FEP and healthy controls."
+    "summary": "Researchers recorded brain electrical activity in 62 people experiencing their first episode of psychosis, before any medication, and 106 healthy people; they found no differences between the groups, but the recordings partly predicted how well patients' positive symptoms improved after treatment.",
+    "summary_nl": "Onderzoekers registreerden de elektrische hersenactiviteit van 62 mensen met een eerste psychose-episode, vóór enige medicatie, en van 106 gezonde mensen; ze vonden geen verschillen tussen de groepen, maar de metingen voorspelden deels hoe goed de positieve klachten van patiënten verbeterden na behandeling."
   },
   {
     "title": "A multi-scale model explains oscillatory slowing and neuronal hyperactivity in Alzheimer’s disease",
@@ -1205,7 +1271,8 @@
     ],
     "openalex": "W4313453320",
     "synced": true,
-    "summary": "By testing different hypotheses, we show that hyperactivation and frequency slowing are not due to the topological interactions between different regions but are mostly the result of local neurotoxicity induced by amyloid-β and tau protein."
+    "summary": "Researchers built a computer model of how harmful amyloid and tau proteins spread through the brain's connections, and found it reproduces the early overactivity and later slowing of brain waves seen in Alzheimer's, mainly because of damage within local brain regions.",
+    "summary_nl": "Onderzoekers bouwden een computermodel van hoe schadelijke amyloïde- en tau-eiwitten zich door de verbindingen van de hersenen verspreiden, en ontdekten dat het model de vroege overactiviteit en latere vertraging van hersengolven bij Alzheimer nabootst, vooral door schade binnen lokale hersengebieden."
   },
   {
     "title": "Differential effects of left and right insula inhibition on craving and cognitive control in regular smokers – a research proposal",
@@ -1239,7 +1306,8 @@
     ],
     "openalex": "W4376643596",
     "synced": true,
-    "summary": "We demonstrate for the first time that stimulation of the dorsolateral (motor) STN in PD patients is associated with lower low-beta power values in the motor cortex."
+    "summary": "Researchers used brain magnetic recordings in 30 people with Parkinson's disease to see whether changing the active electrode position in a brain implant altered brain activity, finding links at group level but inconsistent results for individuals.",
+    "summary_nl": "Onderzoekers gebruikten hersenmetingen met magnetische velden bij 30 mensen met de ziekte van Parkinson om te zien of het veranderen van de actieve elektrodepositie in een hersenimplantaat de hersenactiviteit veranderde; op groepsniveau vonden ze verbanden, maar bij individuen waren de resultaten wisselend."
   },
   {
     "title": "Multimodal multilayer network centrality relates to executive functioning",
@@ -1256,7 +1324,8 @@
     ],
     "openalex": "W4304956815",
     "synced": true,
-    "summary": "Overall, our results show the importance of FPN integration for EF and underline the promise of the multilayer framework toward better understanding cognitive functioning."
+    "summary": "Researchers combined brain scans and brain-activity recordings from 33 healthy adults into one network model and found that better thinking-control skills were linked to how well a key brain network connects with the rest of the brain.",
+    "summary_nl": "Onderzoekers combineerden hersenscans en opnames van hersenactiviteit van 33 gezonde volwassenen tot één netwerkmodel en ontdekten dat betere controle over denkprocessen samenhing met hoe goed een belangrijk hersennetwerk verbonden is met de rest van de hersenen."
   },
   {
     "title": "Differences in Olivo-Cerebellar Circuit and Cerebellar Network Connectivity in Essential Tremor: a Resting State fMRI Study",
@@ -1272,7 +1341,8 @@
     ],
     "openalex": "W4303984605",
     "synced": true,
-    "summary": "Our results indicate the olivo-cerebellar circuit to be affected at rest."
+    "summary": "Researchers scanned the brains of people with essential tremor and healthy volunteers while they rested, and found weaker communication within the cerebellum's movement-related circuit and weaker links between the cerebellum and the rest of the movement network.",
+    "summary_nl": "Onderzoekers scanden de hersenen van mensen met essentieel tremor en gezonde vrijwilligers terwijl ze rustten, en vonden een zwakkere communicatie binnen het bewegingscircuit van de kleine hersenen en zwakkere verbindingen tussen de kleine hersenen en de rest van het bewegingsnetwerk."
   },
   {
     "title": "Regional healthy brain activity, glioma occurrence and symptomatology",
@@ -1289,7 +1359,8 @@
     ],
     "openalex": "W4296703279",
     "synced": true,
-    "summary": "In conclusion, gliomas more frequently occur in cortical brain regions with intrinsically higher activity levels, suggesting that more active regions are more vulnerable to glioma development."
+    "summary": "Researchers found that brain tumours called gliomas tend to appear in brain areas that are naturally more electrically active in healthy people, and that activity patterns at tumour sites relate to tumour type and patient condition.",
+    "summary_nl": "Onderzoekers ontdekten dat hersentumoren die gliomen heten vaker voorkomen in hersengebieden die bij gezonde mensen van nature elektrisch actiever zijn, en dat de activiteit op tumorlocaties samenhangt met het tumortype en de conditie van de patiënt."
   },
   {
     "title": "Disruption in structural–functional network repertoire and time-resolved subcortical fronto-temporoparietal connectivity in disorders of consciousness",
@@ -1305,7 +1376,8 @@
     ],
     "openalex": "W4289638758",
     "synced": true,
-    "summary": "These results are, amongst others, in support of the GNW theory and the mesocircuit hypothesis, underpinning the role of time-resolved thalamo-cortical connections and metastability in the recovery of consciousness."
+    "summary": "Researchers tracked how brain networks shift over time in patients with disorders of consciousness and found that unresponsive patients showed fewer varied network patterns and less back-and-forth switching than minimally conscious patients, especially involving deep brain regions linked to the cortex.",
+    "summary_nl": "Onderzoekers volgden hoe hersennetwerken in de loop van de tijd veranderen bij patiënten met een bewustzijnsstoornis en ontdekten dat niet-reagerende patiënten minder gevarieerde netwerkpatronen en minder heen-en-weer schakelen vertoonden dan minimaal bewuste patiënten, vooral met diepe hersengebieden die verbonden zijn met de hersenschors."
   },
   {
     "title": "Clinical and neurophysiological effects of central thalamic deep brain stimulation in the minimally conscious state after severe brain injury",
@@ -1322,7 +1394,8 @@
     ],
     "openalex": "W4288095998",
     "synced": true,
-    "summary": "Our findings provide new insights on the mechanistic understanding of neuromodulatory effects of DBS of the central thalamus in humans and suggest that DBS can re-activate dormant functional brain networks, but that the severely injured stimulated brain still lacks the ability to serve cognitive demands."
+    "summary": "In one patient with long-lasting minimal consciousness after brain injury, electrical stimulation of a deep brain area called the thalamus, at a lower frequency, boosted brain connectivity and some physical functions, but brain activity stayed well below healthy levels.",
+    "summary_nl": "Bij één patiënt met langdurig minimaal bewustzijn na hersenletsel verhoogde elektrische stimulatie van een diep in de hersenen gelegen gebied, de thalamus, bij een lagere frequentie de verbindingen tussen hersengebieden en verbeterde sommige lichamelijke functies, maar de hersenactiviteit bleef ver onder het niveau van gezonde mensen."
   },
   {
     "title": "A multiscale brain network model links Alzheimer’s disease-mediated neuronal hyperactivity to large-scale oscillatory slowing",
@@ -1343,7 +1416,8 @@
     ],
     "openalex": "W4287218998",
     "synced": true,
-    "summary": "Using a computational brain network model, we link findings from different scales and models and support the hypothesis of early-stage neuronal hyperactivity underlying E/I imbalance and whole-brain network dysfunction in prodromal AD."
+    "summary": "Researchers used a computer model of the whole brain to show that overactive nerve cells in early Alzheimer's disease can slow the brain's electrical rhythms, which matched brain recordings from patients.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van de hele hersenen om aan te tonen dat overactieve zenuwcellen bij vroege Alzheimer het elektrische ritme van de hersenen kunnen vertragen, wat overeenkwam met hersenmetingen bij patiënten."
   },
   {
     "title": "State Changes During Resting-State (Magneto)encephalographic Studies: The Effect of Drowsiness on Spectral, Connectivity, and Network Analyses",
@@ -1360,7 +1434,8 @@
     ],
     "openalex": "W4282837871",
     "synced": true,
-    "summary": "Drowsiness during eyes-closed resting-state MEG recordings is present in the majority of epochs, despite the instructions to stay awake."
+    "summary": "Researchers checked brain recordings taken while people rested with eyes closed and found that drowsiness was common, strongly affecting measured brain rhythms but having little effect on how brain regions connected.",
+    "summary_nl": "Onderzoekers controleerden hersenopnames die werden gemaakt terwijl mensen met gesloten ogen rustten en ontdekten dat slaperigheid vaak voorkwam, sterk invloed had op gemeten hersenritmes, maar weinig effect had op hoe hersengebieden met elkaar verbonden waren."
   },
   {
     "title": "Minimum spanning tree analysis of brain networks: A systematic review of network size effects, sensitivity for neuropsychiatric pathology, and disorder specificity",
@@ -1377,7 +1452,8 @@
     ],
     "openalex": "W4220720216",
     "synced": true,
-    "summary": "Contradicting findings remain in the inconclusive literature of MST brain network studies, but some trends were seen: (1) a more linelike organization characterizes neurodegenerative disorders across pathologies, and is associated with symptom severity and disease progression; (2) neurophysiological studies in epilepsy show frequency band specific MST alterations that normalize after successful treatment; and (3) less efficient MST topology in alpha band is found across disorders associated with attention impairments."
+    "summary": "This review of 43 studies examined a simple brain-mapping method and found that its results vary with network size and processing choices, with some patterns appearing across brain disorders such as dementia, epilepsy, and attention problems.",
+    "summary_nl": "Deze review van 43 studies onderzocht een eenvoudige methode om hersennetwerken in kaart te brengen en vond dat de resultaten variëren met de netwerkgrootte en de gekozen verwerkingsstappen, waarbij sommige patronen zichtbaar zijn bij hersenziekten zoals dementie, epilepsie en aandachtsproblemen."
   },
   {
     "title": "Network-level permutation entropy of resting-state MEG recordings: A novel biomarker for early-stage Alzheimer’s disease?",
@@ -1401,7 +1477,8 @@
     ],
     "openalex": "W4200462659",
     "synced": true,
-    "summary": "The JPEinv is therefore a potential biomarker for early-stage AD that should be explored in larger studies."
+    "summary": "Researchers recorded brain magnetic activity at rest in people with memory complaints or mild cognitive impairment and found that a measure of how brain regions communicate in the slow theta and alpha rhythms was reduced in the impaired group, suggesting a possible early warning sign for Alzheimer's disease.",
+    "summary_nl": "Onderzoekers registreerden de magnetische hersenactiviteit in rust bij mensen met geheugenklachten of lichte cognitieve stoornissen en ontdekten dat een maat voor hoe hersengebieden met elkaar communiceren in de langzame theta- en alfaritmes verminderd was in de groep met stoornissen, wat mogelijk een vroeg waarschuwingssignaal voor de ziekte van Alzheimer is."
   },
   {
     "title": "Predicting time‐resolved electrophysiological brain networks from structural eigenmodes",
@@ -1418,7 +1495,8 @@
     ],
     "openalex": "W4282036606",
     "synced": true,
-    "summary": "Our results show that even at short timescales, phase and amplitude connectivity can partly be expressed by structural eigenmodes, but hardly by direct structural connections."
+    "summary": "Researchers used brain scans of people at rest to show that moment-to-moment changes in how brain regions communicate can partly be explained by basic patterns of the brain's wiring, and that these patterns relate to thinking ability.",
+    "summary_nl": "Onderzoekers gebruikten hersenscans van mensen in rust om te laten zien dat momentopnamen van de wijze waarop hersengebieden met elkaar communiceren deels verklaard kunnen worden door basispatronen van de bedrading van de hersenen, en dat deze patronen samenhangen met denkvermogen."
   },
   {
     "title": "Structure-function coupling as a correlate and potential biomarker of cognitive impairment in multiple sclerosis",
@@ -1436,7 +1514,8 @@
     ],
     "openalex": "W4206429080",
     "synced": true,
-    "summary": "Long-range structure-function coupling was stronger in CI MS compared to HCs, but more research is needed to further explore this measure as biomarkers in MS."
+    "summary": "Researchers compared brain wiring and brain activity in people with multiple sclerosis and healthy people, finding that long-distance links were more tightly matched in patients with thinking problems, though this did not reliably identify those patients.",
+    "summary_nl": "Onderzoekers vergeleken de bedrading en activiteit van de hersenen bij mensen met multiple sclerose en gezonde mensen, en vonden dat lange verbindingen sterker met elkaar samenhingen bij patiënten met denkproblemen, al kon dit die patiënten niet betrouwbaar herkennen."
   },
   {
     "title": "Oscillatory Activity of the Hippocampus in Prodromal Alzheimer’s Disease: A Source-Space Magnetoencephalography Study",
@@ -1459,7 +1538,8 @@
     ],
     "openalex": "W4220705771",
     "synced": true,
-    "summary": "In this MEG study, we detected oscillatory abnormalities of the hippocampi in prodromal AD patients."
+    "summary": "Researchers used a brain-wave scanning method called MEG on people with early memory problems and found that brain activity deep in the hippocampus, a memory centre, differed in those with early Alzheimer's, and could help identify them better than measures from the outer brain.",
+    "summary_nl": "Onderzoekers gebruikten een hersenscanmethode genaamd MEG bij mensen met vroege geheugenklachten en vonden dat hersenactiviteit diep in de hippocampus, een geheugencentrum, verschilde bij mensen met vroege Alzheimer, en beter hhielp om hen te herkennen dan metingen uit de buitenste hersenen."
   },
   {
     "title": "Epidemic models characterize seizure propagation and the effects of epilepsy surgery in individualized brain networks based on MEG and invasive EEG recordings",
@@ -1479,7 +1559,8 @@
     ],
     "openalex": "W4220786847",
     "synced": true,
-    "summary": "MEG-based networks can provide a good approximation of structural connectivity for computational models of seizure propagation, and facilitate their clinical use."
+    "summary": "Researchers built computer models of how seizures spread through each patient's brain network, using brain scans taken before surgery, and used them to test virtual surgical removals that could possibly work better than the standard operation.",
+    "summary_nl": "Onderzoekers bouwden computermodellen van hoe aanvallen zich door het hersennetwerk van elke patiënt verspreiden, op basis van hersenscans die voor de operatie zijn gemaakt, en gebruikten die om virtuele operaties te testen die mogelijk beter werken dan de gebruikelijke ingreep."
   },
   {
     "title": "The Importance of Phase 2 in Drug Development for Alzheimer’s Disease",
@@ -1495,7 +1576,8 @@
     ],
     "openalex": "W4214901860",
     "synced": true,
-    "summary": "In this chapter elements of planning, design, biomarker use and clinical outcomes are highlighted and some good and bad examples are given, emphasizing the importance of conducting a proper Phase 2."
+    "summary": "This chapter explains why the middle stage of testing new drugs, which checks safety, the right dose, and whether a drug works, is so important, and it uses good and bad examples to show how to plan and run it well.",
+    "summary_nl": "Dit hoofdstuk legt uit waarom de middelste fase van het testen van nieuwe medicijnen, waarin wordt gekeken naar veiligheid, de juiste dosis en of een medicijn werkt, zo belangrijk is, en het gebruikt goede en slechte voorbeelden om te laten zien hoe deze fase goed kan worden gepland en uitgevoerd."
   },
   {
     "title": "The Role of Electroencephalography in Alzheimer’s Disease Drug Development",
@@ -1512,7 +1594,8 @@
     ],
     "openalex": "W4214883254",
     "synced": true,
-    "summary": "We offer a practical view on the most essential elements for obtaining consistent data quality in multi-center trials."
+    "summary": "This chapter explains how brain-wave recordings can be used to test new Alzheimer's treatments, describing the typical changes seen in the disease, insights from recent trials, and tips for consistent results across multiple centers.",
+    "summary_nl": "Dit hoofdstuk legt uit hoe hersengolfmetingen gebruikt kunnen worden om nieuwe behandelingen voor de ziekte van Alzheimer te testen, beschrijft de kenmerkende veranderingen bij de ziekte, geeft inzichten uit recente onderzoeken en geeft tips voor consistente resultaten over meerdere centra."
   },
   {
     "title": "Sensitive and reproducible MEG resting-state metrics of functional connectivity in Alzheimer’s disease",
@@ -1532,7 +1615,8 @@
     ],
     "openalex": "W4214562206",
     "synced": true,
-    "summary": "For MEG, the AEC-c is a sensitive and reproducible metric, able to distinguish FC differences between patients with AD dementia and cognitively healthy controls."
+    "summary": "Researchers used brain magnetic recordings taken at rest from two groups of people to find measures of brain connectivity that reliably separated Alzheimer's patients from healthy older adults.",
+    "summary_nl": "Onderzoekers gebruikten magnetische hersenmetingen in rust bij twee groepen mensen om maten van hersenverbindingen te vinden die Alzheimerpatiënten betrouwbaar onderscheidden van gezonde oudere volwassenen."
   },
   {
     "title": "Schizophrenia induces abnormal frequency-dependent patterns of dynamic brain network reconfiguration during an auditory oddball task",
@@ -1548,7 +1632,8 @@
     ],
     "openalex": "W4210479538",
     "synced": true,
-    "summary": "Moreover, the results showed the ability of the methodology to find meaningful and task-relevant changes in dynamic connectivity and pathology-related group differences."
+    "summary": "Researchers used a new computer method on brain recordings from people with schizophrenia and healthy controls during a sound-listening task, finding that patients' brain networks switched between states more slowly and with less variety.",
+    "summary_nl": "Onderzoekers gebruikten een nieuwe computermethode op hersenopnamen van mensen met schizofrenie en gezonde controlepersonen tijdens een geluidsluistertaak, en ontdekten dat de hersennetwerken van patiënten langzamer en met minder variatie tussen toestanden wisselden."
   },
   {
     "title": "Cortical and subcortical changes in resting-state neuronal activity and connectivity in early symptomatic ALS and advanced frontotemporal dementia",
@@ -1565,7 +1650,8 @@
     ],
     "openalex": "W4211265486",
     "synced": true,
-    "summary": "In conclusion, MEG in early symptomatic ALS patients shows resting-state functional connectivity changes in frontal, limbic and subcortical regions that overlap considerably with bvFTD."
+    "summary": "Researchers used brain-wave scans taken while patients rested to compare early-stage ALS and frontotemporal dementia, and found that ALS patients showed brain activity changes in front, limbic and deep brain areas that overlap considerably with those seen in frontotemporal dementia.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen terwijl patiënten rustten om vroege ALS en frontotemporale dementie te vergelijken, en vonden dat ALS-patiënten veranderingen in hersenactiviteit lieten zien in voorste, limbische en diepere hersengebieden die sterk overlappen met die bij frontotemporale dementie."
   },
   {
     "title": "Neonatal quantitative electroencephalography and long‐term outcomes: a systematic review",
@@ -1581,7 +1667,8 @@
     ],
     "openalex": "W4200382783",
     "synced": true,
-    "summary": "of the results is limited by heterogeneity in study design and populations."
+    "summary": "This review looked at brain-wave recordings taken in newborn babies and found that certain measures from them were linked to better later development in thinking and movement, suggesting they could help identify babies who may need early support.",
+    "summary_nl": "Deze review keek naar hersengolfmetingen bij pasgeboren baby's en vond dat bepaalde kenmerken daarvan samenhingen met een betere latere ontwikkeling van denken en bewegen, wat suggereert dat ze kunnen helpen baby's te herkennen die vroege ondersteuning nodig hebben."
   },
   {
     "title": "he effects of neurofeedback on attention and sleep in individuals with and without ADHD or insomnia: a literature review",
@@ -1597,7 +1684,8 @@
     ],
     "openalex": "W3215598008",
     "synced": true,
-    "summary": "Sleep improvements have also been found in insomnia patients after standard E-NFT, although these subjective sleep improvements may likely depend on unspecific E-NFT training effects."
+    "summary": "This review of existing studies found that brain-activity training may help children with attention problems and improve attention and tiredness in healthy people, while its effects on sleep in insomnia are likely partly due to general training effects.",
+    "summary_nl": "Deze review van bestaande studies vond dat training van hersenactiviteit kinderen met aandachtsproblemen kan helpen en de aandacht en vermoeidheid bij gezonde mensen kan verbeteren, terwijl de effecten op slaap bij slapeloosheid waarschijnlijk deels door algemene trainingseffecten komen."
   },
   {
     "title": "Magnetoencephalography Brain Signatures Relate to Cognition and Cognitive Reserve in the Oldest-Old: The EMIF-AD 90 + Study",
@@ -1614,7 +1702,8 @@
     ],
     "openalex": "W3215737119",
     "synced": true,
-    "summary": "Our results shed new light on the neural underpinnings of cognitive functioning in the oldest-old population and indicate that cognitive performance and cognitive reserve may have distinct spectral electrophysiological substrates."
+    "summary": "Researchers used brain-activity recordings taken at rest from very elderly people to find that those with cognitive impairment had slower brain rhythms, and that higher lifelong mental engagement linked to a different rhythm pattern.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen in rust bij zeer oude mensen en ontdekten dat mensen met cognitieve problemen tragere hersenritmes hadden, en dat een hogere levenslange mentale activiteit samenhing met een ander ritmepatroon."
   },
   {
     "title": "Graph Analysis of EEG Functional Connectivity Networks During a Letter-Speech Sound Binding Task in Adult Dyslexics",
@@ -1631,7 +1720,8 @@
     ],
     "openalex": "W3214060876",
     "synced": true,
-    "summary": "This pattern suggests a role of theta oscillations in dyslexia and may reflect differences in task engagement between the groups, although robust correlations between MST metrics and performance indices were lacking."
+    "summary": "Researchers used brain-wave recordings to compare how connected brain regions are in adults with and without dyslexia while they learned new letter-sound pairs and at rest, finding weaker slow-rhythm (theta) connectivity in dyslexic adults.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen om te vergelijken hoe sterk hersengebieden met elkaar verbonden zijn bij volwassenen met en zonder dyslexie, terwijl zij nieuwe letter-klankkoppels leerden en in rust, en vonden zwakkere verbindingen in de langzame theta-golven bij volwassenen met dyslexie."
   },
   {
     "title": "Generating diagnostic profiles of cognitive decline and dementia using magnetoencephalography",
@@ -1650,7 +1740,8 @@
     ],
     "openalex": "W3211751537",
     "synced": true,
-    "summary": "Diagnostic profiles could provide an intuitive tool to clinicians and may facilitate implementation of the classifier in the memory clinic."
+    "summary": "Researchers used brain magnetic recordings from people with memory problems or dementia to build a computer tool that estimates which of six conditions a person most likely has, correctly identifying about four in ten cases.",
+    "summary_nl": "Onderzoekers gebruikten hersenmetingen met magnetische velden van mensen met geheugenklachten of dementie om een computerhulpmiddel te bouwen dat schat welke van zes aandoeningen iemand waarschijnlijk heeft, en dat ongeveer in vier van de tien gevallen correct was."
   },
   {
     "title": "EEG Alpha and Beta Band Functional Connectivity and Network Structure Mark Hub Overload in Mild Cognitive Impairment During Memory Maintenance",
@@ -1668,7 +1759,8 @@
     ],
     "openalex": "W3207274129",
     "synced": true,
-    "summary": "Alpha- and beta-band FC measured by AEC-c correlates with cognitive load-related modulation, with subtle medial temporal lobe atrophy, and with the disruption of hippocampal fiber integrity in the earliest stages of cognitive decline."
+    "summary": "Researchers used brain-wave recordings from 128 scalp sensors to compare memory-related brain communication in people with early memory decline and healthy older adults, finding that the early-decline group had more centralized brain networks with unevenly loaded central hubs.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen via 128 sensoren op de hoofdhuid om de communicatie in het brein tijdens het onthouden te vergelijken tussen mensen met vroege geheugenproblemen en gezonde ouderen, en vonden dat de groep met vroege achteruitgang meer gecentraliseerde hersennetwerken had met ongelijk belaste centrale knooppunten."
   },
   {
     "title": "Cellular Substrates of Functional Network Integration and Memory in Temporal Lobe Epilepsy",
@@ -1686,7 +1778,8 @@
     ],
     "openalex": "W3203192901",
     "synced": true,
-    "summary": "We conclude that individual differences in cognitively relevant functional network integration of a DMN region are mirrored by differences in cellular integrative properties of this region in TLE patients."
+    "summary": "In people with hard-to-treat temporal lobe epilepsy, brain regions that are better connected to the wider brain network showed stronger memory performance and their nerve cells were more structurally and electrically integrative, linking brain-wide network function to cell-level properties.",
+    "summary_nl": "Bij mensen met moeilijk behandelbare epilepsie in de slaapkwab bleken hersengebieden die beter verbonden zijn met het bredere hersennetwerk samen te gaan met een betere geheugenprestatie, en hun zenuwcellen waren structureel en elektrisch meer integratief, wat hersennetwerkfunctie koppelt aan eigenschappen op celniveau."
   },
   {
     "title": "Optimization of epilepsy surgery through virtual resections on individual structural brain networks",
@@ -1704,7 +1797,8 @@
     ],
     "openalex": "W3138612498",
     "synced": true,
-    "summary": "The approach of using reduced EC as a surrogate for simulating seizure propagation can suggest more restrictive resection strategies, whilst obtaining an almost optimal effect on reducing seizure propagation, by taking into account the unique topology of individual structural brain networks of patients."
+    "summary": "Researchers used computer models of each patient's brain wiring to test which connections to remove during epilepsy surgery, finding that a smaller, carefully chosen removal could nearly match the effect of the full planned surgery while sparing about a quarter of the connections.",
+    "summary_nl": "Onderzoekers gebruikten computermodellen van de hersenbedrading van elke patiënt om te testen welke verbindingen bij epilepsiechirurgie verwijderd moeten worden, en vonden dat een kleinere, zorgvuldig gekozen verwijdering bijna hetzelfde effect kan hebben als de volledige geplande operatie, terwijl ongeveer een kwart van de verbindingen behouden blijft."
   },
   {
     "title": "Non-invasively measured brain activity and radiological progression in diffuse glioma",
@@ -1721,7 +1815,8 @@
     ],
     "openalex": "W3199380789",
     "synced": true,
-    "summary": "Longitudinal studies in more homogeneous subgroups of glioma patients are necessary to further explore the clinical potential of non-invasively measured brain activity."
+    "summary": "Researchers recorded brain activity in 45 glioma patients after surgery and compared it with changes in tumor size on scans, finding brain activity was higher near tumors but did not track whether tumors grew.",
+    "summary_nl": "Onderzoekers mmten de hersenactiviteit bij 45 patiënten met glioom na een operatie en vergeleken die met veranderingen in de tumorgrootte op scans; de activiteit was hoger nabij de tumor, maar volgde niet of de tumor groeide."
   },
   {
     "title": "Longitudinal consistency of source-space spectral power and functional connectivity using different magnetoencephalography recording systems",
@@ -1739,7 +1834,8 @@
     ],
     "openalex": "W3192588028",
     "synced": true,
-    "summary": "We demonstrated consistent neurophysiological findings in healthy subjects over a time span of seven years, despite using data recorded on different MEG systems and different implementations of the analysis pipeline."
+    "summary": "Researchers scanned eight healthy people's brain activity three times over seven years on two different scanners, and found that the brain measurements stayed consistent within each person despite the change in equipment.",
+    "summary_nl": "Onderzoekers maten acht gezonde mensen drie keer over zeven jaar de hersenactiviteit op twee verschillende apparaten, en vonden dat de metingen per persoon consistent bleven ondanks de wisseling van apparatuur."
   },
   {
     "title": "MEG detection of high frequency oscillations and intracranial-EEG validation in pediatric epilepsy surgery",
@@ -1775,7 +1871,8 @@
     ],
     "openalex": "W3168789068",
     "synced": true,
-    "summary": "Our results lay the ground for the use of the promising multilayer framework in this field with more-informed and justified interlayer connections."
+    "summary": "Researchers developed a method to estimate how brain rhythms at different speeds influence each other, tested it on simulated data, and applied it to brain recordings, finding that connections mostly link matching locations across rhythm bands.",
+    "summary_nl": "Onderzoekers ontwikkelden een methode om te schatten hoe hersenritmes met verschillende snelheden elkaar beïnvloeden, testten deze op gesimuleerde data en pasten die toe op hersenmetingen, waarbij ze vonden dat verbindingen vooral dezelfde locaties over ritmebanden heen koppelen."
   },
   {
     "title": "Combining advanced MRI and EEG techniques better explains long-term motor outcome after very preterm birth",
@@ -1807,7 +1904,8 @@
     ],
     "openalex": "W3161775984",
     "synced": true,
-    "summary": "We conclude that mammalian dynamins organize DCV fusion sites, downstream of αSNAP, by regulating the equilibrium between fusogenic and non-fusogenic syntaxin-1 promoting its availability for SNARE (SNAP receptor) complex formation and DCV exocytosis."
+    "summary": "Researchers found that dynamin proteins help organize where brain cells release neuropeptide messengers, and that without them this release drops sharply while the release of classic brain signals continues normally.",
+    "summary_nl": "Onderzoekers ontdekten dat dynamine-eiwitten helpen bepalen waar hersencellen neuropeptide-boodschappers afgeven, en dat zonder deze eiwitten die afgifte sterk afneemt, terwijl de afgifte van klassieke hersensignalen normaal doorgaat."
   },
   {
     "title": "Neuronal excitation/inhibition imbalance: core element of a translational perspective on Alzheimer pathophysiology",
@@ -1824,7 +1922,8 @@
     ],
     "openalex": "W3165858085",
     "synced": true,
-    "summary": "We suggest that focusing on the integration of neurophysiological aspects of AD at the micro-, meso- and macroscale, with the support of computational network modeling, can unite fundamental and clinical knowledge, provide a general framework, and suggest rational therapeutic targets."
+    "summary": "This paper argues that disrupted balance between brain cell excitation and calming signals is a central link between Alzheimer's brain damage and memory problems, and proposes combining studies at several scales with computer models to guide treatment.",
+    "summary_nl": "Dit artikel stelt dat een verstoord evenwicht tussen prikkelende en remmende signalen in de hersenen een centrale schakel vormt tussen hersenschade door Alzheimer en geheugenproblemen, en stelt voor om onderzoek op meerdere schalen te combineren met computermodellen om de behandeling te sturen."
   },
   {
     "title": "Understanding Global Brain Network Alterations in Glioma Patients",
@@ -1841,7 +1940,8 @@
     ],
     "openalex": "W3157040113",
     "synced": true,
-    "summary": "Glioma patients show non-local network disturbances."
+    "summary": "Researchers measured how brain regions connect in 71 glioma patients and 53 healthy people using magnetoencephalography, and found that patients have widespread network changes that are not confined to the tumor area.",
+    "summary_nl": "Onderzoekers maten bij 71 patiënten met glioom en 53 gezonde mensen hoe hersengebieden met elkaar verbonden zijn via magnetoencefalografie, en ontdekten dat patiënten wijdverspreide netwerkveranderingen hebben die niet beperkt blijven tot het tumorgebied."
   },
   {
     "title": "The predictive value of normal EEGs in dementia due to Alzheimer’s disease",
@@ -1858,7 +1958,8 @@
     ],
     "openalex": "W3140215268",
     "synced": true,
-    "summary": "Patients with dementia due to AD and visually normal EEG recordings showed a milder clinical presentation and had a milder disease progression compared to patients with an abnormal EEG."
+    "summary": "Researchers found that about one in four people with Alzheimer's dementia had a normal brain-wave recording, and these people had milder memory and thinking problems that got worse more slowly over time.",
+    "summary_nl": "Onderzoekers ontdekten dat ongeveer een op de vier mensen met dementie door de ziekte van Alzheimer een normaal hersengolfonderzoek had, en dat deze mensen mildere geheugen- en denkproblemen hadden die in de loop van de tijd langzamer verergerden."
   },
   {
     "title": "Alterations in coordinated EEG activity precede the development of seizures in comatose children",
@@ -1890,7 +1991,8 @@
     ],
     "openalex": "W3132121723",
     "synced": true,
-    "summary": "Baseline data of our prospective DLB cohort show clinically relevant associations between symptomatology and disease burden."
+    "summary": "Researchers followed 100 people with dementia with Lewy bodies and found that problems such as confusion, movement difficulties, and apathy were linked to greater difficulty with daily tasks, lower quality of life, and heavier burden on carers.",
+    "summary_nl": "Onderzoekers volgden 100 mensen met dementie met Lewy-lichaampjes en ontdekten dat problemen zoals verwardheid, bewegingsproblemen en apathie samenhingen met meer moeite met dagelijkse taken, een lagere levenskwaliteit en een zwaardere belasting voor mantelzorgers."
   },
   {
     "title": "Abnormal meta-state activation of dynamic brain networks across the Alzheimer spectrum",
@@ -1907,7 +2009,8 @@
     ],
     "openalex": "W3130240379",
     "synced": true,
-    "summary": "These results show evidence that AD progression is associated with alterations in meta-state switching, and a degradation of dynamic brain flexibility."
+    "summary": "Researchers used resting-state brain recordings from people with memory impairment, Alzheimer's dementia, and healthy adults to find repeating patterns of brain network activity, and found that these patterns switch less structurally and less dynamically in those with Alzheimer's.",
+    "summary_nl": "Onderzoekers gebruikten hersenopnames in rust van mensen met geheugenproblemen, dementie door de ziekte van Alzheimer en gezonde volwassenen om zich herhalende patronen van hersennetwerkactiviteit te vinden, en zagen dat deze patronen minder gestructureerd en minder dynamisch wisselen bij mensen met Alzheimer."
   },
   {
     "title": "Flexible brain dynamics underpins complex behaviours as observed in Parkinson’s disease",
@@ -1923,7 +2026,8 @@
     ],
     "openalex": "W3133384732",
     "synced": true,
-    "summary": "These findings highlight the importance of extensive functional repertoires for correct behaviour."
+    "summary": "Researchers measured brain activity in people with Parkinson's disease and healthy controls and found that the brain's range of possible activity patterns was reduced in Parkinson's, more so in those with worse symptoms, linked to excessive synchronized rhythms.",
+    "summary_nl": "Onderzoekers mmat de hersenactiviteit bij mensen met de ziekte van Parkinson en gezonde controles en ontdekten dat het bereik van mogelijke activiteitspatronen in de hersenen bij Parkinson kleiner was, vooral bij wie ernstigere klachten had, en samenhing met te sterk gesynchroniseerde ritmes."
   },
   {
     "title": "In vivo tau pathology is associated with synaptic loss and altered synaptic function",
@@ -1940,7 +2044,8 @@
     ],
     "openalex": "W3127574616",
     "synced": true,
-    "summary": "These results indicate that in Alzheimer's disease, tau pathology is closely associated with reduced synaptic density and synaptic dysfunction."
+    "summary": "Using brain scans and brain-activity recordings in seven people with Alzheimer's disease, researchers found that areas with more tau protein tangles had fewer synapses, the connections between nerve cells, and slower brain rhythms.",
+    "summary_nl": "Met hersenscans en hersenactiviteitsmetingen bij zeven mensen met de ziekte van Alzheimer ontdekten onderzoekers dat gebieden met meer tau-eiwitklonten minder synapsen, de verbindingen tussen zenuwcellen, hadden en tragere hersenritmes lieten zien."
   },
   {
     "title": "Impaired saccadic eye movements in multiple sclerosis are related to altered functional connectivity of the oculomotor brain network",
@@ -1958,7 +2063,8 @@
     ],
     "openalex": "W3202060796",
     "synced": true,
-    "summary": "Impaired saccadic eye movements were related to functional connectivity of the oculomotor network and clinical performance in MS."
+    "summary": "Researchers found that people with multiple sclerosis who had slower or less accurate rapid eye movements also showed altered communication between brain regions that control eye movement, and these eye problems were linked to disability and thinking difficulties.",
+    "summary_nl": "Onderzoekers ontdekten dat mensen met multiple sclerose die langzamere of minder nauwkeurige snelle oogbewegingen hadden, ook een veranderde communicatie lieten zien tussen hersengebieden die oogbewegingen aansturen, en dat deze oogproblemen samenhingen met invaliditeit en denkproblemen."
   },
   {
     "title": "Routine magnetoencephalography in memory clinic patients: A machine learning approach",
@@ -1976,7 +2082,8 @@
     ],
     "openalex": "W3200891322",
     "synced": true,
-    "summary": "DISCUSSION: MEG has been implemented successfully in the workup of memory clinic patients and has value in diagnostic decision-making."
+    "summary": "Researchers routinely used a brain-activity scanning method called magnetoencephalography on memory clinic patients and found that its measurements could help tell apart people with Alzheimer's dementia from those with subjective memory complaints.",
+    "summary_nl": "Onderzoekers gebruikten routinematig een hersenscanmethode genaamd magnetoencefalografie bij patiënten van een geheugenpoli en ontdekten dat de metingen konden helpen om mensen met de ziekte van Alzheimer te onderscheiden van mensen met subjectieve geheugenklachten."
   },
   {
     "title": "Structural and functional correlates of subthalamic deep brain stimulation-induced apathy in Parkinson’s disease",
@@ -1994,7 +2101,8 @@
     ],
     "openalex": "W3114249752",
     "synced": true,
-    "summary": "The present observations suggest that apathy after STN-DBS is not necessarily related to dose reductions of dopaminergic medication, but may be an effect of the stimulation itself."
+    "summary": "Researchers found that apathy, a loss of motivation, increased in most Parkinson's patients after deep brain stimulation surgery, and this rise seemed linked to the stimulation itself rather than to reduced medication.",
+    "summary_nl": "Onderzoekers ontdekten dat apathie, een verlies van motivatie, bij de meeste patiënten met de ziekte van Parkinson toenam na een operatie met diepe hersenstimulatie, en dat deze toename leek samen te hangen met de stimulatie zelf en niet met minder medicijnen."
   },
   {
     "title": "Examining electroencephalogram abnormalities in older adults with a mood disorder presenting at a memory clinic",
@@ -2010,7 +2118,8 @@
     ],
     "openalex": "W3112170867",
     "synced": true,
-    "summary": "of EEG in OAMD more carefully."
+    "summary": "Researchers compared brain electrical recordings (EEGs) of older adults with mood disorders and older adults with memory complaints at a memory clinic, and found that the mood disorder group showed no more abnormalities than the comparison group.",
+    "summary_nl": "Onderzoekers vergeleken hersenstroomметingen (EEG's) van oudere volwassenen met een stemmingsstoornis en van oudere volwassenen met geheugenklachten op een geheugenpoli, en zagen dat de groep met een stemmingsstoornis niet meer afwijkingen had dan de vergelijkingsgroep."
   },
   {
     "title": "Functional brain network organization measured with magnetoencephalography predicts cognitive decline in multiple sclerosis",
@@ -2029,7 +2138,8 @@
     ],
     "openalex": "W3113260795",
     "synced": true,
-    "summary": "The level of functional brain network integration was an independent predictive marker of cognitive decline, in addition to the severity of structural damage."
+    "summary": "Researchers measured brain activity patterns in 146 people with multiple sclerosis and found that how well brain regions communicate in a resting brain helped predict thinking decline five years later, beyond the visible brain damage.",
+    "summary_nl": "Onderzoekers mmensen met multiple sclerose gemeten en vonden dat de manier waarop hersengebieden in rust met elkaar communiceren, hielp voorspellen of het denkvermogen vijf jaar later achteruitgaat, naast de zichtbare hersenschade."
   },
   {
     "title": "Awakening after a sleeping pill: Restoring functional brain networks after severe brain injury",
@@ -2046,7 +2156,8 @@
     ],
     "openalex": "W3081392018",
     "synced": true,
-    "summary": "It advocates further fundamental and clinical research on the role of increased beta band connectivity in the development of neurological deficits after severe brain injury."
+    "summary": "Researchers used brain-activity recordings on a patient with severe brain injury who regained speech and walking after taking a sleeping pill, and found that the recovery coincided with a return to normal communication patterns between brain regions, specifically in beta-frequency signals.",
+    "summary_nl": "Onderzoekers maakten hersenactiviteitsopnames van een patiënt met ernstig hersenletsel die na een slaapmiddel weer kon spreken en lopen, en zagen dat het herstel samenging met een terugkeer van normale communicatie tussen hersengebieden, met name in bètagolven."
   },
   {
     "title": "Functional brain networks in the schizophrenia spectrum and bipolar disorder with psychosis",
@@ -2062,7 +2173,8 @@
     ],
     "openalex": "W3082765177",
     "synced": true,
-    "summary": "We conclude that functional networks in patients prone to psychosis have different signatures for chronic SCZ patients and SCP compared to euthymic BD patients, with a limited role for medication."
+    "summary": "Researchers scanned the resting brains of people with schizophrenia, bipolar disorder with past psychotic experiences, people with milder psychosis-like experiences, and healthy volunteers, finding that schizophrenia and mild psychosis linked to weaker overall brain connections while bipolar disorder linked to less integrated brain networks.",
+    "summary_nl": "Onderzoekers scanden de rustende hersenen van mensen met schizofrenie, bipolaire stoornis met eerdere psychotische ervaringen, mensen met mildere psychose-achtige ervaringen en gezonde vrijwilligers, en vonden dat schizofrenie en milde psychose samenhingen met zwakkere algemene hersenverbindingen, terwijl bipolaire stoornis samenhing met minder geïntegreerde hersennetwerken."
   },
   {
     "title": "Profound regional spectral, connectivity, and network changes reflect visual deficits in posterior cortical atrophy: an EEG study",
@@ -2096,7 +2208,8 @@
     ],
     "openalex": "W3041993762",
     "synced": true,
-    "summary": "Profound EEG abnormalities are already present in the prodromal stage of DLB and have diagnostic and prognostic value."
+    "summary": "Researchers found that brain-wave recordings (EEG) were often abnormal in people with early memory problems who later developed Lewy body dementia, compared with those who had early Alzheimer-type memory problems, and that these abnormalities helped predict how quickly dementia developed.",
+    "summary_nl": "Onderzoekers ontdekten dat hersengolfmetingen (EEG) vaak afwijkend waren bij mensen met vroege geheugenklachten die later lichaampjesdementie kregen, vergeleken met mensen met vroege Alzheimerklachten, en dat deze afwijkingen hielpen voorspellen hoe snel de dementie zich ontwikkelde."
   },
   {
     "title": "The degree of prematurity affects functional brain activity in preterm born children at school-age: An EEG study",
@@ -2113,7 +2226,8 @@
     ],
     "openalex": "W3033909015",
     "synced": true,
-    "summary": "These results suggest that 9-10 years after birth, the effects of the degree of prematurity can be observed in terms of alterations in functional brain activity and that motor deficits are associated with decreases in relative upper alpha power."
+    "summary": "Researchers used brain-wave recordings (EEG) in 55 children born very early to compare 9- to 10-year-olds born extremely early with those born very early, finding that the less premature group showed stronger, more connected brain activity linked to better motor skills.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen (EEG) bij 55 kinderen die zeer vroeg zijn geboren, om 9- tot 10-jarigen die extreem vroeg waren geboren te vergelijken met kinderen die zeer vroeg waren geboren; de minder vroeg geboren groep had sterkere, beter verbonden hersenactiviteit, die samenhing met betere motorische vaardigheden."
   },
   {
     "title": "Reproducibility of EEG functional connectivity in Alzheimer’s disease",
@@ -2132,7 +2246,8 @@
     ],
     "openalex": "W3030404085",
     "synced": true,
-    "summary": "The choice of functional connectivity measure and frequency band can have a large impact on the outcome of EEG studies in AD."
+    "summary": "Researchers tested several brain-signal connectivity measures from EEG recordings in two large groups of people with Alzheimer's disease and with memory complaints only, finding that some measures, especially in the alpha and beta bands, gave consistent differences that were repeatable across both groups.",
+    "summary_nl": "Onderzoekers testten verschillende maten van hersensignaal-verbindingen uit EEG-metingen bij twee grote groepen mensen met de ziekte van Alzheimer en mensen met alleen geheugenklachten, en vonden dat sommige maten, vooral in de alfa- en bètaband, in beide groepen steeds dezelfde verschillen lieten zien."
   },
   {
     "title": "Brain Network Integration in Patients with Migraine: A Magnetoencephalography Study",
@@ -2150,7 +2265,8 @@
     ],
     "openalex": "W3024911455",
     "synced": true,
-    "summary": "This study shows that patients with migraine have a different network topology in the resting state compared with healthy controls, whereby specific brain areas have altered topological roles in a frequency-specific manner."
+    "summary": "Researchers used brain-activity recordings to show that people with migraine, even between attacks, have a differently organized brain communication network than people without migraine, with some differences appearing mainly in those who have had the condition for a long time.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen om te laten zien dat mensen met migraine, ook tussen aanvallen door, een anders georganiseerd communicatienetwerk in de hersenen hebben dan mensen zonder migraine, waarbij sommige verschillen vooral zichtbaar zijn bij wie al lang migraine heeft."
   },
   {
     "title": "Sensitivity of magnetoencephalography as a diagnostic tool for epilepsy: a prospective study",
@@ -2167,7 +2283,8 @@
     ],
     "openalex": "W3036065272",
     "synced": true,
-    "summary": "Routine MEG may provide additional value during the initial diagnosis of epilepsy."
+    "summary": "Researchers tested whether an extra brain scanning method called magnetoencephalography, alongside standard brain-wave recordings, helps doctors find epilepsy in patients, and found it detected more cases than standard recordings alone.",
+    "summary_nl": "Onderzoekers testten of een extra hersenscanmethode genaamd magnetoencefalografie, naast standaard hersenstroommetingen, artsen helpt epilepsie bij patiënten op te sporen, en vonden dat deze methode meer gevallen aantoonde dan alleen de standaardmetingen."
   },
   {
     "title": "Characterization of EEG-based functional brain networks in myotonic dystrophy type 1",
@@ -2185,7 +2302,8 @@
     ],
     "openalex": "W3028680406",
     "synced": true,
-    "summary": "This study supports the hypothesis that brain changes in DM1 give rise to disrupted functional network organization, as modelled with EEG-based networks."
+    "summary": "Researchers used brain-wave recordings taken at rest to map how brain regions communicate in people with myotonic dystrophy type 1 and healthy people, finding altered communication patterns that were linked to weaker attention, movement, thinking and visual memory skills.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen in rust om te in kaart te brengen hoe hersengebieden met elkaar communiceren bij mensen met myotone dystrofie type 1 en gezonde mensen, en vonden veranderde communicatiepatronen die samenhingen met zwakkere aandacht, bewegings-, denk- en visueel geheugenvaardigheden."
   },
   {
     "title": "Classification of link-breaking and link-creation updating rules in susceptible-infected-susceptible epidemics on adaptive networks",
@@ -2201,7 +2319,8 @@
     ],
     "openalex": "W3021674356",
     "synced": true,
-    "summary": "We confirm our theoretical results with several numerical simulations."
+    "summary": "This study examines how infections spread when the network of contacts changes in response to who is sick, and it finds that the effect on outbreak thresholds depends on the specific rules used for breaking and forming links, with some rules preventing a stable long-lasting infection level.",
+    "summary_nl": "Deze studie onderzoekt hoe infecties zich verspreiden wanneer het netwerk van contacten verandert als reactie op wie ziek is, en het blijkt dat het effect op de drempelwaarden voor uitbraken afhangt van de specifieke regels voor het verbreken en aanleggen van verbindingen, waarbij sommige regels een stabiele, langdurige infectie-aanwezigheid onmogelijk maken."
   },
   {
     "title": "Mapping functional brain networks from the structural connectome: Relating the series expansion and eigenmode approaches",
@@ -2218,7 +2337,8 @@
     ],
     "openalex": "W3017557395",
     "synced": true,
-    "summary": "Taken together, these results provide an important step towards unification of existing theories regarding the structure-function relationships in brain networks."
+    "summary": "This study showed that two competing mathematical ways of predicting brain activity networks from the brain's wiring map are linked, and that the eigenmode approach fits measured data at least as well as the alternative.",
+    "summary_nl": "Deze studie toonde aan dat twee concurrerende wiskundige manieren om hersenactiviteitsnetwerken te voorspellen uit de bedrading van de hersenen met elkaar verband houden, en dat de eigenmodebenadering de gemeten gegevens minstens zo goed past als het alternatief."
   },
   {
     "title": "Human brain connectivity: Clinical applications for clinical neurophysiology",
@@ -2250,7 +2370,8 @@
     ],
     "openalex": "W3011252852",
     "synced": true,
-    "summary": "A number of emerging biomarkers are able to measure synapse injury and loss in the brain and may correlate with cognitive function in AD."
+    "summary": "This review explains why measuring loss of connections between brain cells could help test new Alzheimer's treatments, and describes emerging scans, spinal fluid tests, and brain activity recordings that may track this damage.",
+    "summary_nl": "Deze review legt uit waarom het meten van verlies van verbindingen tussen hersencellen kan helpen nieuwe behandelingen voor de ziekte van Alzheimer te testen, en beschrijft opkomende scans, vloeistoftests uit de ruggenmergvloeistof en hersenactiviteitsmetingen die deze schade kunnen volgen."
   },
   {
     "title": "Predisposition for delirium and EEG characteristics",
@@ -2266,7 +2387,8 @@
     ],
     "openalex": "W3008934075",
     "synced": true,
-    "summary": "Functional impairment seems to be associated with decreased alpha connectivity strength."
+    "summary": "Researchers checked brain wave recordings in older people who had not become confused, to see whether risk factors for delirium showed the same brain patterns seen during delirium; only poor daily functioning was linked to weaker brain connections.",
+    "summary_nl": "Onderzoekers keken bij oudere mensen die niet verward waren naar hersenstroomopnamen, om te zien of risicofactoren voor delirium dezelfde hersenpatronen lieten zien als tijdens delirium; alleen slechter dagelijks functioneren hing samen met zwakkere hersenverbindingen."
   },
   {
     "title": "Postoperative oscillatory brain activity as an add-on prognostic marker in diffuse glioma",
@@ -2282,7 +2404,8 @@
     ],
     "openalex": "W2998874533",
     "synced": true,
-    "summary": "Our findings suggest that postoperative broadband power is of additional value in predicting PFS beyond already known predictors."
+    "summary": "Researchers measured electrical brain activity after surgery in 27 people with brain tumors called gliomas, and found that stronger activity was linked to the tumor returning sooner, even after accounting for other known risk factors.",
+    "summary_nl": "Onderzoekers mmat de elektrische hersenactiviteit na de operatie bij 27 mensen met hersentumoren die gliomen heten, en zagen dat sterkere activiteit samenhing met een eerdere terugkeer van de tumor, ook na rekening te houden met andere bekende risicofactoren."
   },
   {
     "title": "Mapping language networks and their association with verbal abilities in paediatric epilepsy using MEG and graph analysis",
@@ -2300,7 +2423,8 @@
     ],
     "openalex": "W3023471755",
     "synced": true,
-    "summary": "Our study is one of the first to apply task-based measures of MEG network synchronisation in paediatric epilepsy, and we propose that these measures of functional connectivity and node centrality could be used as tools to identify critical regions of the language network prior to epilepsy surgery."
+    "summary": "Using brain recordings during a word task, researchers studied how regions of the language network connect in 22 children with epilepsy, finding that stronger connections in the left front and side of the brain were linked to better language skills.",
+    "summary_nl": "Met hersenopnamen tijdens een woordtaak onderzochten onderzoekers hoe delen van het taalnetwerk met elkaar verbonden zijn bij 22 kinderen met epilepsie, en vonden dat sterkere verbindingen in de linker voor- en zijkant van de hersenen samenhingen met betere taalvaardigheid."
   },
   {
     "title": "Motor effects of deep brain stimulation correlate with increased functional connectivity in Parkinson's disease: An MEG study",
@@ -2320,7 +2444,8 @@
     ],
     "openalex": "W3008045547",
     "synced": true,
-    "summary": "Beyond the local effects of DBS in and around the STN, functional connectivity changes in these frequency bands might therefore be considered as \"pro-kinetic\"."
+    "summary": "Researchers used brain-activity scans of Parkinson's patients with implanted stimulators and found that switching the stimulation on was linked to better movement stiffness and slowness, through increased communication between brain regions, but not tremor.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsscans van patiënten met Parkinson en een ingebouwde stimulator en ontdekten dat het inschakelen van de stimulatie samenhing met minder stijfheid en traagheid van bewegen, door meer communicatie tussen hersengebieden, maar niet met minder trillen."
   },
   {
     "title": "In pursuit of a sensitive EEG functional connectivity outcome measure for clinical trials in Alzheimer’s disease",
@@ -2354,7 +2479,8 @@
     ],
     "openalex": "W2978669281",
     "synced": true,
-    "summary": "Due to the universal character of phase transitions and noise robustness of TDA, our findings open perspectives toward establishing reliable topological and geometrical markers for group and possibly individual differences in functional brain network organization."
+    "summary": "Researchers used a mathematical shape-analysis approach to study networks of brain activity and found that their structure undergoes sudden shifts, similar to phase changes in physics, when multidimensional holes emerge within the network.",
+    "summary_nl": "Onderzoekers gebruikten een wiskundige vormanalyse om netwerken van hersenactiviteit te bestuderen en ontdekten dat hun structuur plotselinge veranderingen ondergaat, vergelijkbaar met faseovergangen in de natuurkunde, wanneer er meerdimensionale gaten in het netwerk ontstaan."
   },
   {
     "title": "What electrophysiology tells us about Alzheimer's disease: a window into the synchronization and connectivity of brain neurons",
@@ -2387,7 +2513,8 @@
     ],
     "openalex": "W2946343356",
     "synced": true,
-    "summary": "Our results suggest that patients with AD (and MCI subjects to a lesser degree) show less variation in neuronal connectivity during resting-state, supporting the notion that dFC can be found at the EEG time scale and is abnormal in the MCI-AD continuum."
+    "summary": "Researchers measured how brain connections in resting EEG recordings change over time in people with Alzheimer's disease, mild cognitive impairment, and healthy adults, and found that Alzheimer's patients show less variation in these connections.",
+    "summary_nl": "Onderzoekers maten hoe hersenverbindingen in EEG-opnames in rust na verloop van tijd veranderen bij mensen met de ziekte van Alzheimer, lichte cognitieve stoornissen en gezonde volwassenen, en ontdekten dat patiënten met Alzheimer minder variatie in deze verbindingen laten zien."
   },
   {
     "title": "How Sensitive Are Conventional MEG Functional Connectivity Metrics With Sliding Windows to Detect Genuine Fluctuations in Dynamic Functional Connectivity?",
@@ -2404,7 +2531,8 @@
     ],
     "openalex": "W2958152515",
     "synced": true,
-    "summary": "We conclude that fixed sliding window approaches for connectivity can detect modulations of connectivity, but mostly if the underlying dynamics operate on moderate to slow timescales."
+    "summary": "Researchers used computer simulations with known ground truths to test how well common brain connectivity measures, computed over fixed time windows, can detect real changes over time, and found they work only when changes are moderately slow.",
+    "summary_nl": "Onderzoekers gebruikten computersimulaties met bekende uitkomsten om te testen hoe goed gangbare maten van hersenverbindingen, berekend over vaste tijdvensters, echte veranderingen in de tijd kunnen opsporen, en ontdekten dat ze alleen werken wanneer de veranderingen matig traag verlopen."
   },
   {
     "title": "Increased segregation of functional networks in developing brains",
@@ -2468,7 +2596,8 @@
     ],
     "openalex": "W2946603155",
     "synced": true,
-    "summary": "Despite the different levels of light sedation with midazolam and propofol, similar changes in power were found."
+    "summary": "Researchers recorded brain electrical activity in older patients before and after light sedation with midazolam or propofol, finding that both drugs shifted brain rhythms in similar ways while producing different effects on how brain regions connected.",
+    "summary_nl": "Onderzoekers registreerden de elektrische hersenactiviteit van oudere patiënten vóór en na lichte sedatie met midazolam of propofol, en ontdekten dat beide medicijnen de hersenritmes op vergelijkbare manier veranderden, maar verschillende effecten hadden op hoe hersengebieden met elkaar verbonden waren."
   },
   {
     "title": "Stroboscopic light effects during electronic dance music festivals and photosensitive epilepsy: a cohort study and case report",
@@ -2484,7 +2613,8 @@
     ],
     "openalex": "W2949246791",
     "synced": true,
-    "summary": "Stroboscopic light effects during EDM concerts occurring in darkness probably more than triple the risk of epileptic seizures."
+    "summary": "Researchers studied over 400,000 dance music festival visitors and found that concerts held in darkness with strobe lights may roughly triple the risk of epileptic seizures compared with daytime concerts.",
+    "summary_nl": "Onderzoekers keken naar meer dan 400.000 bezoekers van dansmuziekfestivals en ontdekten dat concerten in het donker met stroboscooplicht het risico op epileptische aanvallen mogelijk ongeveer verdrievoudigen in vergelijking met concerten overdag."
   },
   {
     "title": "Recent Developments in MEG Network Analysis",
@@ -2519,7 +2649,8 @@
     ],
     "openalex": "W2920980233",
     "synced": true,
-    "summary": "of future studies, which is essential for a better understanding of the disease process itself and the pathophysiological mechanisms underlying specific PD symptoms, as well as for the potential to use MEG in clinical care."
+    "summary": "Researchers reviewed brain-activity recording studies of Parkinson's disease and found that changes in brain rhythms in movement areas and across the whole brain relate differently to symptoms, with whole-brain changes linked to cognitive decline.",
+    "summary_nl": "Onderzoekers bekeken studies naar hersenactiviteit bij de ziekte van Parkinson en ontdekten dat veranderingen in hersenritmes in bewegingsgebieden en in de hele hersenen verschillend samenhangen met klachten, waarbij veranderingen in de hele hersenen gekoppeld zijn aan cognitieve achteruitgang."
   },
   {
     "title": "Understanding cognitive functioning in glioma patients: The relevance of IDH‐mutation status and functional connectivity",
@@ -2536,7 +2667,8 @@
     ],
     "openalex": "W2915663776",
     "synced": true,
-    "summary": "Global functional connectivity is lower in patients with IDH-wt diffuse glioma compared to patients with IDH-mut diffuse glioma."
+    "summary": "Researchers measured brain activity in 54 people with a brain tumour called glioma and found that those with a less favourable tumour type had weaker communication between brain regions, which was linked to poorer thinking skills.",
+    "summary_nl": "Onderzoekers mãten de hersenactiviteit bij 54 mensen met een hersentumor genaamd glioom en ontdekten dat mensen met een ongunstiger tumortype zwakkere communicatie tussen hersengebieden hadden, wat samenhing met slechtere denkvaardigheden."
   },
   {
     "title": "Simultaneous MEG and EEG to detect ripples in people with focal epilepsy",
@@ -2572,7 +2704,8 @@
     ],
     "openalex": "W2921332207",
     "synced": true,
-    "summary": "In conclusion, a subset of PD patients with only VH showed slowing of MEG-based resting-state brain activity with an increase in theta activity, and a concomitant decrease in beta and gamma activity, which could indicate central cholinergic dysfunction as underlying mechanism of VH in PD."
+    "summary": "Researchers used brain-wave recordings from the resting brain to compare Parkinson's patients with and without visual hallucinations, finding that those with only visual hallucinations showed slower brain activity, which was absent in patients with multiple types of hallucinations.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen van de rustende hersenen om Parkinsonpatiënten met en zonder visuele hallucinaties te vergelijken, en zagen dat patiënten met alleen visuele hallucinaties een tragere hersenactiviteit hadden, wat ontbrak bij patiënten met meerdere soorten hallucinaties."
   },
   {
     "title": "Brain network disintegration as a final common pathway for delirium: a systematic review and qualitative meta-analysis",
@@ -2588,7 +2721,8 @@
     ],
     "openalex": "W2929359491",
     "synced": true,
-    "summary": "Decreased connectivity strength and efficiency appear to characterize structural brain networks of patients at risk for delirium, possibly impairing the functional network, while functional network disintegration seems to be a final common pathway for the syndrome."
+    "summary": "Researchers reviewed 126 brain network studies of delirium, a sudden state of confusion common in hospitalized older people, and found that delirium and its risk factors were linked to weaker connections in the brain, with the functional network breaking down as the final shared pathway.",
+    "summary_nl": "Onderzoekers bekeken 126 hersennetwerkstudies naar delirium, een plotselinge verwardheid die vooral voorkomt bij oudere patiënten in het ziekenhuis, en ontdekten dat delirium en de risicofactoren ervoor samenhangen met zwakkere verbindingen in de hersenen, waarbij het functionele netwerk uiteindelijk uiteenvalt."
   },
   {
     "title": "The road ahead in clinical network neuroscience",
@@ -2607,7 +2741,8 @@
     ],
     "openalex": "W2969375669",
     "synced": true,
-    "summary": "By no means intended as a review of the current state of the field, it is instead meant as a conversation starter and source of inspiration to others."
+    "summary": "This opinion paper, written by Dutch brain network researchers, lists ten open questions that could move the study of brain connection patterns in brain and mind diseases forward, meant to spark discussion rather than review the field.",
+    "summary_nl": "Dit opinieartikel, geschreven door Nederlandse onderzoekers naar hersennetwerken, somt tien open vragen op die het onderzoek naar verbindingspatronen in de hersenen bij hersen- en psychische aandoeningen verder kunnen helpen, bedoeld om discussie op gang te brengen en niet als overzicht van het vakgebied."
   },
   {
     "title": "Amnestic Mild Cognitive Impairment Is Associated With Frequency-Specific Brain Network Alterations in Temporal Poles",
@@ -2623,7 +2758,8 @@
     ],
     "openalex": "W2904081748",
     "synced": true,
-    "summary": "Our results suggest that the TPs, which are involved early in AD pathology and belong to the memory circuitry, have an altered role in the functional network in aMCI."
+    "summary": "Researchers used brain-activity recordings from 16 people with early memory problems and 16 healthy people, finding altered brain network roles in the temporal poles, areas near the temples, mainly in a slow-wave frequency band linked to memory.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen van 16 mensen met vroege geheugenproblemen en 16 gezonde mensen, en vonden veranderde rollen in het hersennetwerk van de temporale polen, gebieden nabij de slapen, vooral in een langzame golfband die met geheugen samenhangt."
   },
   {
     "title": "Resilience to cognitive impairment in the oldest-old: design of the EMIF-AD 90+ study",
@@ -2639,7 +2775,8 @@
     ],
     "openalex": "W2902480995",
     "synced": true,
-    "summary": "TRIAL REGISTRATION: Nederlands Trial Register NTR5867 ."
+    "summary": "This study describes the design of a research project that will look for factors linked to keeping thinking and memory sharp in people aged 90 and older, comparing those with and without memory problems.",
+    "summary_nl": "Deze studie beschrijft het ontwerp van een onderzoek naar factoren die verband houden met het behouden van een scherp denk- en geheugenvermogen bij mensen van 90 jaar en ouder, waarbij mensen met en zonder geheugenproblemen worden vergeleken."
   },
   {
     "title": "Resting-state MEG measurement of functional activation as a biomarker for cognitive decline in MS",
@@ -2657,7 +2794,8 @@
     ],
     "openalex": "W2901559245",
     "synced": true,
-    "summary": "There is a clinically relevant slowing of neuronal activity in MS patients in parietotemporal cortical areas and the thalamus, strongly related to cognitive impairment."
+    "summary": "Researchers recorded brain activity at rest in people with multiple sclerosis and healthy people, and found that slower brain rhythms in certain brain regions were linked to poorer thinking abilities.",
+    "summary_nl": "Onderzoekers registreerden de hersenactiviteit in rust bij mensen met multiple sclerose en gezonde mensen, en ontdekten dat tragere hersenritmes in bepaalde hersengebieden samenhingen met slechtere denkvaardigheden."
   },
   {
     "title": "Safety, tolerability and efficacy of the glutaminyl cyclase inhibitor PQ912 in Alzheimer’s disease: results of a randomized, double-blind, placebo-controlled phase 2a study",
@@ -2673,7 +2811,8 @@
     ],
     "openalex": "W2895816045",
     "synced": true,
-    "summary": "The maximal tolerated dose of PQ912 has been identified and the results support future studies at still lower doses reaching > 50% target occupancy, a longer up-titration phase to potentially induce adaptation and longer treatment periods to confirm the early signals of efficacy as seen in this study."
+    "summary": "Researchers tested whether a daily tablet called PQ912 was safe and could affect early Alzheimer's disease in 120 people over 12 weeks; it was tolerated at the top dose, but more patients on it stopped due to side effects.",
+    "summary_nl": "Onderzoekers testten of een tablet genaamd PQ912 veilig was en de vroege ziekte van Alzheimer kon beïnvloeden bij 120 mensen gedurende 12 weken; het werd verdragen bij de hoogste dosis, maar meer patiënten die het namen stopten vanwege bijwerkingen."
   },
   {
     "title": "Clinical correlates of quantitative EEG in Parkinson disease: A systematic review",
@@ -2691,7 +2830,8 @@
     ],
     "openalex": "W2895561940",
     "synced": true,
-    "summary": "qEEG measures reflecting EEG slowing, particularly decreased dominant frequency and increased θ power, correlate with cognitive impairment and predict future cognitive deterioration. qEEG could provide reliable and widely available biomarkers for nonmotor disease severity and progression in PD, potentially promoting early diagnosis of nonmotor symptoms and an objective monitoring of progression."
+    "summary": "This review of 36 studies found that brain-wave measurements showing a slowing of brain activity were linked to thinking problems in Parkinson disease and could help predict future cognitive decline.",
+    "summary_nl": "Deze review van 36 studies vond dat hersengolfmetingen die een vertraging van de hersenactiviteit laten zien, samenhangen met denkproblemen bij de ziekte van Parkinson en mogelijk helpen om toekomstige achteruitgang van het denken te voorspellen."
   },
   {
     "title": "Cognitive functioning and functional brain networks in postoperative WHO grade I meningioma patients",
@@ -2708,7 +2848,8 @@
     ],
     "openalex": "W2891717414",
     "synced": true,
-    "summary": "This study shows that cognitive functioning is correlated with functional connectivity in the default mode network and hub-pathology in WHO grade I meningioma patients."
+    "summary": "Researchers used brain activity recordings to study thinking abilities in people treated for a non-cancerous brain tumour, finding that weaker memory was linked to weaker connections in a key brain network.",
+    "summary_nl": "Onderzoekers gebruikten hersenactiviteitsmetingen om de denkvaardigheden te bestuderen van mensen die behandeld waren voor een goedaardige hersentumor, en ontdekten dat een zwakker werkgeheugen samenhing met zwakkere verbindingen in een belangrijk hersennetwerk."
   },
   {
     "title": "EEG Resting State Functional Connectivity in Adult Dyslexics Using Phase Lag Index and Graph Analysis",
@@ -2725,7 +2866,8 @@
     ],
     "openalex": "W2888986025",
     "synced": true,
-    "summary": "Finally, the current results extend our previous findings on children."
+    "summary": "Researchers recorded brain electrical activity at rest in adults with and without dyslexia and found that brain connection patterns differed mainly in the alpha frequency range, with dyslexic adults showing more interconnected brain regions.",
+    "summary_nl": "Onderzoekers registreerden de elektrische hersenactiviteit in rust bij volwassenen met en zonder dyslexie en ontdekten dat de verbindingspatronen in de hersenen vooral in het alfafrequentiebereik verschilden, waarbij volwassenen met dyslexie meer onderling verbonden hersengebieden lieten zien."
   },
   {
     "title": "A comparison between scalp- and source-reconstructed EEG networks",
@@ -2742,7 +2884,8 @@
     ],
     "openalex": "W2952105217",
     "synced": true,
-    "summary": "drawn regarding the topology of the underlying networks should, ideally, not depend on the approach."
+    "summary": "Researchers compared brain connectivity maps built from EEG recordings taken at the scalp with maps built from estimated brain-source signals, and found that scalp maps often distort how the network is organised.",
+    "summary_nl": "Onderzoekers vergeleken hersenverbindingskaarten die waren gemaakt uit EEG-metingen op de hoofdhuid met kaarten op basis van geschatte signalen uit de hersenen zelf, en ontdekten dat kaarten van de hoofdhuid vaak de organisatie van het netwerk vertekenen."
   },
   {
     "title": "Oscillatory brain activity associates with neuroligin-3 expression and predicts progression free survival in patients with diffuse glioma",
@@ -2758,7 +2901,8 @@
     ],
     "openalex": "W2887092549",
     "synced": true,
-    "summary": "Lower levels of peritumor and global oscillatory brain activity are related to lower NLGN3 expression and longer PFS, corroborating preclinical research."
+    "summary": "In 24 patients with brain tumours called diffuse glioma, lower overall electrical brain activity was linked to lower levels of a protein that helps tumours grow, and patients with lower activity lived longer before their tumour progressed.",
+    "summary_nl": "Bij 24 patiënten met een diffuus glioom, een soort hersentumor, hing lagere elektrische hersenactiviteit samen met lagere waarden van een eiwit dat tumoren helpt groeien, en patiënten met lagere activiteit bleven langer vrij van tumorgroei."
   },
   {
     "title": "Localization of the Epileptogenic Zone Using Interictal MEG and Machine Learning in a Large Cohort of Drug-Resistant Epilepsy Patients",
@@ -2776,7 +2920,8 @@
     ],
     "openalex": "W2885962237",
     "synced": true,
-    "summary": "All four metrics localized the resection area but did not distinguish between surgery outcome groups, demonstrating that metrics derived from interictal MEG correspond to expert consensus based on several presurgical evaluation modalities, but do not yet localize the epileptogenic zone."
+    "summary": "Researchers recorded brain magnetic activity in 94 people with hard-to-treat epilepsy and used computer learning to find the brain area causing seizures, but the method could not predict which patients would become seizure-free after surgery.",
+    "summary_nl": "Onderzoekers registreerden de magnetische hersenactiviteit van 94 mensen met moeilijk behandelbare epilepsie en gebruikten computerleren om het hersengebied te vinden dat de aanvallen veroorzaakt, maar de methode kon niet voorspellen welke patiënten na de operatie vrij van aanvallen zouden zijn."
   },
   {
     "title": "The EMIF-AD PreclinAD study: study design and baseline cohort overview",
@@ -2792,7 +2937,8 @@
     ],
     "openalex": "W2886692233",
     "synced": true,
-    "summary": "A rich baseline dataset of cognitively normal elderly individuals has been established to estimate risk factors and biomarkers for amyloid pathology and future cognitive decline."
+    "summary": "Researchers enrolled 285 healthy older adults, many from twin pairs, and scanned their brains to study early signs of Alzheimer's disease; about one in five showed abnormal amyloid build-up.",
+    "summary_nl": "Onderzoekers namen 285 gezonde oudere volwassenen op, onder wie veel tweelingen, en maakten hersenscans om vroege tekenen van de ziekte van Alzheimer te bestuderen; ongeveer één op de vijf had een afwijkende opbouw van amyloïd."
   },
   {
     "title": "Strong Relation Between an EEG Functional Connectivity Measure and Postmenstrual Age: A New Potential Tool for Measuring Neonatal Brain Maturation",
@@ -2810,7 +2956,8 @@
     ],
     "openalex": "W2883941759",
     "synced": true,
-    "summary": "Moreover, PLI could be used to develop biomarkers for brain maturation and expose segregation processes in the neonatal brain."
+    "summary": "Researchers examined brain-wave recordings from 131 newborns and found that how strongly brain regions synchronize decreases as babies grow older after birth, suggesting a possible way to track brain maturation.",
+    "summary_nl": "Onderzoekers bekeken hersenactiviteitsmetingen van 131 pasgeborenen en vonden dat de mate waarin hersengebieden synchroniseren afneemt naarmate baby's na de geboorte ouder worden, wat mogelijk een manier biedt om de rijping van de hersenen te volgen."
   },
   {
     "title": "Interactions between frontal and posterior oscillatory dynamics support adjustment of stimulus processing during reinforcement learning",
@@ -2826,7 +2973,8 @@
     ],
     "openalex": "W2881907413",
     "synced": true,
-    "summary": "These results suggest that long-range oscillatory coupling supports post-feedback updating of stimulus processing."
+    "summary": "Using brain-wave recordings, researchers found that when people learn from right or wrong feedback, communication between frontal brain areas and areas that process what they see is adjusted, helping them tune how they notice relevant details.",
+    "summary_nl": "Met hersengolfmetingen ontdekten onderzoekers dat wanneer mensen leren van goede of foute feedback, de communicatie tussen frontale hersengebieden en gebieden die wat ze zien verwerken wordt aangepast, waardoor ze beter letten op relevante details."
   },
   {
     "title": "EEG Characteristics of Dementia With Lewy Bodies, Alzheimer’s Disease and Mixed Pathology",
@@ -2844,7 +2992,8 @@
     ],
     "openalex": "W2810418980",
     "synced": true,
-    "summary": "It suggests that EEG slowing in DLB is influenced more by the α-synucleinopathy, or the associated cholinergic deficit, than by amyloid and tau pathology."
+    "summary": "Researchers compared brain-wave recordings (EEG) of people with Lewy body dementia, with or without Alzheimer's changes, and people with Alzheimer's disease, finding that Lewy body dementia showed more pronounced abnormalities regardless of Alzheimer's co-pathology.",
+    "summary_nl": "Onderzoekers vergeleken hersengolfmetingen (EEG) van mensen met Lewy-body-dementie, met of zonder Alzheimer-veranderingen, en van mensen met de ziekte van Alzheimer, en zagen dat Lewy-body-dementie sterkere afwijkingen liet zien, ongeacht Alzheimer-bijkomende pathologie."
   },
   {
     "title": "Structural and Functional Neuroimaging in Multiple Sclerosis: From Atrophy, Lesions to Global Network Disruption",
@@ -2894,7 +3043,8 @@
     ],
     "openalex": "W2805348608",
     "synced": true,
-    "summary": "The findings suggest a role of sleep-wake rhythm fragmentation in age-related medial temporal lobe atrophy, that might in part be prevented or reversible."
+    "summary": "In 138 older adults, researchers used brain scans and wrist activity monitors and found that fragmented sleep-wake rhythms explained more of the shrinkage in a memory-related brain region than age did.",
+    "summary_nl": "Bij 138 oudere volwassenen gebruikten onderzoekers hersenscans en polsbewegingsmeters en ontdekten ze dat een versnipperd slaap-waakritme meer van het krimpen van een geheugengerelateerd hersengebied verklaarde dan de leeftijd."
   },
   {
     "title": "Op weg naar klinisch gebruik van hoog-frequente oscillaties",
@@ -2910,7 +3060,8 @@
     ],
     "openalex": "W3216247142",
     "synced": true,
-    "summary": "Nicole onderzocht het nut van hoog-frequente oscillaties in zowel oppervlakte-EEG, magneto-encephalogram en intra-operatief elektrocorticogram voor diagnostiek en behandeling van epilepsie en kwam hierbij tot een aantal relevante conclusies."
+    "summary": "Nicole van Klink studied whether very fast brain wave patterns, measured with scalp EEG, magnetoencephalography and surgical brain recordings, can help diagnose and treat epilepsy, and reached several relevant conclusions.",
+    "summary_nl": "Nicole van Klink onderzocht of zeer snelle hersengolfpatronen, gemeten met oppervlakte-EEG, magneto-encefalogram en opnames tijdens hersenoperaties, kunnen helpen bij de diagnose en behandeling van epilepsie, en kwam tot een aantal relevante conclusies."
   },
   {
     "title": "Quantitative EEG reflects non-dopaminergic disease severity in Parkinson’s disease",
@@ -2977,7 +3128,8 @@
     ],
     "openalex": "W2790125319",
     "synced": true,
-    "summary": "Kurtosis beamforming may provide additional value when spikes are not clearly discernible on the sensors and support ECD localizations when dipoles are scattered."
+    "summary": "Researchers tested a brain-scanning method on past recordings from 22 people with hard-to-treat epilepsy and found it pinpointed the seizure-causing area in many cases, sometimes more precisely than the older method but less often at the broader region level.",
+    "summary_nl": "Onderzoekers testten een hersenscanmethode op eerdere opnames van 22 mensen met moeilijk behandelbare epilepsie en ontdekten dat deze in veel gevallen het gebied dat de aanvallen veroorzaakt goed aanwees, soms preciezer dan de oudere methode, maar minder vaak op het niveau van de grotere hersenregio."
   },
   {
     "title": "An exploratory clinical study of p38α kinase inhibition in Alzheimer's disease",
@@ -2994,7 +3146,8 @@
     ],
     "openalex": "W2793237966",
     "synced": true,
-    "summary": "Selective p38α inhibition in patients with early AD may improve episodic memory and potentially impact β-amyloid production."
+    "summary": "Sixteen people with early Alzheimer's disease took an experimental pill that blocks a brain inflammation enzyme for 12 weeks; their memory scores improved, though the study was small and had no placebo group.",
+    "summary_nl": "Zestien mensen met de vroege ziekte van Alzheimer namen twaalf weken lang een experimenteel pilletje dat een ontstekingsenzym in de hersenen blokkeert; hun geheugenscores verbeterden, al was de studie klein en had ze geen placebogroep."
   },
   {
     "title": "Explaining the heterogeneity of functional connectivity findings in multiple sclerosis: An empirically informed modeling study",
@@ -3012,7 +3165,8 @@
     ],
     "openalex": "W2792510705",
     "synced": true,
-    "summary": "Insufficient attention to these aspects likely explains contradictory findings in multiple sclerosis functional imaging studies so far."
+    "summary": "Using a computer model of brain circuits, researchers found that damage to grey matter and to white matter in multiple sclerosis affects brain activity connections in different ways, which may explain conflicting earlier study results.",
+    "summary_nl": "Met een computermodel van hersencircuits ontdekten onderzoekers dat schade aan grijze en witte stof bij multiple sclerose de verbindingen in hersenactiviteit op verschillende manieren beïnvloedt, wat mogelijk de tegenstrijdige resultaten van eerdere studies verklaart."
   },
   {
     "title": "Minimum spanning tree analysis of the human connectome",
@@ -3028,7 +3182,8 @@
     ],
     "openalex": "W2790780660",
     "synced": true,
-    "summary": "We conclude that the MST provides an elegant and straightforward approach to analyze structural brain networks, and to test network topological features of individual subjects in comparison to empirical null models."
+    "summary": "Researchers mapped the simplest, branch-free skeleton of connections in the human brain using scans of healthy adults, found it was largely consistent across people, included links between the cortex and deeper brain regions, and showed it changes with age.",
+    "summary_nl": "Onderzoekers brachten met hersenscans van gezonde volwassenen het eenvoudigste, vertakkingsvrije skelet van verbindingen in het menselijk brein in kaart, ontdekten dat dit grotendeels overeenkomt tussen mensen, omvatte verbindingen tussen de hersenschors en diepere hersengebieden, en zagen dat het verandert met de leeftijd."
   },
   {
     "title": "Virtual localization of the seizure onset zone: Using non-invasive MEG virtual electrodes at stereo-EEG electrode locations in refractory epilepsy patients",
@@ -3047,7 +3202,8 @@
     ],
     "openalex": "W2805042218",
     "synced": true,
-    "summary": "Our findings show that spectral and functional connectivity properties of non-invasively obtained MEG-VEs match those of invasive SEEG recordings, and can characterize the SOZ."
+    "summary": "Researchers compared brain activity measured non-invasively from outside the head with activity recorded by electrodes placed inside the brain in people with hard-to-treat epilepsy, and found they matched well, suggesting the outside measurements could help plan safer electrode placement.",
+    "summary_nl": "Onderzoekers vergeleken hersenactiviteit die van buitenaf, zonder ingreep, werd gemeten met activiteit die werd opgenomen door elektroden in de hersenen van mensen met moeilijk behandelbare epilepsie, en zagen dat deze goed overeenkwamen, wat suggereert dat de metingen van buitenaf kunnen helpen om veiliger elektroden te plaatsen."
   },
   {
     "title": "Comparing multilayer brain networks between groups: Introducing graph metrics and recommendations",
@@ -3111,7 +3267,8 @@
     ],
     "openalex": "W2763902125",
     "synced": true,
-    "summary": "DISCUSSION: These findings indicate that there is no (systematic) bias or inconsistency between template and native MRI co-registration of MEG."
+    "summary": "Researchers tested whether brain scans from magnetoencephalography (a method measuring brain activity through magnetic fields) can use a standard template brain image instead of each person's own MRI scan, and found the results were largely consistent, without systematic bias.",
+    "summary_nl": "Onderzoekers testten of hersenmetingen met magnetoencefalografie (een methode die hersenactiviteit meet via magnetische velden) een standaard sjabloon-hersenbeeld kunnen gebruiken in plaats van de eigen MRI-scan van elke persoon, en vonden dat de resultaten grotendeels overeenkwamen zonder systematische vertekening."
   },
   {
     "title": "Neural network topology in ADHD; evidence for maturational delay and default-mode network alterations",
@@ -3146,7 +3303,8 @@
     ],
     "openalex": "W2759472391",
     "synced": true,
-    "summary": "The present approach may help to explore therapeutic effects aimed at preserving or restoring neuronal network integrity and contribute to better-informed intervention choices in future clinical trials in AD."
+    "summary": "Researchers used a computer model of the brain to test ways of adjusting nerve cell activity against Alzheimer's-like damage, and found that gently boosting excitatory cells best kept brain networks intact longer.",
+    "summary_nl": "Onderzoekers gebruikten een computermodel van de hersenen om manieren te testen waarop de activiteit van zenuwcellen kan worden bijgesteld tegen Alzheimer-achtige schade, en ontdekten dat het licht stimuleren van exciterende cellen de hersennetwerken het langst intact hield."
   },
   {
     "title": "Gray matter networks and clinical progression in subjects with predementia Alzheimer's disease",
@@ -3181,7 +3339,8 @@
     ],
     "openalex": "W2745451165",
     "synced": true,
-    "summary": "Since MZ twin pairs are genetically identical these results suggest a high genetic contribution to MEG-based EC patterns, leading to large similarities in brain connectivity patterns between two individuals even after 60 years of life or more."
+    "summary": "Researchers recorded brain activity at rest in 32 pairs of identical twins and found that a person's pattern of brain connections could be used to pick out their twin from a larger group about three-quarters of the time, suggesting genes strongly shape these patterns.",
+    "summary_nl": "Onderzoekers registreerden de hersenactiviteit in rust bij 32 paren eeneiige tweelingen en ontdekten dat het patroon van hersenverbindingen van de ene tweeling gebruikt kon worden om de andere tweeling uit een grotere groep te herkennen, in ongeveer driekwart van de gevallen, wat erop wijst dat genen dit patroon sterk bepalen."
   },
   {
     "title": "Brain network clustering with information flow motifs",
@@ -3197,7 +3356,8 @@
     ],
     "openalex": "W2742650929",
     "synced": true,
-    "summary": "A clustering based on this motif exposes a spatially coherent yet frequency-dependent sub-division between the posterior, occipital and frontal brain regions."
+    "summary": "Researchers mapped how information moves between regions of the brain at different speeds of brain activity, and found that a simple two-step back-and-forth pattern best explains this flow, dividing the brain into front and back areas.",
+    "summary_nl": "Onderzoekers brachten in kaart hoe informatie tussen hersengebieden stroomt bij verschillende snelheden van hersenactiviteit, en ontdekten dat een eenvoudig heen-en-weer patroon in twee stappen deze stroom het best verklaart, waarbij de hersenen worden verdeeld in voor- en achterste gebieden."
   },
   {
     "title": "Structure‐function relationships in the visual system in multiple sclerosis: an MEG and OCT study",
@@ -3215,7 +3375,8 @@
     ],
     "openalex": "W2739150733",
     "synced": true,
-    "summary": "These results suggest that visual cortex FC more than activity alters in the presence of MSON, which may guide the understanding of FC plasticity effects following MSON."
+    "summary": "In 102 people with multiple sclerosis, researchers compared eye scans of the retina with brain wave recordings of the visual part of the brain, and found that links between them were stronger in those who had previously had optic nerve inflammation.",
+    "summary_nl": "Bij 102 mensen met multiple sclerose vergeleken onderzoekers oogscans van het netvlies met hersengolfmetingen van het visuele deel van de hersenen, en zagen dat de verbanden daartussen sterker waren bij mensen die eerder ontsteking van de oogzenuw hadden gehad."
   },
   {
     "title": "Meditation is associated with increased brain network integration",
@@ -3299,7 +3460,8 @@
     ],
     "openalex": "W2616690320",
     "synced": true,
-    "summary": "Our results showed that lower levels of serum IGF-1 relate to a globally less integrated functional network in the beta and theta band."
+    "summary": "This study found that people with lower blood levels of a growth hormone-related protein had less well-connected brain networks, measured with brain activity recordings, in middle age.",
+    "summary_nl": "Deze studie vond dat mensen met lagere bloedwaarden van een aan groeihormoon gerelateerd eiwit op middelbare leeftijd minder goed verbonden hersennetwerken hadden, gemeten met opnames van hersenactiviteit."
   },
   {
     "title": "Changes in resting-state directed connectivity in cortico-subcortical networks correlate with cognitive function in Parkinson’s disease",
@@ -3333,7 +3495,8 @@
     ],
     "openalex": "W2612332867",
     "synced": true,
-    "summary": "Hum Brain Mapp 38:4019-4033, 2017. © 2017 Wiley Periodicals, Inc."
+    "summary": "Researchers recorded brain electrical activity in 139 healthy newborns during quiet sleep and found that their brain networks were highly organized, with frontal and parietal regions acting as main hubs, and that network layout was linked to how mature the babies were at birth.",
+    "summary_nl": "Onderzoekers registreerden de elektrische hersenactiviteit van 139 gezonde pasgeborenen tijdens rustige slaap en ontdekten dat hun hersennetwerken sterk georganiseerd waren, met frontale en pariëtale gebieden als belangrijkste knooppunten, en dat de opbouw van het netwerk samenhing met hoe rijp de baby's bij de geboorte waren."
   },
   {
     "title": "Low normal cerebrospinal fluid Aβ42 levels predict clinical progression in nondemented subjects",
@@ -3349,7 +3512,8 @@
     ],
     "openalex": "W2598117906",
     "synced": true,
-    "summary": "These findings suggest that research on preclinical markers for Alzheimer disease should take the continuum of CSF amyloid β1-42 levels within the normal range into account."
+    "summary": "Researchers studied 393 memory clinic patients without dementia and found that those with lower but still normal levels of a protein in the spinal fluid progressed faster clinically, suggesting normal levels do not rule out future Alzheimer disease.",
+    "summary_nl": "Onderzoekers keken naar 393 patiënten van een geheugenpoli zonder dementie en ontdekten dat mensen met lagere maar nog normale waarden van een eiwit in het ruggenmergvocht klinisch sneller achteruitgingen, wat suggereert dat normale waarden de toekomstige ziekte van Alzheimer niet uitsluiten."
   },
   {
     "title": "MEG Beamformer-Based Reconstructions of Functional Networks in Mild Cognitive Impairment",
@@ -3367,7 +3531,8 @@
     ],
     "openalex": "W2608456900",
     "synced": true,
-    "summary": "As an exploratory study, we may conclude that: (1) the increases and decreases observed in PLI values in lower and upper alpha bands in MCI patients may be interpreted as a dual pattern of disconnection and aberrant functioning; (2) network measures are in line with connectivity findings, indicating a lower efficiency of the brain networks in MCI patients; (3) the MST centrality measures are more sensitive to detect subtle differences in the functional brain networks in MCI than traditional graph theoretical metrics."
+    "summary": "Researchers used brain magnetic activity recordings from people with mild memory and thinking problems and healthy older adults to compare how their brain networks connect, finding signs of altered connections and lower network efficiency in the impaired group, though not all differences held after statistical correction.",
+    "summary_nl": "Onderzoekers gebruikten opnames van de magnetische hersenactiviteit van mensen met lichte geheugen- en denkproblemen en van gezonde oudere volwassenen om te vergelijken hoe hun hersennetwerken met elkaar verbonden zijn, en vonden aanwijzingen voor veranderde verbindingen en een lagere efficiëntie van de netwerken bij de groep met problemen, hoewel niet alle verschillen na statistische correctie standhielden."
   },
   {
     "title": "Selective impairment of hippocampus and posterior hub areas in Alzheimer’s disease: an MEG-based multiplex network study",
@@ -3387,7 +3552,8 @@
     ],
     "openalex": "W2597055301",
     "synced": true,
-    "summary": "Overall, our multiplex network study provides an effective framework to integrate the frequency-specific networks with different frequency patterns and reveal neuropathological mechanism of hub disruption in Alzheimer's disease."
+    "summary": "Researchers used brain-wave recordings from 27 people with Alzheimer's disease and 26 healthy controls to combine brain networks across several frequency bands, finding that key hub regions, especially in the left hippocampus and back of the brain, were disrupted in patients.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen van 27 mensen met de ziekte van Alzheimer en 26 gezonde controlepersonen om hersennetwerken uit verschillende frequentiebanden te combineren, en vonden dat belangrijke knooppunten, vooral in de linker hippocampus en achterin de hersenen, bij patiënten waren aangetast."
   },
   {
     "title": "The Virtual Trial",
@@ -3403,7 +3569,8 @@
     ],
     "openalex": "W2592476491",
     "synced": true,
-    "summary": "The virtual trial approach might become what both dementia and connectivity researchers have been waiting for: a versatile tool that turns our growing connectome knowledge into clinical predictions."
+    "summary": "This personal perspective argues that computer simulations testing treatments on brain networks could help turn brain connectivity research into practical tools that predict outcomes for dementia patients.",
+    "summary_nl": "Dit persoonlijke perspectief stelt dat computersimulaties waarin behandelingen op hersennetwerken worden getest, kunnen helpen om onderzoek naar hersenverbindingen om te zetten in praktische hulpmiddelen die het verloop bij patiënten met dementie voorspellen."
   },
   {
     "title": "Functional connectivity and network analysis during hypoactive delirium and recovery from anesthesia",
@@ -3450,7 +3617,8 @@
     ],
     "openalex": "W2586940689",
     "synced": true,
-    "summary": "In summary, dynamic hub load relates to cognitive functioning in patients undergoing lesion resection: postoperative cognitive decline can be tracked and even predicted using dynamic hub load, suggesting it may be used as a prognostic marker for tailored treatment planning."
+    "summary": "Researchers measured brain activity in patients before and a year after surgical removal of brain lesions, and found that how much the brain's key connecting regions were consistently overused before surgery could predict later memory decline.",
+    "summary_nl": "Onderzoekers mmensen met hersenactiviteit voor en een jaar na chirurgische verwijdering van hersenlaesies, en ontdekten dat hoe sterk de belangrijkste verbindingsgebieden van de hersenen vóór de operatie consequent overbelast waren, later geheugenverlies kon voorspellen."
   },
   {
     "title": "The epidemic spreading model and the direction of information flow in brain networks",
@@ -3484,7 +3652,8 @@
     ],
     "openalex": "W2663530779",
     "synced": true,
-    "summary": "Our method requires minimal user effort and is easily applicable in a clinical setting."
+    "summary": "Researchers developed a computer method that automatically finds very fast brain signals called ripples in magnetic brain recordings of people with epilepsy, which could help locate the area causing seizures without surgery.",
+    "summary_nl": "Onderzoekers ontwikkelden een computermethode die automatisch zeer snelle hersensignalen, zogenaamde ripples, opspoort in magnetische hersenopnames van mensen met epilepsie, wat kan helpen het gebied dat aanvallen veroorzaakt te vinden zonder operatie."
   },
   {
     "title": "Directional information flow in patients with Alzheimer's disease. A source-space resting-state MEG study",
@@ -3503,7 +3672,8 @@
     ],
     "openalex": "W2641279378",
     "synced": true,
-    "summary": "We conclude that AD pathology may affect the flow of information between brain regions, particularly from posterior hub regions, and that changes in the information flow in the beta band indicate an aspect of the pathophysiological process in AD."
+    "summary": "Researchers recorded brain magnetic activity at rest in people with early-onset Alzheimer's disease and healthy controls, and found that signals sent from back regions of the brain to other areas were weaker in the patients.",
+    "summary_nl": "Onderzoekers registreerden de magnetische hersenactiviteit in rust bij mensen met vroeg begonnen Alzheimer en gezonde controles, en vonden dat signalen die vanuit achterste hersengebieden naar andere gebieden werden gestuurd, bij de patiënten zwakker waren."
   },
   {
     "title": "EEG functional network topology is associated with disability in patients with amyotrophic lateral sclerosis",
@@ -3520,7 +3690,8 @@
     ],
     "openalex": "W2950423309",
     "synced": true,
-    "summary": "These findings suggest that the topology of resting-state functional networks in ALS is affected by the disease in relation to disability."
+    "summary": "Researchers used brain-wave recordings from the scalp to compare the way brain networks are wired in people with ALS and healthy adults, and found that network changes were linked to how disabled patients were.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen van de hoofdhuid om te vergelijken hoe hersennetwerken zijn opgebouwd bij mensen met ALS en gezonde volwassenen, en ontdekten dat veranderingen in die netwerken samenhingen met hoe beperkt patiënten waren."
   },
   {
     "title": "Relation between carotid stiffness, cognitive performance and brain connectivity in a healthy middle-aged population: an observational neurophysiological cohort study with magnetoencephalography",
@@ -3537,7 +3708,8 @@
     ],
     "openalex": "W2567223657",
     "synced": true,
-    "summary": "The increased connectivity might be a maladaptive phenomenon caused by disinhibition of neurons which may explain the direction of the results."
+    "summary": "In about 230 healthy 41-44-year-olds, stiffer carotid arteries were linked to stronger brain signal connectivity in some frequency bands and, in men, to better thinking test scores, suggesting early brain network changes before vascular disease appears.",
+    "summary_nl": "Bij ongeveer 230 gezonde mensen van 41 tot 44 jaar hingen stijvere halsslagaders samen met sterkere hersenverbindingen in sommige frequentiebanden en, bij mannen, met betere scores op een intelligentietest, wat wijst op vroege veranderingen in het hersennetwerk voordat vaatziekte ontstaat."
   },
   {
     "title": "Motif-Based Analysis of Effective Connectivity in Brain Networks",
@@ -3571,7 +3743,8 @@
     ],
     "openalex": "W2551722370",
     "synced": true,
-    "summary": "Identifying hubs noninvasively before surgery is a valuable approach with the potential of indicating the epileptogenic zone in patients without interictal abnormalities."
+    "summary": "Researchers used brain recordings taken before surgery from 22 people with hard-to-treat epilepsy to find the brain's most connected hub areas, and found these hubs often lay within the area removed in patients who became seizure-free.",
+    "summary_nl": "Onderzoekers gebruikten hersenmetingen die voor de operatie bij 22 mensen met moeilijk behandelbare epilepsie waren gedaan, om de meest verbonden knooppunten in de hersenen te vinden, en zagen dat deze knooppunten vaak lagen in het gebied dat werd verwijderd bij patiënten die na de operatie vrij van aanvallen waren."
   },
   {
     "title": "Magnetoencephalography for the Detection of Intervention Effects of a Specific Nutrient Combination in Patients with Mild Alzheimer’s Disease: Results from an Exploratory Double-Blind, Randomized, Controlled Study",
@@ -3589,7 +3762,8 @@
     ],
     "openalex": "W2531841142",
     "synced": true,
-    "summary": "MEG in randomized controlled trials is feasible but its value to disclose intervention effects of Souvenaid in mild AD patients needs to be studied further."
+    "summary": "Researchers tested whether brain scans measuring magnetic brain activity could detect effects of a special nutrient drink in people with mild Alzheimer's, but found no clear effects.",
+    "summary_nl": "Onderzoekers testten of hersenscans die magnetische hersenactiviteit meten effecten van een speciale voedingsdrank bij mensen met milde Alzheimer konden aantonen, maar vonden geen duidelijke effecten."
   },
   {
     "title": "Localising the auditory N1m with event-related beamformers: localisation accuracy following bilateral and unilateral stimulation",
@@ -3605,7 +3779,8 @@
     ],
     "openalex": "W2514924894",
     "synced": true,
-    "summary": "In conclusion, event-related beamformers provide a useful alternative to equivalent-current dipole models in localisation of auditory evoked responses."
+    "summary": "Researchers tested a computer method for pinpointing where the brain's sound-processing responses arise from magnetic recordings, and found it was about as accurate as the traditional method.",
+    "summary_nl": "Onderzoekers testten een computermethode om te bepalen waar de geluidsverwerkende reacties van de hersenen vandaan komen op basis van magnetische metingen, en vonden dat deze even nauwkeurig was als de traditionele methode."
   },
   {
     "title": "Integrating cross-frequency and within band functional networks in resting-state MEG: A multi-layer network approach",
@@ -3638,7 +3813,8 @@
     ],
     "openalex": "W2473143713",
     "synced": true,
-    "summary": "Higher scores on baseline MMSE were the only neuropsychological predictors of NI after 10 years."
+    "summary": "Researchers re-tested 37 older adults about ten years after brain scans showed white matter changes, and found that those who scored higher on an early memory and thinking test were more likely to still have normal thinking skills.",
+    "summary_nl": "Onderzoekers testten ongeveer tien jaar later opnieuw 37 oudere volwassenen van wie eerder hersenscans witte-stofveranderingen lieten zien, en ontdekten dat mensen die bij de start hoger scoorden op een geheugen- en denktest vaker nog normaal denkvermogen hadden."
   },
   {
     "title": "Graph analysis of EEG resting state functional networks in dyslexic readers",
@@ -3655,7 +3831,8 @@
     ],
     "openalex": "W2468478141",
     "synced": true,
-    "summary": "Collectively, our findings point to a less efficient network configuration in dyslexics relative to the more proficient configuration in the control group."
+    "summary": "Researchers used resting brain-activity recordings from 3rd-grade children to compare how their brain networks are connected, finding that dyslexic children showed less efficient connections in the theta frequency range than typical readers.",
+    "summary_nl": "Onderzoekers gebruikten opnames van de hersenactiviteit van kinderen uit groep 3 in rust om te vergelijken hoe hun hersennetwerken verbonden zijn, en vonden dat kinderen met dyslexie in het thetafrequentiebereik minder efficiënte verbindingen hadden dan kinderen zonder leesproblemen."
   },
   {
     "title": "Detecting epileptiform activity from deeper brain regions in spatially filtered MEG data",
@@ -3690,7 +3867,8 @@
     ],
     "openalex": "W2404819667",
     "synced": true,
-    "summary": "We postulate that this novel approach using virtual electrodes can be used in future research to quantify functional interactions between the hippocampi and cortical areas."
+    "summary": "Using a brain-scanning method that estimates activity deep inside the brain, researchers found that the hippocampus, a memory region, slows down in people with early-onset Alzheimer's disease, and that this slowing tracks how well patients think and remember.",
+    "summary_nl": "Met een hersenscanmethode die activiteit diep in de hersenen inschat, ontdekten onderzoekers dat de hippocampus, een geheugengebied, trager wordt bij mensen met vroeg begonnen Alzheimer, en dat deze vertraging samenhangt met hoe goed patiënten denken en onthouden."
   },
   {
     "title": "Preoperative evaluation using magnetoencephalography: Experience in 382 epilepsy patients",
@@ -3725,7 +3903,8 @@
     ],
     "openalex": "W2345475267",
     "synced": true,
-    "summary": "The present work suggests that both PLI and AEC depend on epoch length and that this has an impact on the reconstructed network topology, particularly at the scalp-level."
+    "summary": "Researchers found that the length of brain-activity recording segments changes how brain connections and network layouts appear in EEG scans, especially on the scalp, while measures taken from the brain's sources were more stable, which helps different studies be compared.",
+    "summary_nl": "Onderzoekers ontdekten dat de lengte van de opgenomen hersenactiviteitsfragmenten in EEG-metingen bepaalt hoe hersenverbindingen en netwerkstructuren eruitzien, vooral op de hoofdhuid, terwijl metingen aan de bronnen in de hersenen stabieler waren, wat vergelijking tussen studies vergemakkelijkt."
   },
   {
     "title": "Bayesian exponential random graph modeling of whole-brain structural networks across lifespan",
@@ -3814,7 +3993,8 @@
     ],
     "openalex": "W2311303842",
     "synced": true,
-    "summary": "Our results provide evidence that large-scale resting-state patterns of information flow in the human brain form frequency-dependent reentry loops that are dominated by flow from parieto-occipital cortex to integrative frontal areas in the higher-frequency bands, which is mirrored by a theta band anterior-to-posterior flow."
+    "summary": "Using magnetoencephalography, researchers found that information flows in the resting brain change direction with brain-wave speed: higher-frequency waves carry signals from the back of the brain toward the front, while slower theta waves flow the other way.",
+    "summary_nl": "Met magnetoencefalografie ontdekten onderzoekers dat de richting van informatiestromen in de rustende hersenen verandert met de snelheid van hersengolven: snellere golven sturen signalen van achter naar voor in de hersenen, terwijl langzamere thetagolven de andere kant op gaan."
   },
   {
     "title": "Preclinical Alzheimer's disease: Definition, natural history, and diagnostic criteria",
@@ -3830,7 +4010,8 @@
     ],
     "openalex": "W2309442902",
     "synced": true,
-    "summary": "This article is aimed at addressing all the different issues by providing for each of them an updated review of the literature and evidence, with practical recommendations."
+    "summary": "This article reviews the research on the silent, pre-symptomatic stage of Alzheimer's disease, covering its definitions, natural course, signs of progression, and ethical issues, and offers practical recommendations.",
+    "summary_nl": "Dit artikel bespreekt het onderzoek naar het stille, voorsymptomatische stadium van de ziekte van Alzheimer, inclusief de definities, het natuurlijke verloop, tekenen van voortschrijding en ethische kwesties, en geeft praktische aanbevelingen."
   },
   {
     "title": "EEG-directed connectivity from posterior brain regions is decreased in dementia with Lewy bodies: a comparison with Alzheimer's disease and controls",
@@ -3864,7 +4045,8 @@
     ],
     "openalex": "W2371711577",
     "synced": true,
-    "summary": "We confirm that brain network connectivity shows quantitative changes across the life span and additionally demonstrate parallel qualitative changes in the connectivity pattern."
+    "summary": "Researchers measured brain electrical activity in about 1,500 people aged 5 to 71 and found that connections across the brain strengthen from childhood into early adulthood, becoming more linked together, then weaken around age 57.",
+    "summary_nl": "Onderzoekers maten de elektrische hersenactiviteit van ongeveer 1.500 mensen van 5 tot 71 jaar en ontdekten dat de verbindingen in de hersenen van de kindertijd tot de vroege volwassenheid sterker worden en beter met elkaar verbonden raken, en dat ze rond de leeftijd van 57 jaar verzwakken."
   },
   {
     "title": "A Mapping Between Structural and Functional Brain Networks",
@@ -3880,7 +4062,8 @@
     ],
     "openalex": "W2257375677",
     "synced": true,
-    "summary": "Even though similar overall properties for the structure-function mapping are found for different functional modalities, our results indicate that the structure-function relationship is modality dependent."
+    "summary": "Researchers combined brain scans from three different methods to test whether a brain's wiring (physical connections) can predict how its regions work together, and found a strong match that depends on the scanning method used.",
+    "summary_nl": "Onderzoekers combineerden hersenscans van drie verschillende methoden om te testen of de bedrading van de hersenen (fysieke verbindingen) voorspelt hoe hersengebieden samenwerken, en vonden een sterke overeenkomst die afhangt van de gebruikte scanmethode."
   },
   {
     "title": "ID 66 – Effect of a medical food on macroscopic brain activity in mild Alzheimer’s disease: Results from an exploratory double blind, randomised controlled magnetoencephalography study",
@@ -3915,7 +4098,8 @@
     ],
     "openalex": "W2547334805",
     "synced": true,
-    "summary": "We confirmed previous findings of functional isolation in the gamma-band and found a first proof of functional integration in the FR-band network of channels covering presumed epileptogenic tissue."
+    "summary": "Researchers recorded brain activity during epilepsy surgery and found that brain areas producing very fast electrical bursts were more strongly linked to surrounding areas during quiet periods, suggesting a way to help locate tissue causing seizures.",
+    "summary_nl": "Onderzoekers registreerden tijdens epilepsiechirurgie de hersenactiviteit en ontdekten dat hersengebieden met zeer snelle elektrische uitbarstingen in rustige periodes sterker verbonden waren met omliggende gebieden, wat mogelijk helpt om weefsel dat aanvallen veroorzaakt op te sporen."
   },
   {
     "title": "Predicting haemodynamic networks using electrophysiology: The role of non-linear and cross-frequency interactions",
@@ -3931,7 +4115,8 @@
     ],
     "openalex": "W2292853453",
     "synced": true,
-    "summary": "Our results indicate that a complete understanding of the electrophysiological basis of RSNs goes beyond simple frequency-specific analysis, and further exploration of non-linear and cross-frequency interactions will shed new light on distributed network connectivity, and its perturbation in pathology."
+    "summary": "Researchers built a mathematical model that uses brain activity recorded with magnetic signals to predict the brain's resting-state networks seen in blood-flow scans, and found that including complex and cross-frequency interactions made these predictions noticeably more accurate.",
+    "summary_nl": "Onderzoekers bouwden een wiskundig model dat met behulp van hersenactiviteit gemeten met magnetische signalen de rustnetwerken in de hersenen voorspelt die zichtbaar zijn in bloedstroommetingen, en ze ontdekten dat het meenemen van complexe en interacties tussen verschillende frequenties die voorspellingen merkbaar nauwkeuriger maakte."
   },
   {
     "title": "Random forest to differentiate dementia with Lewy bodies from Alzheimer's disease",
@@ -3947,7 +4132,8 @@
     ],
     "openalex": "W2513920758",
     "synced": true,
-    "summary": "DISCUSSION: Quantitative EEG has a higher discriminating value than the combination of the other multimodal variables in the differentiation between DLB and AD."
+    "summary": "Researchers built a computer model combining brain-wave recordings with other test results, and it told apart two types of dementia, Lewy body dementia and Alzheimer's disease, correctly about 87% of the time, with brain-wave measures being most helpful.",
+    "summary_nl": "Onderzoekers bouwden een computermodel dat hersengolfmetingen combineerde met andere testresultaten, en het onderscheidde twee soorten dementie, lichaampjesdementie en de ziekte van Alzheimer, in ongeveer 87% van de gevallen correct, waarbij hersengolfmetingen het meest hielpen."
   },
   {
     "title": "Structural Brain Network Disturbances in the Psychosis Spectrum",
@@ -3963,7 +4149,8 @@
     ],
     "openalex": "W2216897486",
     "synced": true,
-    "summary": "These differences are more notable in clinical than in subclinical subjects with psychotic experiences."
+    "summary": "Researchers used brain scans to compare the wiring between brain regions in people with psychotic disorders, people with milder psychotic experiences, and healthy people, finding weaker connections and altered network layout in both affected groups.",
+    "summary_nl": "Onderzoekers gebruikten hersenscans om de bedrading tussen hersengebieden te vergelijken bij mensen met psychotische stoornissen, mensen met mildere psychotische ervaringen en gezonde mensen, en vonden in beide aangedane groepen zwakkere verbindingen en een veranderde netwerkopbouw."
   },
   {
     "title": "Magnetoencephalographic study of hand and foot sensorimotor organization in 325 consecutive patients evaluated for tumor or epilepsy surgery",
@@ -3981,7 +4168,8 @@
     ],
     "openalex": "W2127641670",
     "synced": true,
-    "summary": "MEG localization of sensorimotor cortex activation was more successful for the hand compared to the foot."
+    "summary": "Researchers used a brain-scanning method on 325 patients with epilepsy, stroke, brain injury or tumors to map hand and foot movement and sensation areas, finding foot areas were harder to locate and sometimes showed activity on the wrong side of the brain.",
+    "summary_nl": "Onderzoekers gebruikten een hersenscanmethode bij 325 patiënten met epilepsie, beroerte, hersenletsel of tumoren om de gebieden voor beweging en gevoel van hand en voet in kaart te brengen, en vonden dat voetgebieden moeilijker te lokaliseren waren en soms activiteit aan de verkeerde kant van de hersenen lieten zien."
   },
   {
     "title": "Declining functional connectivity and changing hub locations in Alzheimer’s disease: an EEG study",
@@ -3999,7 +4187,8 @@
     ],
     "openalex": "W1914540552",
     "synced": true,
-    "summary": "In conclusion, we observed decreasing functional connectivity in the posterior regions, together with a shifted hub location from posterior to central regions with increasing AD severity."
+    "summary": "Researchers used routine brain-wave recordings from people with Alzheimer's disease and healthy older adults to show that brain connections weaken, and key hub areas shift forward, as the disease worsens.",
+    "summary_nl": "Onderzoekers gebruikten routinematige hersenstroommetingen van mensen met de ziekte van Alzheimer en gezonde ouderen om te laten zien dat hersenverbindingen verzwakken en belangrijke knooppunten naar voren verschuiven naarmate de ziekte erger wordt."
   },
   {
     "title": "Being Conscious of Methodological Pitfalls in Functional Brain Network Analysis",
@@ -4015,7 +4204,8 @@
     ],
     "openalex": "W1812981270",
     "synced": true,
-    "summary": "Thus, creatinine clearance increased slightly in the HES group and was unchanged in the saline group."
+    "summary": "Researchers compared kidney measures before and after treatment with starch fluid or saline; only kidney filtration rose slightly, with starch fluid, while other measures showed no clear change.",
+    "summary_nl": "Onderzoekers vergeleken nierwaarden voor en na behandeling met zetmeelvloeistof of zoutoplossing; alleen de nierfiltratie steeg licht bij zetmeelvloeistof, terwijl andere waarden geen duidelijke verandering lieten zien."
   },
   {
     "title": "Loss of EEG Network Efficiency Is Related to Cognitive Impairment in Dementia With Lewy Bodies",
@@ -4032,7 +4222,8 @@
     ],
     "openalex": "W1949464660",
     "synced": true,
-    "summary": "Functional networks of dementia with Lewy bodies patients are characterized by decreased connectivity strength and a loss of network efficiency and hubs."
+    "summary": "Researchers used brain-wave recordings (EEG) to compare communication patterns across brain regions in people with dementia with Lewy bodies, Alzheimer's disease, and healthy controls, finding that dementia with Lewy bodies was linked to weaker, less efficient connections that tracked with thinking difficulties.",
+    "summary_nl": "Onderzoekers gebruikten hersengolfmetingen (EEG) om de communicatiepatronen tussen hersengebieden te vergelijken bij mensen met dementie met Lewy-lichaampjes, de ziekte van Alzheimer en gezonde controles, en vonden dat dementie met Lewy-lichaampjes samenhangt met zwakkere, minder efficiënte verbindingen die samenhingen met problemen met denken."
   },
   {
     "title": "Identification of epileptic high frequency oscillations in the time domain by using MEG beamformer-based virtual sensors",
@@ -4082,7 +4273,8 @@
     ],
     "openalex": "W1979312837",
     "synced": true,
-    "summary": "Our results therefore not only indicate that clusters can be found in MSTs, but also that the MSTs contain information about the underlying clusters of the original weighted network."
+    "summary": "Researchers developed a method to find groups within minimum spanning trees, the lowest-cost skeletons of networks, and showed that these groups match the communities of the original networks.",
+    "summary_nl": "Onderzoekers ontwikkelden een methode om groepen te vinden in minimale opspannende bomen, de goedkoopste skeletten van netwerken, en lieten zien dat deze groepen overeenkomen met de gemeenschappen van de oorspronkelijke netwerken."
   },
   {
     "title": "Aging alterations in whole-brain networks during adulthood mapped with the minimum spanning tree indices: The interplay of density, connectivity cost and life-time trajectory",
@@ -4113,6 +4305,7 @@
     ],
     "openalex": "W2410651242",
     "synced": true,
-    "summary": "SSPE is still occurring in the Netherlands."
+    "summary": "This report describes a 17-year-old boy, unvaccinated against measles, who developed worsening thinking problems and died of a rare brain inflammation caused by past measles infection, showing that such cases still occur and that vaccination prevents them.",
+    "summary_nl": "Dit verslag beschrijft een 17-jarige jongen, niet tegen mazelen ingeënt, die verergerende denkproblemen kreeg en overleed aan een zeldzame hersenontsteking veroorzaakt door een eerdere mazeleninfectie, wat laat zien dat zulke gevallen nog steeds voorkomen en dat vaccinatie ze voorkomt."
   }
 ]
