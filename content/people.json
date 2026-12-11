@@ -553,46 +553,6 @@
     },
     {
       "title": {
-        "en": "Research Assistants",
-        "nl": "Onderzoeksassistenten"
-      },
-      "members": [
-        {
-          "name": "Theodoros (Theo) Pilitsidis",
-          "publication_name": "Theodoros Pilitsidis",
-          "photo": "/img/people/theodoros-pilitsidis.webp",
-          "role": {
-            "en": "Research Assistant",
-            "nl": "Onderzoeksassistent"
-          },
-          "about": {
-            "en": "I’m a licensed Psychologist with a background in Neuropsychology. My research interest is at the intersection of cognitive neuroscience, clinical neuropsychology and neurophysiology, with a particular interest in neurodevelopment. My current research at Amsterdam UMC focuses on the application of optically pumped magnetometers (OPM) to investigate motor related brain activity in very preterm born children. I’m also participating in the ELEKTRA project contributing to the OPM methodological and technical aspects of the study.",
-            "nl": "Ik ben GZ-geregistreerd psycholoog met een achtergrond in de neuropsychologie. Mijn onderzoeksinteresse ligt op het snijvlak van cognitieve neurowetenschap, klinische neuropsychologie en neurofysiologie, met bijzondere aandacht voor de ontwikkeling van het brein. In mijn huidige onderzoek bij Amsterdam UMC gebruik ik optisch gepompte magnetometers (OPM) om hersenactiviteit tijdens bewegen te onderzoeken bij kinderen die zeer vroeg te vroeg geboren zijn. Daarnaast werk ik mee aan het ELEKTRA-project, waarin ik bijdraag aan de methodologische en technische kant van de OPM-metingen.",
-            "pro": "I’m a licensed Psychologist with a background in Neuropsychology. My research interest is at the intersection of cognitive neuroscience, clinical neuropsychology and neurophysiology, with a particular interest in neurodevelopment. My current research at Amsterdam UMC focuses on the application of optically pumped magnetometers (OPM) to investigate motor related brain activity in very preterm born children. I’m also participating in the ELEKTRA project contributing to the OPM methodological and technical aspects of the study."
-          },
-          "interests": [],
-          "email": "t.pilitsidis@amsterdamumc.nl",
-          "links": [
-            {
-              "label": {
-                "en": "LinkedIn",
-                "nl": ""
-              },
-              "url": "https://www.linkedin.com/in/theodoros-pilitsidis/"
-            },
-            {
-              "label": {
-                "en": "Google Scholar search",
-                "nl": "Google Scholar (zoeken)"
-              },
-              "url": "https://scholar.google.com/scholar?q=%22Theodoros+Pilitsidis%22"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "Alumni",
         "nl": "Alumni"
       },

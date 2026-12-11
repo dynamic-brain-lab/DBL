@@ -2058,3 +2058,20 @@ content:
                   - name: nl
                     label: "Dutch"
                     type: string
+
+  - name: advanced
+    label: "Advanced (W only)"
+    type: group
+    items:
+      - name: pure-members
+        label: "Members for publications (pure-members.json)"
+        type: file
+        path: pure-members.json
+      - name: openalex-members
+        label: "Members' ORCID / OpenAlex IDs"
+        type: file
+        path: openalex-members.json
+      - name: publications-exclude
+        label: "Publications to leave out"
+        type: file
+        path: publications-exclude.json
