@@ -25,9 +25,9 @@
   },
   "project_2": {
     "text": {
-      "en": "Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href=\"#participate\" style=\"color:var(--tide)\">Want to take part? →</a>",
-      "nl": "Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href=\"#participate\" style=\"color:var(--tide)\">Wilt u meedoen? →</a>",
-      "pro": "A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href=\"#participate\" style=\"color:var(--tide)\">Refer a patient →</a>"
+      "en": "Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Study website (in Dutch) →</a>",
+      "nl": "Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Naar de studiewebsite →</a>",
+      "pro": "A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Study website (in Dutch) →</a>"
     },
     "status": {
       "en": "Recruiting",
