@@ -113,6 +113,9 @@ def claude_summary(title, abstract):
     return {'en': out['en'].strip(), 'nl': out.get('nl', '').strip(), 'by': 'claude'}
 
 
+CLAUDE_OFF = False
+
+
 def summarise(cache, wid, title, abstract):
     """Return the cached summary for a work, making one if needed."""
     have = cache.get(wid)
@@ -121,9 +124,14 @@ def summarise(cache, wid, title, abstract):
     if not abstract or len(abstract.split()) < 40:
         return have
     try:
-        made = claude_summary(title, abstract)
+        made = None if CLAUDE_OFF else claude_summary(title, abstract)
     except Exception as e:  # a failed summary must never stop the update
-        print(f'  ! summary for {wid} failed: {e}')
+        detail = getattr(getattr(e, 'response', None), 'text', '') or ''
+        print(f'  ! summary for {wid} failed: {e} {detail[:500]}')
+        status = getattr(getattr(e, 'response', None), 'status_code', 0) or 0
+        if 400 <= status < 500 and status != 429:  # bad key, no credit or unknown model: stop asking for this run
+            globals()['CLAUDE_OFF'] = True
+            print('  ! Claude summaries switched off for this run; using abstract sentences instead')
         made = None
     if not made:
         text = extract_summary(abstract)
