@@ -1,0 +1,16 @@
+content:
+  - name: publications
+    type: file
+    path: publications.json
+  - name: summaries
+    type: file
+    path: summaries.json
+  - name: publications-exclude
+    type: file
+    path: publications-exclude.json
+  - name: openalex-members
+    type: file
+    path: openalex-members.json
+  - name: pure-members
+    type: file
+    path: pure-members.json

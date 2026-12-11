@@ -104,13 +104,24 @@ def claude_summary(title, abstract):
               'and found. Plain language, no jargon or abbreviations, no hype, nothing that is not in the abstract. '
               'Also give the same sentence in Dutch. Reply with JSON only: {"en": "...", "nl": "..."}')
     r = requests.post('https://api.anthropic.com/v1/messages', timeout=60, json={
-        'model': os.environ.get('ANTHROPIC_MODEL', 'claude-haiku-5-5'), 'max_tokens': 300,
+        'model': os.environ.get('ANTHROPIC_MODEL', 'claude-haiku-5-5'), 'max_tokens': 4000,
+        # Thinking counts against max_tokens; low effort keeps it short, and the schema makes the reply plain JSON.
+        'output_config': {'effort': 'low', 'format': {'type': 'json_schema', 'schema': {
+            'type': 'object', 'additionalProperties': False, 'required': ['en', 'nl'],
+            'properties': {'en': {'type': 'string'}, 'nl': {'type': 'string'}}}}},
         'messages': [{'role': 'user', 'content': prompt}]},
         headers={'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
     r.raise_for_status()
-    text = ''.join(b.get('text', '') for b in r.json().get('content', []))
-    out = json.loads(re.search(r'\{.*\}', text, re.S).group(0))
+    body = r.json()
+    text = ''.join(b.get('text', '') for b in body.get('content', []) if b.get('type') == 'text')
+    found = re.search(r'\{.*\}', text, re.S)
+    if not found:
+        raise ValueError(f"no JSON in reply (stop_reason {body.get('stop_reason')})")
+    out = json.loads(found.group(0))
     return {'en': out['en'].strip(), 'nl': out.get('nl', '').strip(), 'by': 'claude'}
+
+
+CLAUDE_OFF = False
 
 
 def summarise(cache, wid, title, abstract):
@@ -121,9 +132,14 @@ def summarise(cache, wid, title, abstract):
     if not abstract or len(abstract.split()) < 40:
         return have
     try:
-        made = claude_summary(title, abstract)
+        made = None if CLAUDE_OFF else claude_summary(title, abstract)
     except Exception as e:  # a failed summary must never stop the update
-        print(f'  ! summary for {wid} failed: {e}')
+        detail = getattr(getattr(e, 'response', None), 'text', '') or ''
+        print(f'  ! summary for {wid} failed: {e} {detail[:500]}')
+        status = getattr(getattr(e, 'response', None), 'status_code', 0) or 0
+        if 400 <= status < 500 and status != 429:  # bad key, no credit or unknown model: stop asking for this run
+            globals()['CLAUDE_OFF'] = True
+            print('  ! Claude summaries switched off for this run; using abstract sentences instead')
         made = None
     if not made:
         text = extract_summary(abstract)
