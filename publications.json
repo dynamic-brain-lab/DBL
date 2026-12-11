@@ -17,6 +17,23 @@
     "summary": "and Relevance: In this cross-sectional study of a Dutch national family-based dementia biobank, multigenerational recruitment and biomaterial collection across dementia subtypes and care settings established a resource for investigating genetic and biological factors underlying dementia."
   },
   {
+    "title": "Unraveling Brain Networks in Chronic Pain and Spinal Cord Stimulation Through Magnetoencephalography and Graph Neural Networks",
+    "year": 2026,
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.neurom.2026.07.021",
+    "source": "Witstok C, Reinders LJ, van de Ruit M, Hillebrand A, de Vos CC · Neuromodulation Technology at the Neural Interface 29(8):e279–e280",
+    "members": [
+      "Arjan Hillebrand"
+    ],
+    "topics": [
+      "MEG",
+      "Brain networks",
+      "Brain stimulation"
+    ],
+    "openalex": "W7242125178",
+    "synced": true
+  },
+  {
     "title": "Electric field modeling reveals inter-target and inter-individual variability in induced TMS dose in obsessive-compulsive disorder",
     "year": 2026,
     "date": "2026-11-30",
@@ -34,6 +51,22 @@
     "openalex": "W7241620975",
     "synced": true,
     "summary": "These findings suggest that relying solely on rMT-based dosing fails to account for the distinct anatomical characteristics of non-motor targets, limiting the accuracy of delivered dose and complicating the translation of biophysical dose into clinical response."
+  },
+  {
+    "title": "Wearable quantum sensors for non-invasive imaging of brain activity",
+    "year": 2026,
+    "date": "2026-11-11",
+    "url": "https://doi.org/10.6084/m9.figshare.34983424",
+    "source": "Hillebrand A, Corvilain P, van der Wurff S, Funk F, Stam AH, Gouw AA, …, Brookes MJ · Figshare",
+    "members": [
+      "Saar van der Wurff"
+    ],
+    "topics": [
+      "Other"
+    ],
+    "openalex": "W7225774380",
+    "synced": true,
+    "summary": "Background: Neurological and psychiatric diseases are a major societal challengeNon-invasive techniques to measure brain activity with high temporal and spatial resolution are neededThis can be achieved with cryogenic Magnetoencephalography (MEG) systems, yet these systems are bulky and expensiveNewly developed quantum sensors, optically pumped magnetometers(OPMs) can be placed directly on the scalp, offering: improved signal quality, wearable MEG system that accommodates different head sizes, greater freedom of movement during scanningApplications:Neuroscience in naturalistic settingsIdentifying disease mechanismsImproved diagnosis and prognosis, for example: early diagnosis of epilepsy, effect of ECT in depression, differential diagnosis of dementiaSystem Development:A state-of-the-art OPM-MEG system is developed within the BRAINCARE consortium, including:sixty-four 3-axial OPMsminiaturised electronicsadaptive helmetfast and accurate system calibrationadvanced noise cancellation techniquesAI-based signal analysisOutlook: Wearable OPM-MEG could open up new areas for neuroscientific research in naturalistic settings and support improved diagnosis and prognosis across a range of neurological and psychiatric disorders."
   },
   {
     "title": "Effect of high-risk SORL1 variants on clinical presentation in symptomatic Alzheimer’s disease",
@@ -69,6 +102,23 @@
     "openalex": "W7223475376",
     "synced": true,
     "summary": "This study demonstrates that OPM-MEG can be used to detect interictal epileptiform activity in a diverse cohort of paediatric patients, in both focal and generalised epilepsies."
+  },
+  {
+    "title": "Interdependent Scaling Exponents in Resting-State MEG Reveal Multiscale Alterations in Alzheimer’s Disease",
+    "year": 2026,
+    "date": "2026-09-22",
+    "url": "https://doi.org/10.12751/nncn.bc2026.031",
+    "source": "Çağlayan E, Santos FAN, de Haan W · Middle East Technical University - AVESIS",
+    "members": [
+      "Willem de Haan"
+    ],
+    "topics": [
+      "MEG",
+      "Alzheimer’s disease"
+    ],
+    "openalex": "W7214055845",
+    "synced": true,
+    "summary": "These findings indicate that scale-dependent organization in resting-state brain activity is maintained across imaging modalities while changing systematically with neurodegeneration."
   },
   {
     "title": "Not as inert as assumed: Physical and perceptual characterization of a widely used rTMS sham coil",
@@ -421,6 +471,23 @@
     "summary": "regarding mechanisms and progression of neuronal network hyperexcitability in individuals with AD, future studies should validate the quantitative measures and examine them collectively in larger sample sizes and in longitudinal studies."
   },
   {
+    "title": "Magnetoencephalography functional connectivity as a predictor of postoperative neurological and cognitive outcome in glioma",
+    "year": 2025,
+    "date": "2025-01-01",
+    "url": "https://doi.org/10.17605/osf.io/nqetx",
+    "source": "Douw L, van Lingen MR, Nagarajan SS, Jaiswal A, Hillebrand A · Open Science Framework",
+    "members": [
+      "Arjan Hillebrand"
+    ],
+    "topics": [
+      "MEG",
+      "Brain networks"
+    ],
+    "openalex": "W7117355036",
+    "synced": true,
+    "summary": "The research objective is to validate preoperative MEG-based functional connectivity as a predictor of postoperative neurological and cognitive outcome in glioma patients."
+  },
+  {
     "title": "Novel approaches to EEG and MEG in motor neurone disease: IFCN Handbook Chapter",
     "year": 2025,
     "date": "2025-01-01",
@@ -452,6 +519,22 @@
     "openalex": "W4413274654",
     "synced": true,
     "summary": "Our findings demonstrate consistent patterns in spectral qEEG characteristics across delirium subtypes, suggesting a common neurophysiological pathway of global EEG slowing in delirium regardless of etiology."
+  },
+  {
+    "title": "Selection criteria and preoperative predictors of motor outcomes in individuals with spasticity after selective dorsal rhizotomy: a scoping review protocol",
+    "year": 2025,
+    "date": "2025-01-01",
+    "url": "https://doi.org/10.17605/osf.io/dcjks",
+    "source": "Liza VD, Slot KM, Buizer AI, van de Pol LA, van der Krogt MM, Gouw AA, Ralph DV, M. VSPE · Open Science Framework",
+    "members": [
+      "Alida A. Gouw"
+    ],
+    "topics": [
+      "Other"
+    ],
+    "openalex": "W7115180161",
+    "synced": true,
+    "summary": "Where possible, the data will be separated into studies reporting on ambulatory individuals and non-ambulatory individuals, as the aim of SDR differs for those patient groups."
   },
   {
     "title": "The relationship between deviant brain activity and executive functioning in glioma patients",
@@ -1399,6 +1482,39 @@
     "summary": "MEG-based networks can provide a good approximation of structural connectivity for computational models of seizure propagation, and facilitate their clinical use."
   },
   {
+    "title": "The Importance of Phase 2 in Drug Development for Alzheimer’s Disease",
+    "year": 2022,
+    "date": "2022-03-02",
+    "url": "https://doi.org/10.1017/9781108975759.013",
+    "source": "Scheltens P, de Haan W, Jutten RJ, Vijverberg E, de Wilde A, Prins ND · Cambridge University Press eBooks :150–161",
+    "members": [
+      "Willem de Haan"
+    ],
+    "topics": [
+      "Alzheimer’s disease"
+    ],
+    "openalex": "W4214901860",
+    "synced": true,
+    "summary": "In this chapter elements of planning, design, biomarker use and clinical outcomes are highlighted and some good and bad examples are given, emphasizing the importance of conducting a proper Phase 2."
+  },
+  {
+    "title": "The Role of Electroencephalography in Alzheimer’s Disease Drug Development",
+    "year": 2022,
+    "date": "2022-03-02",
+    "url": "https://doi.org/10.1017/9781108975759.037",
+    "source": "de Haan W, Prins ND · Cambridge University Press eBooks :418–428",
+    "members": [
+      "Willem de Haan"
+    ],
+    "topics": [
+      "EEG",
+      "Alzheimer’s disease"
+    ],
+    "openalex": "W4214883254",
+    "synced": true,
+    "summary": "We offer a practical view on the most essential elements for obtaining consistent data quality in multi-center trials."
+  },
+  {
     "title": "Sensitive and reproducible MEG resting-state metrics of functional connectivity in Alzheimer’s disease",
     "year": 2022,
     "date": "2022-02-26",
@@ -1916,21 +2032,6 @@
     "summary": "The level of functional brain network integration was an independent predictive marker of cognitive decline, in addition to the severity of structural damage."
   },
   {
-    "title": "Todestango: Music in Nazi Death Camps",
-    "year": 2020,
-    "date": "2020-12-08",
-    "url": "https://doi.org/10.1007/978-3-030-49878-8_10",
-    "source": "de Haan W · Springer eBooks :171–204",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W3111731063",
-    "synced": true
-  },
-  {
     "title": "Awakening after a sleeping pill: Restoring functional brain networks after severe brain injury",
     "year": 2020,
     "date": "2020-09-03",
@@ -1962,21 +2063,6 @@
     "openalex": "W3082765177",
     "synced": true,
     "summary": "We conclude that functional networks in patients prone to psychosis have different signatures for chronic SCZ patients and SCP compared to euthymic BD patients, with a limited role for medication."
-  },
-  {
-    "title": "De macht van het getal: Over de waarde en de risico's van criminaliteitscijfers",
-    "year": 2020,
-    "date": "2020-08-27",
-    "url": "https://openalex.org/W3101938648",
-    "source": "Janssen J, de Haan W · DSpace (Open University in the Netherlands) :61–88",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W3101938648",
-    "synced": true
   },
   {
     "title": "Profound regional spectral, connectivity, and network changes reflect visual deficits in posterior cortical atrophy: an EEG study",
@@ -2468,22 +2554,6 @@
     ],
     "openalex": "W2915489099",
     "synced": true
-  },
-  {
-    "title": "To know or not to know: Silent complicity in crimes against humanity in Argentina (1976–1983)",
-    "year": 2019,
-    "date": "2019-02-12",
-    "url": "https://doi.org/10.1080/00076791.2018.1523393",
-    "source": "de Haan W · Business History 62(8):1279–1302",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2914349016",
-    "synced": true,
-    "summary": "In hindsight, the multinational corporation they represented can, therefore, be viewed as ‘silently complicit’."
   },
   {
     "title": "Aberrant resting-state oscillatory brain activity in Parkinson's disease patients with visual hallucinations: An MEG source-space study",
@@ -3180,22 +3250,6 @@
     "synced": true
   },
   {
-    "title": "Verzwijgen en ontkennen van slachtoffers van guerrillageweld in Argentinië",
-    "year": 2017,
-    "date": "2017-06-01",
-    "url": "https://doi.org/10.5553/tcc/221195072017007002002",
-    "source": "de Haan W, van Roekel E · Tijdschrift over Cultuur & Criminaliteit 7(2):13–31",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2775053725",
-    "synced": true,
-    "summary": "In particular, we show how strategic and essentialist silences as well as denial (literal, interpretative, implicatory) feature in political debates about human rights and political violence."
-  },
-  {
     "title": "Alzheimer’s disease: The state of the art in resting-state magnetoencephalography",
     "year": 2017,
     "date": "2017-05-21",
@@ -3829,6 +3883,23 @@
     "summary": "Even though similar overall properties for the structure-function mapping are found for different functional modalities, our results indicate that the structure-function relationship is modality dependent."
   },
   {
+    "title": "ID 66 – Effect of a medical food on macroscopic brain activity in mild Alzheimer’s disease: Results from an exploratory double blind, randomised controlled magnetoencephalography study",
+    "year": 2016,
+    "date": "2016-02-10",
+    "url": "https://doi.org/10.1016/j.clinph.2015.11.235",
+    "source": "van Straaten ECW, de Waal H, Lansbergen MM, Sijben J, Scheltens P, Maestú F, …, Stam CJ · Clinical Neurophysiology 127(3):e70–e71",
+    "members": [
+      "Arjan Hillebrand",
+      "Cees J. Stam"
+    ],
+    "topics": [
+      "MEG",
+      "Alzheimer’s disease"
+    ],
+    "openalex": "W2486718326",
+    "synced": true
+  },
+  {
     "title": "High frequency oscillations and high frequency functional network characteristics in the intraoperative electrocorticogram in epilepsy",
     "year": 2016,
     "date": "2016-02-01",
@@ -3913,22 +3984,6 @@
     "summary": "MEG localization of sensorimotor cortex activation was more successful for the hand compared to the foot."
   },
   {
-    "title": "Knowing What We Know Now: International Crimes in Historical Perspective",
-    "year": 2015,
-    "date": "2015-08-28",
-    "url": "https://doi.org/10.1093/jicj/mqv032",
-    "source": "de Haan W · Journal of International Criminal Justice 13(4):783–799",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2402972377",
-    "synced": true,
-    "summary": "Legal scholars may also encounter problems when applying contemporary concepts to past atrocities."
-  },
-  {
     "title": "Declining functional connectivity and changing hub locations in Alzheimer’s disease: an EEG study",
     "year": 2015,
     "date": "2015-08-20",
@@ -3945,6 +4000,22 @@
     "openalex": "W1914540552",
     "synced": true,
     "summary": "In conclusion, we observed decreasing functional connectivity in the posterior regions, together with a shifted hub location from posterior to central regions with increasing AD severity."
+  },
+  {
+    "title": "Being Conscious of Methodological Pitfalls in Functional Brain Network Analysis",
+    "year": 2015,
+    "date": "2015-07-22",
+    "url": "https://doi.org/10.1097/aln.0000000000000750",
+    "source": "Numan T, Stam CJ, Slooter AJC, van Dellen E · Anesthesiology 123(2):484–485",
+    "members": [
+      "Cees J. Stam"
+    ],
+    "topics": [
+      "Brain networks"
+    ],
+    "openalex": "W1812981270",
+    "synced": true,
+    "summary": "Thus, creatinine clearance increased slightly in the HES group and was unchanged in the saline group."
   },
   {
     "title": "Loss of EEG Network Efficiency Is Related to Cognitive Impairment in Dementia With Lewy Bodies",
@@ -3997,22 +4068,6 @@
     "synced": true
   },
   {
-    "title": "Crime’s face: Imagining and representing kleptomania",
-    "year": 2015,
-    "date": "2015-02-05",
-    "url": "https://doi.org/10.1177/1741659014566826",
-    "source": "de Haan W · Crime Media Culture An International Journal 11(1):21–39",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2397130986",
-    "synced": true,
-    "summary": "By mobilizing a contested and obsolete psychiatric concept as a title for a painting, the subject itself is mystified and the effect on the viewer of the painting is not only disorienting, but also ethically problematic."
-  },
-  {
     "title": "Hierarchical clustering in minimum spanning trees",
     "year": 2015,
     "date": "2015-02-01",
@@ -4043,5 +4098,21 @@
     ],
     "openalex": "W1972428529",
     "synced": true
+  },
+  {
+    "title": "Progressive cognitive disturbances in a 17-year-old boy",
+    "year": 2015,
+    "date": "2015-01-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25761293",
+    "source": "Hepp DH, van Dijk K, Stam CJ, van Oosten BW, Foncke EMJ · PubMed 159:A8490",
+    "members": [
+      "Cees J. Stam"
+    ],
+    "topics": [
+      "Other"
+    ],
+    "openalex": "W2410651242",
+    "synced": true,
+    "summary": "SSPE is still occurring in the Netherlands."
   }
 ]

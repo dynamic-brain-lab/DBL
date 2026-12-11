@@ -1,4 +1,8 @@
 {
+ "W1812981270": {
+  "by": "extract",
+  "en": "Thus, creatinine clearance increased slightly in the HES group and was unchanged in the saline group."
+ },
  "W1914540552": {
   "by": "extract",
   "en": "In conclusion, we observed decreasing functional connectivity in the posterior regions, together with a shifted hub location from posterior to central regions with increasing AD severity."
@@ -54,6 +58,10 @@
  "W2404819667": {
   "by": "extract",
   "en": "We postulate that this novel approach using virtual electrodes can be used in future research to quantify functional interactions between the hippocampi and cortical areas."
+ },
+ "W2410651242": {
+  "by": "extract",
+  "en": "SSPE is still occurring in the Netherlands."
  },
  "W2468478141": {
   "by": "extract",
@@ -455,6 +463,14 @@
   "by": "extract",
   "en": "For MEG, the AEC-c is a sensitive and reproducible metric, able to distinguish FC differences between patients with AD dementia and cognitively healthy controls."
  },
+ "W4214883254": {
+  "by": "extract",
+  "en": "We offer a practical view on the most essential elements for obtaining consistent data quality in multi-center trials."
+ },
+ "W4214901860": {
+  "by": "extract",
+  "en": "In this chapter elements of planning, design, biomarker use and clinical outcomes are highlighted and some good and bad examples are given, emphasizing the importance of conducting a proper Phase 2."
+ },
  "W4220705771": {
   "by": "extract",
   "en": "In this MEG study, we detected oscillatory abnormalities of the hippocampi in prodromal AD patients."
@@ -707,9 +723,17 @@
   "by": "extract",
   "en": "Our results identify theta and alpha PE and alpha PLI as robust measures suitable for biomarker development, while urging caution for MST and AECc due to their limited stability across time and state."
  },
+ "W7115180161": {
+  "by": "extract",
+  "en": "Where possible, the data will be separated into studies reporting on ambulatory individuals and non-ambulatory individuals, as the aim of SDR differs for those patient groups."
+ },
  "W7116726522": {
   "by": "extract",
   "en": "This adjustable helmet provides a scalable and practical solution for OPM-MEG, facilitating broader adoption of wearable MEG in both research and clinical applications."
+ },
+ "W7117355036": {
+  "by": "extract",
+  "en": "The research objective is to validate preoperative MEG-based functional connectivity as a predictor of postoperative neurological and cognitive outcome in glioma patients."
  },
  "W7118391939": {
   "by": "extract",
@@ -739,6 +763,10 @@
   "by": "extract",
   "en": "about the therapeutic effects of rTMS in randomized controlled trials depends heavily on the quality of the sham condition, since effect size estimates are directly tied to it."
  },
+ "W7214055845": {
+  "by": "extract",
+  "en": "These findings indicate that scale-dependent organization in resting-state brain activity is maintained across imaging modalities while changing systematically with neurodegeneration."
+ },
  "W7223475376": {
   "by": "extract",
   "en": "This study demonstrates that OPM-MEG can be used to detect interictal epileptiform activity in a diverse cohort of paediatric patients, in both focal and generalised epilepsies."
@@ -746,6 +774,10 @@
  "W7225140762": {
   "by": "extract",
   "en": "These findings highlight that genetic screening is essential to identify SORL1 carriers in clinical practice."
+ },
+ "W7225774380": {
+  "by": "extract",
+  "en": "Background: Neurological and psychiatric diseases are a major societal challengeNon-invasive techniques to measure brain activity with high temporal and spatial resolution are neededThis can be achieved with cryogenic Magnetoencephalography (MEG) systems, yet these systems are bulky and expensiveNewly developed quantum sensors, optically pumped magnetometers(OPMs) can be placed directly on the scalp, offering: improved signal quality, wearable MEG system that accommodates different head sizes, greater freedom of movement during scanningApplications:Neuroscience in naturalistic settingsIdentifying disease mechanismsImproved diagnosis and prognosis, for example: early diagnosis of epilepsy, effect of ECT in depression, differential diagnosis of dementiaSystem Development:A state-of-the-art OPM-MEG system is developed within the BRAINCARE consortium, including:sixty-four 3-axial OPMsminiaturised electronicsadaptive helmetfast and accurate system calibrationadvanced noise cancellation techniquesAI-based signal analysisOutlook: Wearable OPM-MEG could open up new areas for neuroscientific research in naturalistic settings and support improved diagnosis and prognosis across a range of neurological and psychiatric disorders."
  },
  "W7241620975": {
   "by": "extract",
