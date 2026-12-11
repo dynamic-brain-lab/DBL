@@ -3,18 +3,18 @@
   "since": 2015,
   "affiliation_pattern": "amsterdam|vumc|vrije universiteit|vu university|\\bvu\\b",
   "members": {
-    "Arjan Hillebrand":      {"orcid": "", "openalex": [], "search": "Arjan Hillebrand"},
-    "Alida A. Gouw":         {"orcid": "", "openalex": [], "search": "Alida A. Gouw"},
-    "Willem de Haan":        {"orcid": "", "openalex": [], "search": "Willem de Haan"},
-    "Anne M. van Nifterick": {"orcid": "", "openalex": [], "search": "Anne van Nifterick"},
-    "Elliz P. Scheijbeler":  {"orcid": "", "openalex": [], "search": "Elliz Scheijbeler"},
-    "Senne Lageman":         {"orcid": "", "openalex": [], "search": "Senne Lageman"},
-    "Annel Koomen":          {"orcid": "", "openalex": [], "search": "Annel Koomen"},
-    "Nadia van der Krogt":   {"orcid": "", "openalex": [], "search": "Nadia van der Krogt"},
-    "Janne J. Luppi":        {"orcid": "", "openalex": [], "search": "Janne J. Luppi"},
-    "Hidde Woerdman":        {"orcid": "", "openalex": [], "search": "Hidde Woerdman"},
-    "Saar van der Wurff":    {"orcid": "", "openalex": [], "search": "Saar van der Wurff"},
+    "Arjan Hillebrand":      {"orcid": "0000-0002-8508-3532", "openalex": [], "search": "Arjan Hillebrand"},
+    "Alida A. Gouw":         {"orcid": "0000-0003-1481-3881", "openalex": [], "search": "Alida A. Gouw"},
+    "Willem de Haan":        {"orcid": "0000-0003-3876-1764", "openalex": [], "search": "Willem de Haan"},
+    "Anne M. van Nifterick": {"orcid": "0000-0003-4069-1099", "openalex": [], "search": "Anne van Nifterick"},
+    "Elliz P. Scheijbeler":  {"orcid": "0000-0002-4582-9563", "openalex": [], "search": "Elliz Scheijbeler"},
+    "Senne Lageman":         {"orcid": "0009-0001-8516-7429", "openalex": [], "search": "Senne Lageman"},
+    "Annel Koomen":          {"orcid": "0009-0005-4361-8403", "openalex": [], "search": "Annel Koomen"},
+    "Nadia van der Krogt":   {"orcid": "", "openalex": ["A5149557769"], "search": "Nadia van der Krogt"},
+    "Janne J. Luppi":        {"orcid": "0000-0002-1341-6238", "openalex": [], "search": "Janne J. Luppi"},
+    "Hidde Woerdman":        {"orcid": "0009-0008-2833-5204", "openalex": [], "search": "Hidde Woerdman"},
+    "Saar van der Wurff":    {"orcid": "0000-0002-3006-4561", "openalex": [], "search": "Saar van der Wurff"},
     "Theodoros Pilitsidis":  {"orcid": "", "openalex": [], "search": "Theodoros Pilitsidis"},
-    "Cees J. Stam":          {"orcid": "", "openalex": [], "search": "Cornelis J. Stam"}
+    "Cees J. Stam":          {"orcid": "0000-0001-9163-7274", "openalex": [], "search": "Cornelis J. Stam"}
   }
 }
