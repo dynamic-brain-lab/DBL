@@ -1,6 +1,6 @@
 /* Collaboration network for the Dynamic Brain Lab site.
    Draws who publishes with whom inside the lab, built from publications.json (the same catalogue
-   as the Publications section) and the member list in pure-members.json.
+   as the Publications section) and the member list in members.json.
    - Each circle is a researcher with at least one paper in the chosen period; its size grows with their number of papers.
    - Each line is a pair who co-authored papers; thicker = more shared papers.
    - Click (or Enter on) a circle to list that person's shared papers, grouped by collaborator.
@@ -300,7 +300,7 @@
 
   /* ---------- load ---------- */
   Promise.all([fetch('publications.json').then(r => { if (!r.ok) throw Error('publications.json'); return r.json(); }),
-               fetch('pure-members.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))])
+               fetch('members.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))])
     .then(([data, members]) => {
       DATA = data.filter(r => Array.isArray(r.members) && r.year);
       const names = Object.keys(members).filter(k => !k.startsWith('_'));

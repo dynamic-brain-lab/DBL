@@ -37,12 +37,12 @@ leaves a work out; under `keep` it brings back something removed by mistake.
 - `since`: first year to include (default 2015).
 - Per member: `orcid`, or `openalex` author ids (several if OpenAlex split one person into more profiles),
   `search` (the name used for searching), or `"skip": true` to keep a hand-written list.
-- Names must match `data-member` in `people.html` and the keys in `pure-members.json`.
+- Names must match `data-member` in `people.html` and the keys in `members.json`.
 - Members who cannot be found (e.g. new PhD candidates with no papers yet) keep any entries
   written by hand in `publications.json`.
 
 ## The network
-- One circle per person in `pure-members.json` (order and names come from there); size = number of papers.
+- One circle per person in `members.json` (order and names come from there); size = number of papers.
 - A line joins two people who share papers; thicker = more shared papers. Click a circle for that
   person's shared papers grouped by collaborator, or a line for the papers of that pair. A period
   filter (all years / last 5 / last 2) is above the graph.

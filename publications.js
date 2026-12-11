@@ -2,7 +2,7 @@
    1. Loads publications.html into #publications-container and builds the searchable catalogue
       from publications.json (kept up to date from OpenAlex by sync_openalex.py).
    2. Builds the per-person publication lists in the team profiles (people.html), for members
-      listed in pure-members.json, once the catalogue has been synced from Pure.
+      listed in members.json, once the catalogue has been synced.
    Labels follow the site language (window.DBL, defined in index.html); both parts re-render
    when the visitor switches language or audience (the 'dbl:view' event). */
 
@@ -103,7 +103,7 @@ function pubSort(a, b) {
     const response = await fetch('publications.json');
     if (!response.ok) throw Error('Catalogue unavailable');
     const data = await response.json();
-    const configResponse = await fetch('pure-members.json');
+    const configResponse = await fetch('members.json');
     if (!configResponse.ok) throw Error('Member configuration unavailable');
     const members = await configResponse.json();
     const synced = data.some(r => r.synced === true || r.pure === true);
