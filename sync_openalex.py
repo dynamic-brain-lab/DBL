@@ -40,6 +40,54 @@ TOPICS = {'tACS': r'\btacs\b|transcranial alternating current', 'TMS': r'\br?tms
           'Brain stimulation': r'stimulation', 'Neural oscillations': r'oscillat|gamma|theta',
           'Electric-field modelling': r'electric.field', 'Neuroimaging': r'neuroimaging|\bmri\b',
           'Parkinson’s disease': r'parkinson', 'Multiple sclerosis': r'multiple sclerosis'}
+# Keywords for the "How our topics connect" network on the site (network.js gives each a Dutch name and a group).
+# Matched against the title and the keywords OpenAlex assigns to the paper. A paper can have several.
+KEYWORDS = {
+    # methods
+    'MEG': r'\bmeg\b|magnetoencephalogra',
+    'OPM-MEG': r'optically.pumped|\bopms?\b',
+    'EEG': r'\beeg\b|electroencephalogra',
+    'Functional connectivity': r'functional connectivity|functional (brain )?networks?|phase lag|amplitude envelope|'
+                               r'effective connectivity|directed connectivity|transfer entropy|synchroni[sz]|coherence',
+    'Structural connectivity': r'structural connectivity|structural (brain )?networks?|structural connectome|'
+                               r'diffusion (tensor|mri|weighted)|white matter|tractograph',
+    'Network topology': r'minimum spanning tree|topolog|graph theor|centrality|\bhubs?\b|small.world|leaf fraction|'
+                        r'modularity|rich.club|complex networks?',
+    'Brain rhythms': r'oscillat|(alpha|beta|theta|delta|gamma)[ -](band|power|activity|rhythm)|spectral|'
+                     r'dominant frequency|slowing|frequency band',
+    'Source localisation': r'source locali|beamform|virtual electrode|source reconstruct|inverse (problem|solution)',
+    'Computational modelling': r'neural mass|computational model|whole.brain model|spreading model|in silico|simulat|'
+                               r'model(l)?ing|digital twin',
+    'Brain stimulation': r'stimulation|\br?tms\b|\btacs\b|\btdcs\b|neuromodulat',
+    'Machine learning': r'machine learning|deep learning|graph neural|classifier|artificial intelligence',
+    'Blood & CSF biomarkers': r'cerebrospinal|\bcsf\b|plasma|blood.based|amyloid|\bp?-?tau\b|neurofilament',
+    'Resting state': r'resting.state',
+    # conditions
+    'Alzheimer’s disease': r'alzheimer',
+    'Dementia': r'dementia|frontotemporal|lewy',
+    'Cognitive decline': r'cognitive (impairment|decline)|\bmci\b|\bscd\b',
+    'Epilepsy': r'epilep|seizure|ictal',
+    'Brain tumours': r'glioma|tumou?r|meningioma|brain cancer',
+    'Parkinson’s disease': r'parkinson',
+    'Multiple sclerosis': r'multiple sclerosis',
+    'ALS': r'amyotrophic lateral|\bals\b|motor neuron disease',
+    'Delirium & consciousness': r'delirium|intensive care|\bicu\b|\bcoma\b|consciousness|anesthe|anaesthe',
+    'Psychiatry & addiction': r'depress|schizophren|obsessive|psychiatr|\bocd\b|psychosis|smok|craving|addict',
+    'Cerebral palsy & spasticity': r'cerebral palsy|spastic|rhizotomy',
+    # themes
+    'Excitation–inhibition': r'excitat|hyperexcitab|e/i (balance|ratio)|inhibitory',
+    'Cognition': r'cognitive (performance|function)|memory|executive function|attention|cognition|neuropsycholog',
+    'Prognosis': r'prognos|predict|outcome|progression|follow.up|longitudinal',
+    'Neurosurgery': r'surger|surgical|resection|preoperative|intraoperative',
+    'Children': r'p(a)?ediatric|child|infant|neonat|preterm|adolescen',
+    'Ageing': r'\bag(e)?ing\b|older adults|elderly|lifespan',
+}
+
+
+def keywords_for(title, openalex_keywords):
+    text = ' | '.join([title] + [k.get('display_name') or '' for k in openalex_keywords or []])
+    return [k for k, p in KEYWORDS.items() if re.search(p, text, re.I)]
+
 ABSTRACT_CODE = re.compile(r'^\[?\s*([A-Z]{1,3})\s?[\-‐–]?\s?(\d+(?:[.\-‐–][\dA-Za-z]+)*)\s*\]?\s*(:?)\s')
 STRONG_CODES = {'PO', 'PL', 'IC', 'EP', 'FV', 'OP', 'OC', 'SY'}
 PARTICLES = {'van', 'der', 'de', 'den', 'het', 'ten', 'ter', 'te', 'von', 'la', 'le', 'du', 'da', 'di'}
@@ -302,7 +350,7 @@ def main(dry_run=False):
                 page = get('/works', filter=','.join(filters + [f'{field}:' + '|'.join(values[start:start + 50])]),
                            per_page=200, cursor=cursor,
                            select='id,doi,title,display_name,publication_year,publication_date,type,'
-                                  'primary_location,biblio,authorships,abstract_inverted_index')
+                                  'primary_location,biblio,authorships,abstract_inverted_index,keywords')
                 for w in page['results']:
                     works[w['id']] = w
                 cursor = page['meta'].get('next_cursor') if page['results'] else None
@@ -343,6 +391,7 @@ def main(dry_run=False):
         row = dict(title=title, year=w['publication_year'], date=w.get('publication_date') or '',
                    url=link(w), source=source_line(w), members=members,
                    topics=[t for t, p in TOPICS.items() if re.search(p, title, re.I)] or ['Other'],
+                   keywords=keywords_for(title, w.get('keywords')),
                    openalex=short_id(w['id']), synced=True)
         summary = summarise(summaries, short_id(w['id']), title, abstract_text(w.get('abstract_inverted_index')))
         if summary and summary.get('en'):
