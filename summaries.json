@@ -1,0 +1,758 @@
+{
+ "W1914540552": {
+  "by": "extract",
+  "en": "In conclusion, we observed decreasing functional connectivity in the posterior regions, together with a shifted hub location from posterior to central regions with increasing AD severity."
+ },
+ "W1949464660": {
+  "by": "extract",
+  "en": "Functional networks of dementia with Lewy bodies patients are characterized by decreased connectivity strength and a loss of network efficiency and hubs."
+ },
+ "W1979312837": {
+  "by": "extract",
+  "en": "Our results therefore not only indicate that clusters can be found in MSTs, but also that the MSTs contain information about the underlying clusters of the original weighted network."
+ },
+ "W2127641670": {
+  "by": "extract",
+  "en": "MEG localization of sensorimotor cortex activation was more successful for the hand compared to the foot."
+ },
+ "W2216897486": {
+  "by": "extract",
+  "en": "These differences are more notable in clinical than in subclinical subjects with psychotic experiences."
+ },
+ "W2257375677": {
+  "by": "extract",
+  "en": "Even though similar overall properties for the structure-function mapping are found for different functional modalities, our results indicate that the structure-function relationship is modality dependent."
+ },
+ "W2292853453": {
+  "by": "extract",
+  "en": "Our results indicate that a complete understanding of the electrophysiological basis of RSNs goes beyond simple frequency-specific analysis, and further exploration of non-linear and cross-frequency interactions will shed new light on distributed network connectivity, and its perturbation in pathology."
+ },
+ "W2309442902": {
+  "by": "extract",
+  "en": "This article is aimed at addressing all the different issues by providing for each of them an updated review of the literature and evidence, with practical recommendations."
+ },
+ "W2311303842": {
+  "by": "extract",
+  "en": "Our results provide evidence that large-scale resting-state patterns of information flow in the human brain form frequency-dependent reentry loops that are dominated by flow from parieto-occipital cortex to integrative frontal areas in the higher-frequency bands, which is mirrored by a theta band anterior-to-posterior flow."
+ },
+ "W2345475267": {
+  "by": "extract",
+  "en": "The present work suggests that both PLI and AEC depend on epoch length and that this has an impact on the reconstructed network topology, particularly at the scalp-level."
+ },
+ "W2371711577": {
+  "by": "extract",
+  "en": "We confirm that brain network connectivity shows quantitative changes across the life span and additionally demonstrate parallel qualitative changes in the connectivity pattern."
+ },
+ "W2397130986": {
+  "by": "extract",
+  "en": "By mobilizing a contested and obsolete psychiatric concept as a title for a painting, the subject itself is mystified and the effect on the viewer of the painting is not only disorienting, but also ethically problematic."
+ },
+ "W2402972377": {
+  "by": "extract",
+  "en": "Legal scholars may also encounter problems when applying contemporary concepts to past atrocities."
+ },
+ "W2404819667": {
+  "by": "extract",
+  "en": "We postulate that this novel approach using virtual electrodes can be used in future research to quantify functional interactions between the hippocampi and cortical areas."
+ },
+ "W2468478141": {
+  "by": "extract",
+  "en": "Collectively, our findings point to a less efficient network configuration in dyslexics relative to the more proficient configuration in the control group."
+ },
+ "W2473143713": {
+  "by": "extract",
+  "en": "Higher scores on baseline MMSE were the only neuropsychological predictors of NI after 10 years."
+ },
+ "W2513920758": {
+  "by": "extract",
+  "en": "DISCUSSION: Quantitative EEG has a higher discriminating value than the combination of the other multimodal variables in the differentiation between DLB and AD."
+ },
+ "W2514924894": {
+  "by": "extract",
+  "en": "In conclusion, event-related beamformers provide a useful alternative to equivalent-current dipole models in localisation of auditory evoked responses."
+ },
+ "W2531841142": {
+  "by": "extract",
+  "en": "MEG in randomized controlled trials is feasible but its value to disclose intervention effects of Souvenaid in mild AD patients needs to be studied further."
+ },
+ "W2547334805": {
+  "by": "extract",
+  "en": "We confirmed previous findings of functional isolation in the gamma-band and found a first proof of functional integration in the FR-band network of channels covering presumed epileptogenic tissue."
+ },
+ "W2551722370": {
+  "by": "extract",
+  "en": "Identifying hubs noninvasively before surgery is a valuable approach with the potential of indicating the epileptogenic zone in patients without interictal abnormalities."
+ },
+ "W2567223657": {
+  "by": "extract",
+  "en": "The increased connectivity might be a maladaptive phenomenon caused by disinhibition of neurons which may explain the direction of the results."
+ },
+ "W2586940689": {
+  "by": "extract",
+  "en": "In summary, dynamic hub load relates to cognitive functioning in patients undergoing lesion resection: postoperative cognitive decline can be tracked and even predicted using dynamic hub load, suggesting it may be used as a prognostic marker for tailored treatment planning."
+ },
+ "W2592476491": {
+  "by": "extract",
+  "en": "The virtual trial approach might become what both dementia and connectivity researchers have been waiting for: a versatile tool that turns our growing connectome knowledge into clinical predictions."
+ },
+ "W2597055301": {
+  "by": "extract",
+  "en": "Overall, our multiplex network study provides an effective framework to integrate the frequency-specific networks with different frequency patterns and reveal neuropathological mechanism of hub disruption in Alzheimer's disease."
+ },
+ "W2598117906": {
+  "by": "extract",
+  "en": "These findings suggest that research on preclinical markers for Alzheimer disease should take the continuum of CSF amyloid β1-42 levels within the normal range into account."
+ },
+ "W2608456900": {
+  "by": "extract",
+  "en": "As an exploratory study, we may conclude that: (1) the increases and decreases observed in PLI values in lower and upper alpha bands in MCI patients may be interpreted as a dual pattern of disconnection and aberrant functioning; (2) network measures are in line with connectivity findings, indicating a lower efficiency of the brain networks in MCI patients; (3) the MST centrality measures are more sensitive to detect subtle differences in the functional brain networks in MCI than traditional graph theoretical metrics."
+ },
+ "W2612332867": {
+  "by": "extract",
+  "en": "Hum Brain Mapp 38:4019-4033, 2017. © 2017 Wiley Periodicals, Inc."
+ },
+ "W2616690320": {
+  "by": "extract",
+  "en": "Our results showed that lower levels of serum IGF-1 relate to a globally less integrated functional network in the beta and theta band."
+ },
+ "W2641279378": {
+  "by": "extract",
+  "en": "We conclude that AD pathology may affect the flow of information between brain regions, particularly from posterior hub regions, and that changes in the information flow in the beta band indicate an aspect of the pathophysiological process in AD."
+ },
+ "W2663530779": {
+  "by": "extract",
+  "en": "Our method requires minimal user effort and is easily applicable in a clinical setting."
+ },
+ "W2739150733": {
+  "by": "extract",
+  "en": "These results suggest that visual cortex FC more than activity alters in the presence of MSON, which may guide the understanding of FC plasticity effects following MSON."
+ },
+ "W2742650929": {
+  "by": "extract",
+  "en": "A clustering based on this motif exposes a spatially coherent yet frequency-dependent sub-division between the posterior, occipital and frontal brain regions."
+ },
+ "W2745451165": {
+  "by": "extract",
+  "en": "Since MZ twin pairs are genetically identical these results suggest a high genetic contribution to MEG-based EC patterns, leading to large similarities in brain connectivity patterns between two individuals even after 60 years of life or more."
+ },
+ "W2759472391": {
+  "by": "extract",
+  "en": "The present approach may help to explore therapeutic effects aimed at preserving or restoring neuronal network integrity and contribute to better-informed intervention choices in future clinical trials in AD."
+ },
+ "W2763902125": {
+  "by": "extract",
+  "en": "DISCUSSION: These findings indicate that there is no (systematic) bias or inconsistency between template and native MRI co-registration of MEG."
+ },
+ "W2775053725": {
+  "by": "extract",
+  "en": "In particular, we show how strategic and essentialist silences as well as denial (literal, interpretative, implicatory) feature in political debates about human rights and political violence."
+ },
+ "W2790125319": {
+  "by": "extract",
+  "en": "Kurtosis beamforming may provide additional value when spikes are not clearly discernible on the sensors and support ECD localizations when dipoles are scattered."
+ },
+ "W2790780660": {
+  "by": "extract",
+  "en": "We conclude that the MST provides an elegant and straightforward approach to analyze structural brain networks, and to test network topological features of individual subjects in comparison to empirical null models."
+ },
+ "W2792510705": {
+  "by": "extract",
+  "en": "Insufficient attention to these aspects likely explains contradictory findings in multiple sclerosis functional imaging studies so far."
+ },
+ "W2793237966": {
+  "by": "extract",
+  "en": "Selective p38α inhibition in patients with early AD may improve episodic memory and potentially impact β-amyloid production."
+ },
+ "W2805042218": {
+  "by": "extract",
+  "en": "Our findings show that spectral and functional connectivity properties of non-invasively obtained MEG-VEs match those of invasive SEEG recordings, and can characterize the SOZ."
+ },
+ "W2805348608": {
+  "by": "extract",
+  "en": "The findings suggest a role of sleep-wake rhythm fragmentation in age-related medial temporal lobe atrophy, that might in part be prevented or reversible."
+ },
+ "W2810418980": {
+  "by": "extract",
+  "en": "It suggests that EEG slowing in DLB is influenced more by the α-synucleinopathy, or the associated cholinergic deficit, than by amyloid and tau pathology."
+ },
+ "W2881907413": {
+  "by": "extract",
+  "en": "These results suggest that long-range oscillatory coupling supports post-feedback updating of stimulus processing."
+ },
+ "W2883941759": {
+  "by": "extract",
+  "en": "Moreover, PLI could be used to develop biomarkers for brain maturation and expose segregation processes in the neonatal brain."
+ },
+ "W2885962237": {
+  "by": "extract",
+  "en": "All four metrics localized the resection area but did not distinguish between surgery outcome groups, demonstrating that metrics derived from interictal MEG correspond to expert consensus based on several presurgical evaluation modalities, but do not yet localize the epileptogenic zone."
+ },
+ "W2886692233": {
+  "by": "extract",
+  "en": "A rich baseline dataset of cognitively normal elderly individuals has been established to estimate risk factors and biomarkers for amyloid pathology and future cognitive decline."
+ },
+ "W2887092549": {
+  "by": "extract",
+  "en": "Lower levels of peritumor and global oscillatory brain activity are related to lower NLGN3 expression and longer PFS, corroborating preclinical research."
+ },
+ "W2888986025": {
+  "by": "extract",
+  "en": "Finally, the current results extend our previous findings on children."
+ },
+ "W2891717414": {
+  "by": "extract",
+  "en": "This study shows that cognitive functioning is correlated with functional connectivity in the default mode network and hub-pathology in WHO grade I meningioma patients."
+ },
+ "W2895561940": {
+  "by": "extract",
+  "en": "qEEG measures reflecting EEG slowing, particularly decreased dominant frequency and increased θ power, correlate with cognitive impairment and predict future cognitive deterioration. qEEG could provide reliable and widely available biomarkers for nonmotor disease severity and progression in PD, potentially promoting early diagnosis of nonmotor symptoms and an objective monitoring of progression."
+ },
+ "W2895816045": {
+  "by": "extract",
+  "en": "The maximal tolerated dose of PQ912 has been identified and the results support future studies at still lower doses reaching > 50% target occupancy, a longer up-titration phase to potentially induce adaptation and longer treatment periods to confirm the early signals of efficacy as seen in this study."
+ },
+ "W2901559245": {
+  "by": "extract",
+  "en": "There is a clinically relevant slowing of neuronal activity in MS patients in parietotemporal cortical areas and the thalamus, strongly related to cognitive impairment."
+ },
+ "W2902480995": {
+  "by": "extract",
+  "en": "TRIAL REGISTRATION: Nederlands Trial Register NTR5867 ."
+ },
+ "W2904081748": {
+  "by": "extract",
+  "en": "Our results suggest that the TPs, which are involved early in AD pathology and belong to the memory circuitry, have an altered role in the functional network in aMCI."
+ },
+ "W2914349016": {
+  "by": "extract",
+  "en": "In hindsight, the multinational corporation they represented can, therefore, be viewed as ‘silently complicit’."
+ },
+ "W2915663776": {
+  "by": "extract",
+  "en": "Global functional connectivity is lower in patients with IDH-wt diffuse glioma compared to patients with IDH-mut diffuse glioma."
+ },
+ "W2920980233": {
+  "by": "extract",
+  "en": "of future studies, which is essential for a better understanding of the disease process itself and the pathophysiological mechanisms underlying specific PD symptoms, as well as for the potential to use MEG in clinical care."
+ },
+ "W2921332207": {
+  "by": "extract",
+  "en": "In conclusion, a subset of PD patients with only VH showed slowing of MEG-based resting-state brain activity with an increase in theta activity, and a concomitant decrease in beta and gamma activity, which could indicate central cholinergic dysfunction as underlying mechanism of VH in PD."
+ },
+ "W2929359491": {
+  "by": "extract",
+  "en": "Decreased connectivity strength and efficiency appear to characterize structural brain networks of patients at risk for delirium, possibly impairing the functional network, while functional network disintegration seems to be a final common pathway for the syndrome."
+ },
+ "W2946343356": {
+  "by": "extract",
+  "en": "Our results suggest that patients with AD (and MCI subjects to a lesser degree) show less variation in neuronal connectivity during resting-state, supporting the notion that dFC can be found at the EEG time scale and is abnormal in the MCI-AD continuum."
+ },
+ "W2946603155": {
+  "by": "extract",
+  "en": "Despite the different levels of light sedation with midazolam and propofol, similar changes in power were found."
+ },
+ "W2949246791": {
+  "by": "extract",
+  "en": "Stroboscopic light effects during EDM concerts occurring in darkness probably more than triple the risk of epileptic seizures."
+ },
+ "W2950423309": {
+  "by": "extract",
+  "en": "These findings suggest that the topology of resting-state functional networks in ALS is affected by the disease in relation to disability."
+ },
+ "W2952105217": {
+  "by": "extract",
+  "en": "drawn regarding the topology of the underlying networks should, ideally, not depend on the approach."
+ },
+ "W2958152515": {
+  "by": "extract",
+  "en": "We conclude that fixed sliding window approaches for connectivity can detect modulations of connectivity, but mostly if the underlying dynamics operate on moderate to slow timescales."
+ },
+ "W2969375669": {
+  "by": "extract",
+  "en": "By no means intended as a review of the current state of the field, it is instead meant as a conversation starter and source of inspiration to others."
+ },
+ "W2978669281": {
+  "by": "extract",
+  "en": "Due to the universal character of phase transitions and noise robustness of TDA, our findings open perspectives toward establishing reliable topological and geometrical markers for group and possibly individual differences in functional brain network organization."
+ },
+ "W2998874533": {
+  "by": "extract",
+  "en": "Our findings suggest that postoperative broadband power is of additional value in predicting PFS beyond already known predictors."
+ },
+ "W3008045547": {
+  "by": "extract",
+  "en": "Beyond the local effects of DBS in and around the STN, functional connectivity changes in these frequency bands might therefore be considered as \"pro-kinetic\"."
+ },
+ "W3008934075": {
+  "by": "extract",
+  "en": "Functional impairment seems to be associated with decreased alpha connectivity strength."
+ },
+ "W3011252852": {
+  "by": "extract",
+  "en": "A number of emerging biomarkers are able to measure synapse injury and loss in the brain and may correlate with cognitive function in AD."
+ },
+ "W3017557395": {
+  "by": "extract",
+  "en": "Taken together, these results provide an important step towards unification of existing theories regarding the structure-function relationships in brain networks."
+ },
+ "W3021674356": {
+  "by": "extract",
+  "en": "We confirm our theoretical results with several numerical simulations."
+ },
+ "W3023471755": {
+  "by": "extract",
+  "en": "Our study is one of the first to apply task-based measures of MEG network synchronisation in paediatric epilepsy, and we propose that these measures of functional connectivity and node centrality could be used as tools to identify critical regions of the language network prior to epilepsy surgery."
+ },
+ "W3024911455": {
+  "by": "extract",
+  "en": "This study shows that patients with migraine have a different network topology in the resting state compared with healthy controls, whereby specific brain areas have altered topological roles in a frequency-specific manner."
+ },
+ "W3028680406": {
+  "by": "extract",
+  "en": "This study supports the hypothesis that brain changes in DM1 give rise to disrupted functional network organization, as modelled with EEG-based networks."
+ },
+ "W3030404085": {
+  "by": "extract",
+  "en": "The choice of functional connectivity measure and frequency band can have a large impact on the outcome of EEG studies in AD."
+ },
+ "W3033909015": {
+  "by": "extract",
+  "en": "These results suggest that 9-10 years after birth, the effects of the degree of prematurity can be observed in terms of alterations in functional brain activity and that motor deficits are associated with decreases in relative upper alpha power."
+ },
+ "W3036065272": {
+  "by": "extract",
+  "en": "Routine MEG may provide additional value during the initial diagnosis of epilepsy."
+ },
+ "W3041993762": {
+  "by": "extract",
+  "en": "Profound EEG abnormalities are already present in the prodromal stage of DLB and have diagnostic and prognostic value."
+ },
+ "W3081392018": {
+  "by": "extract",
+  "en": "It advocates further fundamental and clinical research on the role of increased beta band connectivity in the development of neurological deficits after severe brain injury."
+ },
+ "W3082765177": {
+  "by": "extract",
+  "en": "We conclude that functional networks in patients prone to psychosis have different signatures for chronic SCZ patients and SCP compared to euthymic BD patients, with a limited role for medication."
+ },
+ "W3112170867": {
+  "by": "extract",
+  "en": "of EEG in OAMD more carefully."
+ },
+ "W3113260795": {
+  "by": "extract",
+  "en": "The level of functional brain network integration was an independent predictive marker of cognitive decline, in addition to the severity of structural damage."
+ },
+ "W3114249752": {
+  "by": "extract",
+  "en": "The present observations suggest that apathy after STN-DBS is not necessarily related to dose reductions of dopaminergic medication, but may be an effect of the stimulation itself."
+ },
+ "W3127574616": {
+  "by": "extract",
+  "en": "These results indicate that in Alzheimer's disease, tau pathology is closely associated with reduced synaptic density and synaptic dysfunction."
+ },
+ "W3130240379": {
+  "by": "extract",
+  "en": "These results show evidence that AD progression is associated with alterations in meta-state switching, and a degradation of dynamic brain flexibility."
+ },
+ "W3132121723": {
+  "by": "extract",
+  "en": "Baseline data of our prospective DLB cohort show clinically relevant associations between symptomatology and disease burden."
+ },
+ "W3133384732": {
+  "by": "extract",
+  "en": "These findings highlight the importance of extensive functional repertoires for correct behaviour."
+ },
+ "W3138612498": {
+  "by": "extract",
+  "en": "The approach of using reduced EC as a surrogate for simulating seizure propagation can suggest more restrictive resection strategies, whilst obtaining an almost optimal effect on reducing seizure propagation, by taking into account the unique topology of individual structural brain networks of patients."
+ },
+ "W3140215268": {
+  "by": "extract",
+  "en": "Patients with dementia due to AD and visually normal EEG recordings showed a milder clinical presentation and had a milder disease progression compared to patients with an abnormal EEG."
+ },
+ "W3157040113": {
+  "by": "extract",
+  "en": "Glioma patients show non-local network disturbances."
+ },
+ "W3161775984": {
+  "by": "extract",
+  "en": "We conclude that mammalian dynamins organize DCV fusion sites, downstream of αSNAP, by regulating the equilibrium between fusogenic and non-fusogenic syntaxin-1 promoting its availability for SNARE (SNAP receptor) complex formation and DCV exocytosis."
+ },
+ "W3165858085": {
+  "by": "extract",
+  "en": "We suggest that focusing on the integration of neurophysiological aspects of AD at the micro-, meso- and macroscale, with the support of computational network modeling, can unite fundamental and clinical knowledge, provide a general framework, and suggest rational therapeutic targets."
+ },
+ "W3168789068": {
+  "by": "extract",
+  "en": "Our results lay the ground for the use of the promising multilayer framework in this field with more-informed and justified interlayer connections."
+ },
+ "W3192588028": {
+  "by": "extract",
+  "en": "We demonstrated consistent neurophysiological findings in healthy subjects over a time span of seven years, despite using data recorded on different MEG systems and different implementations of the analysis pipeline."
+ },
+ "W3199380789": {
+  "by": "extract",
+  "en": "Longitudinal studies in more homogeneous subgroups of glioma patients are necessary to further explore the clinical potential of non-invasively measured brain activity."
+ },
+ "W3200891322": {
+  "by": "extract",
+  "en": "DISCUSSION: MEG has been implemented successfully in the workup of memory clinic patients and has value in diagnostic decision-making."
+ },
+ "W3202060796": {
+  "by": "extract",
+  "en": "Impaired saccadic eye movements were related to functional connectivity of the oculomotor network and clinical performance in MS."
+ },
+ "W3203192901": {
+  "by": "extract",
+  "en": "We conclude that individual differences in cognitively relevant functional network integration of a DMN region are mirrored by differences in cellular integrative properties of this region in TLE patients."
+ },
+ "W3207274129": {
+  "by": "extract",
+  "en": "Alpha- and beta-band FC measured by AEC-c correlates with cognitive load-related modulation, with subtle medial temporal lobe atrophy, and with the disruption of hippocampal fiber integrity in the earliest stages of cognitive decline."
+ },
+ "W3211751537": {
+  "by": "extract",
+  "en": "Diagnostic profiles could provide an intuitive tool to clinicians and may facilitate implementation of the classifier in the memory clinic."
+ },
+ "W3214060876": {
+  "by": "extract",
+  "en": "This pattern suggests a role of theta oscillations in dyslexia and may reflect differences in task engagement between the groups, although robust correlations between MST metrics and performance indices were lacking."
+ },
+ "W3215598008": {
+  "by": "extract",
+  "en": "Sleep improvements have also been found in insomnia patients after standard E-NFT, although these subjective sleep improvements may likely depend on unspecific E-NFT training effects."
+ },
+ "W3215737119": {
+  "by": "extract",
+  "en": "Our results shed new light on the neural underpinnings of cognitive functioning in the oldest-old population and indicate that cognitive performance and cognitive reserve may have distinct spectral electrophysiological substrates."
+ },
+ "W3216247142": {
+  "by": "extract",
+  "en": "Nicole onderzocht het nut van hoog-frequente oscillaties in zowel oppervlakte-EEG, magneto-encephalogram en intra-operatief elektrocorticogram voor diagnostiek en behandeling van epilepsie en kwam hierbij tot een aantal relevante conclusies."
+ },
+ "W4200382783": {
+  "by": "extract",
+  "en": "of the results is limited by heterogeneity in study design and populations."
+ },
+ "W4200462659": {
+  "by": "extract",
+  "en": "The JPEinv is therefore a potential biomarker for early-stage AD that should be explored in larger studies."
+ },
+ "W4206429080": {
+  "by": "extract",
+  "en": "Long-range structure-function coupling was stronger in CI MS compared to HCs, but more research is needed to further explore this measure as biomarkers in MS."
+ },
+ "W4210479538": {
+  "by": "extract",
+  "en": "Moreover, the results showed the ability of the methodology to find meaningful and task-relevant changes in dynamic connectivity and pathology-related group differences."
+ },
+ "W4211265486": {
+  "by": "extract",
+  "en": "In conclusion, MEG in early symptomatic ALS patients shows resting-state functional connectivity changes in frontal, limbic and subcortical regions that overlap considerably with bvFTD."
+ },
+ "W4214562206": {
+  "by": "extract",
+  "en": "For MEG, the AEC-c is a sensitive and reproducible metric, able to distinguish FC differences between patients with AD dementia and cognitively healthy controls."
+ },
+ "W4220705771": {
+  "by": "extract",
+  "en": "In this MEG study, we detected oscillatory abnormalities of the hippocampi in prodromal AD patients."
+ },
+ "W4220720216": {
+  "by": "extract",
+  "en": "Contradicting findings remain in the inconclusive literature of MST brain network studies, but some trends were seen: (1) a more linelike organization characterizes neurodegenerative disorders across pathologies, and is associated with symptom severity and disease progression; (2) neurophysiological studies in epilepsy show frequency band specific MST alterations that normalize after successful treatment; and (3) less efficient MST topology in alpha band is found across disorders associated with attention impairments."
+ },
+ "W4220786847": {
+  "by": "extract",
+  "en": "MEG-based networks can provide a good approximation of structural connectivity for computational models of seizure propagation, and facilitate their clinical use."
+ },
+ "W4282036606": {
+  "by": "extract",
+  "en": "Our results show that even at short timescales, phase and amplitude connectivity can partly be expressed by structural eigenmodes, but hardly by direct structural connections."
+ },
+ "W4282837871": {
+  "by": "extract",
+  "en": "Drowsiness during eyes-closed resting-state MEG recordings is present in the majority of epochs, despite the instructions to stay awake."
+ },
+ "W4287218998": {
+  "by": "extract",
+  "en": "Using a computational brain network model, we link findings from different scales and models and support the hypothesis of early-stage neuronal hyperactivity underlying E/I imbalance and whole-brain network dysfunction in prodromal AD."
+ },
+ "W4288095998": {
+  "by": "extract",
+  "en": "Our findings provide new insights on the mechanistic understanding of neuromodulatory effects of DBS of the central thalamus in humans and suggest that DBS can re-activate dormant functional brain networks, but that the severely injured stimulated brain still lacks the ability to serve cognitive demands."
+ },
+ "W4289638758": {
+  "by": "extract",
+  "en": "These results are, amongst others, in support of the GNW theory and the mesocircuit hypothesis, underpinning the role of time-resolved thalamo-cortical connections and metastability in the recovery of consciousness."
+ },
+ "W4296703279": {
+  "by": "extract",
+  "en": "In conclusion, gliomas more frequently occur in cortical brain regions with intrinsically higher activity levels, suggesting that more active regions are more vulnerable to glioma development."
+ },
+ "W4303984605": {
+  "by": "extract",
+  "en": "Our results indicate the olivo-cerebellar circuit to be affected at rest."
+ },
+ "W4304956815": {
+  "by": "extract",
+  "en": "Overall, our results show the importance of FPN integration for EF and underline the promise of the multilayer framework toward better understanding cognitive functioning."
+ },
+ "W4313453320": {
+  "by": "extract",
+  "en": "By testing different hypotheses, we show that hyperactivation and frequency slowing are not due to the topological interactions between different regions but are mostly the result of local neurotoxicity induced by amyloid-β and tau protein."
+ },
+ "W4316022660": {
+  "by": "extract",
+  "en": "This work underlines the added value of FC simulations using individual instead of group-averaged SC for this particular computational model and could aid in a better understanding of mechanisms underlying individual functional network trajectories."
+ },
+ "W4316022744": {
+  "by": "extract",
+  "en": "Overall, our findings indicate that spreading models based on patient-specific MEG connectivity can be used to predict surgical outcomes, with better fit results and greater reduction on seizure propagation linked to higher likelihood of seizure freedom after surgery."
+ },
+ "W4317749959": {
+  "by": "extract",
+  "en": "In conclusion, in this largest antipsychotic- naïve EEG sample to date in FEP patients, we found no differences in macroscale EEG characteristics between patients with FEP and healthy controls."
+ },
+ "W4328125659": {
+  "by": "extract",
+  "en": "Wearable MEG thus provides an unprecedented opportunity for epilepsy, and given its patient-friendliness, we envisage that it will not only be used for presurgical evaluation of epilepsy patients, but also for diagnosis after a first seizure."
+ },
+ "W4360942120": {
+  "by": "extract",
+  "en": "Neuronal slowing and altered rsFC can be considered cognitive markers in MS."
+ },
+ "W4366084164": {
+  "by": "extract",
+  "en": "However, multilayer integration did not predict postoperative changes in executive functioning, which together with the fact that this correlate is also found in health and other diseases, limits its specific clinical relevance in glioma."
+ },
+ "W4372782057": {
+  "by": "extract",
+  "en": "of fE/I results."
+ },
+ "W4375955281": {
+  "by": "extract",
+  "en": "Our results suggest that spectral measures are promising candidates in the search for non-invasive markers of both early-stage PD and of the ongoing disease process."
+ },
+ "W4376273323": {
+  "by": "extract",
+  "en": "was supported by fitting the model to empirical data."
+ },
+ "W4376643596": {
+  "by": "extract",
+  "en": "We demonstrate for the first time that stimulation of the dorsolateral (motor) STN in PD patients is associated with lower low-beta power values in the motor cortex."
+ },
+ "W4379600994": {
+  "by": "extract",
+  "en": "These results suggest that in addition to structural connections, functional connections play an important role in tau spread, and highlight that neuronal dynamics play a key role in promoting this pathological process."
+ },
+ "W4385250191": {
+  "by": "extract",
+  "en": "This study shows that very preterm born adolescents may have altered functional connectivity and brain network organization in the beta frequency band."
+ },
+ "W4386047906": {
+  "by": "extract",
+  "en": "Both mice and humans carrying APP and/or PSEN1 mutations show abnormal neurophysiological activity, but several measures do not translate one-to-one between species."
+ },
+ "W4386388322": {
+  "by": "extract",
+  "en": "These results suggest that abnormal functional connectivity and signal variability, as previously reported in patients across the AD continuum, can inform us about altered E-I ratios."
+ },
+ "W4386836873": {
+  "by": "extract",
+  "en": "Our exploratory, cross-sectional study suggests small but significant associations between single and multi-class use of antidepressants, antipsychotics and benzodiazepines and macroscale rsEEG functional connectivity and network topology characteristics."
+ },
+ "W4387244273": {
+  "by": "extract",
+  "en": "SDR is a feasible treatment option in carefully selected children with HSP, especially in walking patients."
+ },
+ "W4387398442": {
+  "by": "extract",
+  "en": "Early and reliable detection of hub pathology and disturbed connectivity in Alzheimer's disease with imaging and neurophysiological techniques opens up opportunities to detect patients with a network hyperexcitability profile, who could benefit from treatment with anti-epileptic drugs."
+ },
+ "W4387779790": {
+  "by": "extract",
+  "en": "Resting-state EEG measures could facilitate early detection of treatment effects on neuronal function in AD patients."
+ },
+ "W4390938755": {
+  "by": "extract",
+  "en": "Follow-up studies will compare the general predictions to personalized virtual models and validate them with tDCS-magnetoencephalography (MEG) in a clinical AD patient cohort."
+ },
+ "W4391263499": {
+  "by": "extract",
+  "en": "Brain network function predicted better cognitive goal achievement after MBCT and CRT, and IPS improvements after MBCT."
+ },
+ "W4391310380": {
+  "by": "extract",
+  "en": "Our results show that individualised computational models may inform surgical planning by suggesting alternative resections and providing information on the likelihood of a good outcome after a proposed resection."
+ },
+ "W4391495498": {
+  "by": "extract",
+  "en": "Met deze modellen willen we de uitkomst van epilepsiechirurgie voorspellen, en uiteindelijk verbeteren."
+ },
+ "W4391512402": {
+  "by": "extract",
+  "en": "Our results indicate that pathological activity and connectivity co-localize in a complex manner in glioma."
+ },
+ "W4391541373": {
+  "by": "extract",
+  "en": "The presence of hyperconnectivity after brain injury may be a possible future marker for a patient's responsiveness for restorative interventions, such as DBS, and suggests that lower degrees of overall brain synchronization may be conducive to cognition and behavioral responsiveness."
+ },
+ "W4391545845": {
+  "by": "extract",
+  "en": "In addition to use of a single dose regimen of neflamapimod (40mg TID), key distinctions between phase 2b and phase 2a include RewinD-LB (1) excluding patients with AD co-pathology, (2) having CDR-SB as the primary endpoint, and (3) having MRI studies to evaluate effects on basal forebrain atrophy."
+ },
+ "W4391613928": {
+  "by": "extract",
+  "en": "Our findings may be cautiously interpreted as aberrant itch processing, and suggest involvement of the central nervous system in the aetiology of SD."
+ },
+ "W4393990413": {
+  "by": "extract",
+  "en": "Neurophysiologic events due to IOHFT were common, with the majority in patients with NMS."
+ },
+ "W4397000083": {
+  "by": "extract",
+  "en": "Novel FC measures, which are better in detecting rapid fluctuations in neural activity and connectivity, may be superior to well-known measures such as the AECc and PLI in detecting early phase neurophysiological abnormalities and in particular NH in AD."
+ },
+ "W4399028820": {
+  "by": "extract",
+  "en": "Our findings suggest that RPP after propofol discontinuation could be propofol-related."
+ },
+ "W4401218694": {
+  "by": "extract",
+  "en": "CT1812 improved established EEG markers of spontaneous brain activity (spectral power, functional connectivity) in patients with mild-to-moderate AD, suggesting improved neuronal/synaptic function within a 4-week timespan."
+ },
+ "W4401974951": {
+  "by": "extract",
+  "en": "Our results indicate that the network topology of cognitively unimpaired individuals with elevated plasma phosphorylated tau231 levels, a marker of Alzheimer's disease pathology and amyloid-β accumulation, is already altered, shifting towards a more integrated network increasing its vulnerability and hub-dependency, mostly in the alpha band."
+ },
+ "W4402157769": {
+  "by": "extract",
+  "en": "In conclusion, pRF models can predict event-related MEG responses, enabling routine investigation of the spatiotemporal dynamics of human pRFs with millisecond resolution."
+ },
+ "W4402836466": {
+  "by": "extract",
+  "en": "He referred to this perspective on the brain as a \"complex whole,\" which could be interpreted as an early precursor of the modern concept of brain networks."
+ },
+ "W4404001148": {
+  "by": "extract",
+  "en": "Trial results will be disseminated via peer-reviewed publications and conference presentations."
+ },
+ "W4404689985": {
+  "by": "extract",
+  "en": "These insights may prove useful for early diagnosis and intervention in the future."
+ },
+ "W4405215136": {
+  "by": "extract",
+  "en": "The 3-day 3MDR-SC intervention resulted in a reduction in cue-induced craving and smoking behavior and showed very good treatment adherence."
+ },
+ "W4406123509": {
+  "by": "extract",
+  "en": "regarding mechanisms and progression of neuronal network hyperexcitability in individuals with AD, future studies should validate the quantitative measures and examine them collectively in larger sample sizes and in longitudinal studies."
+ },
+ "W4406383690": {
+  "by": "extract",
+  "en": "This highlights that cognitive domains are differentially affected by tissue-specific features in MS and that processes spanning GM and WM should be considered when explaining cognition."
+ },
+ "W4406627574": {
+  "by": "extract",
+  "en": "These findings suggest a role for neurophysiology in monitoring disease progression and potential treatment effects in pre-clinical Alzheimer's disease."
+ },
+ "W4407082048": {
+  "by": "extract",
+  "en": "Both clinical and EEG characteristics can inform treatment response prediction in patients with FEP, but the combined model may not be beneficial over a clinical model."
+ },
+ "W4408205668": {
+  "by": "extract",
+  "en": "This study shows that while carriers of TREM2 risk variants cannot be distinguished based on clinical presentation at baseline compared to non-carriers, they do exhibit a faster global cognitive decline."
+ },
+ "W4408214932": {
+  "by": "extract",
+  "en": "In conclusion, our findings suggest that brain networks of ALSci/bi patients move along the ALS-bvFTD spectrum over time, from ALS-pure motor to bvFTD-like topology."
+ },
+ "W4408318540": {
+  "by": "extract",
+  "en": "We found modestly higher delta and beta band AECc in delirium compared to non-delirious control patients, regardless of the presumed etiology."
+ },
+ "W4410325642": {
+  "by": "extract",
+  "en": "By bridging traditionally separate areas of research, our approach helps close longstanding gaps in our understanding of brain function."
+ },
+ "W4411501151": {
+  "by": "extract",
+  "en": "Pharmacodynamic changes found in synapse, immune, vesicle, and lipoprotein biologies.SEQUEL proteomics findings replicated previous trial findings with CT1812."
+ },
+ "W4412436900": {
+  "by": "extract",
+  "en": "We outline the advantages and limitations of these measurements, discuss the most clinically promising EEG/MEG studies of MNDs to date, and highlight future directions warranted to harness the full potential of these technologies for understanding and assessing MNDs."
+ },
+ "W4412883802": {
+  "by": "extract",
+  "en": "These results indicate that resting-state activity might not hold clinical relevance for EF in glioma patients, while it does become more deviant over time."
+ },
+ "W4413274654": {
+  "by": "extract",
+  "en": "Our findings demonstrate consistent patterns in spectral qEEG characteristics across delirium subtypes, suggesting a common neurophysiological pathway of global EEG slowing in delirium regardless of etiology."
+ },
+ "W4415152692": {
+  "by": "extract",
+  "en": "These findings offer new insights into genotype-specific mechanisms in early AD."
+ },
+ "W4415750075": {
+  "by": "extract",
+  "en": "These results highlight the potential of neighbourhood-based analyses to uncover novel insights into brain connectivity in brain pathologies, and the need for individualized studies, with large enough cohorts, that account for patient-specific variability."
+ },
+ "W4415841664": {
+  "by": "extract",
+  "en": "Our results identify theta and alpha PE and alpha PLI as robust measures suitable for biomarker development, while urging caution for MST and AECc due to their limited stability across time and state."
+ },
+ "W7116726522": {
+  "by": "extract",
+  "en": "This adjustable helmet provides a scalable and practical solution for OPM-MEG, facilitating broader adoption of wearable MEG in both research and clinical applications."
+ },
+ "W7118391939": {
+  "by": "extract",
+  "en": "Since accumulating evidence identifies neuronal hyperexcitability as a key pathological process in early AD and a potential therapeutic target, these novel functional connectivity measures could play a valuable role in early disease detection and the evaluation of treatments aimed at restoring the excitation-inhibition balance in AD."
+ },
+ "W7133194625": {
+  "by": "extract",
+  "en": "Our findings provide new insights into the distinct biological mechanisms regulating WM integrity and its relationship with AD pathology."
+ },
+ "W7133208668": {
+  "by": "extract",
+  "en": "EEG-Pype can be downloaded from: https://github.com/yorbenlodema/EEG-Pype and is not dependent on a specific operating system."
+ },
+ "W7171619627": {
+  "by": "extract",
+  "en": "We conclude that connectome-guided personalization of tDCS effects lead to different strategies with potentially better intervention outcomes."
+ },
+ "W7172260438": {
+  "by": "extract",
+  "en": "DADD represents a robust clinical tool, enabling scalable, affordable, non-invasive AD detection and prognostic stratification across diverse clinical settings."
+ },
+ "W7172350778": {
+  "by": "extract",
+  "en": "In conclusion, short-course exposure to 10 Hz tACS can be safely initiated in hospitalized older adults with delirium, with a high first-session completion rate while delivery of repeated daily sessions remained challenging."
+ },
+ "W7213939124": {
+  "by": "extract",
+  "en": "about the therapeutic effects of rTMS in randomized controlled trials depends heavily on the quality of the sham condition, since effect size estimates are directly tied to it."
+ },
+ "W7223475376": {
+  "by": "extract",
+  "en": "This study demonstrates that OPM-MEG can be used to detect interictal epileptiform activity in a diverse cohort of paediatric patients, in both focal and generalised epilepsies."
+ },
+ "W7225140762": {
+  "by": "extract",
+  "en": "These findings highlight that genetic screening is essential to identify SORL1 carriers in clinical practice."
+ },
+ "W7241620975": {
+  "by": "extract",
+  "en": "These findings suggest that relying solely on rMT-based dosing fails to account for the distinct anatomical characteristics of non-motor targets, limiting the accuracy of delivered dose and complicating the translation of biophysical dose into clinical response."
+ },
+ "W7242523826": {
+  "by": "extract",
+  "en": "and Relevance: In this cross-sectional study of a Dutch national family-based dementia biobank, multigenerational recruitment and biomaterial collection across dementia subtypes and care settings established a resource for investigating genetic and biological factors underlying dementia."
+ }
+}

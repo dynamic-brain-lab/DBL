@@ -13,7 +13,8 @@
       "Other"
     ],
     "openalex": "W7242523826",
-    "synced": true
+    "synced": true,
+    "summary": "and Relevance: In this cross-sectional study of a Dutch national family-based dementia biobank, multigenerational recruitment and biomaterial collection across dementia subtypes and care settings established a resource for investigating genetic and biological factors underlying dementia."
   },
   {
     "title": "Electric field modeling reveals inter-target and inter-individual variability in induced TMS dose in obsessive-compulsive disorder",
@@ -31,7 +32,8 @@
       "Electric-field modelling"
     ],
     "openalex": "W7241620975",
-    "synced": true
+    "synced": true,
+    "summary": "These findings suggest that relying solely on rMT-based dosing fails to account for the distinct anatomical characteristics of non-motor targets, limiting the accuracy of delivered dose and complicating the translation of biophysical dose into clinical response."
   },
   {
     "title": "Effect of high-risk SORL1 variants on clinical presentation in symptomatic Alzheimer’s disease",
@@ -47,7 +49,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W7225140762",
-    "synced": true
+    "synced": true,
+    "summary": "These findings highlight that genetic screening is essential to identify SORL1 carriers in clinical practice."
   },
   {
     "title": "Optically-pumped magnetometer-MEG (OPM-MEG) can detect and map epileptiform activity in diagnostic and presurgical paediatric cohorts",
@@ -64,7 +67,8 @@
       "Epilepsy"
     ],
     "openalex": "W7223475376",
-    "synced": true
+    "synced": true,
+    "summary": "This study demonstrates that OPM-MEG can be used to detect interictal epileptiform activity in a diverse cohort of paediatric patients, in both focal and generalised epilepsies."
   },
   {
     "title": "Not as inert as assumed: Physical and perceptual characterization of a widely used rTMS sham coil",
@@ -81,7 +85,8 @@
       "TMS"
     ],
     "openalex": "W7213939124",
-    "synced": true
+    "synced": true,
+    "summary": "about the therapeutic effects of rTMS in randomized controlled trials depends heavily on the quality of the sham condition, since effect size estimates are directly tied to it."
   },
   {
     "title": "Selection criteria for selective dorsal rhizotomy and predictors of motor outcomes in individuals with spasticity: A scoping review",
@@ -112,7 +117,8 @@
       "Brain stimulation"
     ],
     "openalex": "W7172350778",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, short-course exposure to 10 Hz tACS can be safely initiated in hospitalized older adults with delirium, with a high first-session completion rate while delivery of repeated daily sessions remained challenging."
   },
   {
     "title": "Predicting Alzheimer progression using EEG-based digital twins",
@@ -131,7 +137,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W7172260438",
-    "synced": true
+    "synced": true,
+    "summary": "DADD represents a robust clinical tool, enabling scalable, affordable, non-invasive AD detection and prognostic stratification across diverse clinical settings."
   },
   {
     "title": "Connectome-Guided Personalization of Optimal TDCS Intervention Selection in Alzheimer's Disease: A Modeling Study",
@@ -140,10 +147,10 @@
     "url": "https://doi.org/10.1523/eneuro.0407-25.2026",
     "source": "Luppi JJ, Koomen AP, Stam CJ, Scheltens P, de Haan W · eNeuro 13(8):ENEURO.0407–25.2026",
     "members": [
+      "Janne J. Luppi",
       "Annel Koomen",
       "Cees J. Stam",
-      "Willem de Haan",
-      "Janne J. Luppi"
+      "Willem de Haan"
     ],
     "topics": [
       "Alzheimer’s disease",
@@ -151,7 +158,8 @@
       "Computational modelling"
     ],
     "openalex": "W7171619627",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that connectome-guided personalization of tDCS effects lead to different strategies with potentially better intervention outcomes."
   },
   {
     "title": "Non-invasive mapping of the temporal processing hierarchy in the human visual cortex",
@@ -166,7 +174,8 @@
       "Other"
     ],
     "openalex": "W4410325642",
-    "synced": true
+    "synced": true,
+    "summary": "By bridging traditionally separate areas of research, our approach helps close longstanding gaps in our understanding of brain function."
   },
   {
     "title": "CSF Proteomic Profiles Associated With White Matter Integrity in Cognitively Normal Older Adults With and Without Amyloid Pathology",
@@ -181,7 +190,8 @@
       "Other"
     ],
     "openalex": "W7133194625",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings provide new insights into the distinct biological mechanisms regulating WM integrity and its relationship with AD pathology."
   },
   {
     "title": "EEG-Pype: An accessible MNE-Python pipeline with graphical user interface for preprocessing and analysis of resting-state electroencephalography data",
@@ -197,7 +207,8 @@
       "EEG"
     ],
     "openalex": "W7133208668",
-    "synced": true
+    "synced": true,
+    "summary": "EEG-Pype can be downloaded from: https://github.com/yorbenlodema/EEG-Pype and is not dependent on a specific operating system."
   },
   {
     "title": "Replication and validation of two novel magnetoencephalography functional connectivity measures in Alzheimer’s disease",
@@ -219,7 +230,8 @@
       "Brain networks"
     ],
     "openalex": "W7118391939",
-    "synced": true
+    "synced": true,
+    "summary": "Since accumulating evidence identifies neuronal hyperexcitability as a key pathological process in early AD and a potential therapeutic target, these novel functional connectivity measures could play a valuable role in early disease detection and the evaluation of treatments aimed at restoring the excitation-inhibition balance in AD."
   },
   {
     "title": "Adaptive helmet design for optically pumped magnetometry",
@@ -234,7 +246,8 @@
       "OPM-MEG"
     ],
     "openalex": "W7116726522",
-    "synced": true
+    "synced": true,
+    "summary": "This adjustable helmet provides a scalable and practical solution for OPM-MEG, facilitating broader adoption of wearable MEG in both research and clinical applications."
   },
   {
     "title": "Reliability and state-dependency of EEG connectivity, complexity and network characteristics",
@@ -251,7 +264,8 @@
       "Brain networks"
     ],
     "openalex": "W4415841664",
-    "synced": true
+    "synced": true,
+    "summary": "Our results identify theta and alpha PE and alpha PLI as robust measures suitable for biomarker development, while urging caution for MST and AECc due to their limited stability across time and state."
   },
   {
     "title": "Neighbourhood topology unveils pathological hubs in the brain networks of epilepsy-surgery patients",
@@ -267,7 +281,8 @@
       "Brain networks"
     ],
     "openalex": "W4415750075",
-    "synced": true
+    "synced": true,
+    "summary": "These results highlight the potential of neighbourhood-based analyses to uncover novel insights into brain connectivity in brain pathologies, and the need for individualized studies, with large enough cohorts, that account for patient-specific variability."
   },
   {
     "title": "Cerebrospinal fluid proteomic associations of APOE genotypes reveal distinct protective and risk mechanisms for Alzheimer's disease",
@@ -282,7 +297,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4415152692",
-    "synced": true
+    "synced": true,
+    "summary": "These findings offer new insights into genotype-specific mechanisms in early AD."
   },
   {
     "title": "Longitudinal changes in MEG-based brain network topology of ALS patients with cognitive/behavioral impairment—An exploratory study",
@@ -300,7 +316,8 @@
       "Brain networks"
     ],
     "openalex": "W4408214932",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, our findings suggest that brain networks of ALSci/bi patients move along the ALS-bvFTD spectrum over time, from ALS-pure motor to bvFTD-like topology."
   },
   {
     "title": "Identification of cerebrospinal fluid pharmacodynamic biomarkers and molecular correlates of brain activity in a Phase 2 clinical trial of the Alzheimer's disease drug candidate CT1812",
@@ -316,7 +333,8 @@
       "Biomarkers"
     ],
     "openalex": "W4411501151",
-    "synced": true
+    "synced": true,
+    "summary": "Pharmacodynamic changes found in synapse, immune, vesicle, and lipoprotein biologies.SEQUEL proteomics findings replicated previous trial findings with CT1812."
   },
   {
     "title": "Amplitude coupling is altered in delirium of various etiologies: Results from a retrospective multi-center case-control EEG study",
@@ -331,7 +349,8 @@
       "EEG"
     ],
     "openalex": "W4408318540",
-    "synced": true
+    "synced": true,
+    "summary": "We found modestly higher delta and beta band AECc in delirium compared to non-delirious control patients, regardless of the presumed etiology."
   },
   {
     "title": "TREM2 risk variants and associated endophenotypes in alzheimer’s disease",
@@ -347,7 +366,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4408205668",
-    "synced": true
+    "synced": true,
+    "summary": "This study shows that while carriers of TREM2 risk variants cannot be distinguished based on clinical presentation at baseline compared to non-carriers, they do exhibit a faster global cognitive decline."
   },
   {
     "title": "Advancing treatment response prediction in first‐episode psychosis: integrating clinical and electroencephalography features",
@@ -363,7 +383,8 @@
       "EEG"
     ],
     "openalex": "W4407082048",
-    "synced": true
+    "synced": true,
+    "summary": "Both clinical and EEG characteristics can inform treatment response prediction in patients with FEP, but the combined model may not be beneficial over a clinical model."
   },
   {
     "title": "Explaining cognitive function in multiple sclerosis through networks of grey and white matter features: a joint independent component analysis",
@@ -379,7 +400,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W4406383690",
-    "synced": true
+    "synced": true,
+    "summary": "This highlights that cognitive domains are differentially affected by tissue-specific features in MS and that processes spanning GM and WM should be considered when explaining cognition."
   },
   {
     "title": "Translating neuronal network hyperexcitability in Alzheimer's disease",
@@ -395,7 +417,8 @@
       "Brain networks"
     ],
     "openalex": "W4406123509",
-    "synced": true
+    "synced": true,
+    "summary": "regarding mechanisms and progression of neuronal network hyperexcitability in individuals with AD, future studies should validate the quantitative measures and examine them collectively in larger sample sizes and in longitudinal studies."
   },
   {
     "title": "Novel approaches to EEG and MEG in motor neurone disease: IFCN Handbook Chapter",
@@ -411,7 +434,8 @@
       "EEG"
     ],
     "openalex": "W4412436900",
-    "synced": true
+    "synced": true,
+    "summary": "We outline the advantages and limitations of these measurements, discuss the most clinically promising EEG/MEG studies of MNDs to date, and highlight future directions warranted to harness the full potential of these technologies for understanding and assessing MNDs."
   },
   {
     "title": "Quantitative electroencephalography characteristics in delirium with various etiologies: A multicenter study",
@@ -426,7 +450,8 @@
       "EEG"
     ],
     "openalex": "W4413274654",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings demonstrate consistent patterns in spectral qEEG characteristics across delirium subtypes, suggesting a common neurophysiological pathway of global EEG slowing in delirium regardless of etiology."
   },
   {
     "title": "The relationship between deviant brain activity and executive functioning in glioma patients",
@@ -441,7 +466,8 @@
       "Other"
     ],
     "openalex": "W4412883802",
-    "synced": true
+    "synced": true,
+    "summary": "These results indicate that resting-state activity might not hold clinical relevance for EF in glioma patients, while it does become more deviant over time."
   },
   {
     "title": "Amyloid-β deposition predicts oscillatory slowing of magnetoencephalography signals and a reduction of functional connectivity over time in cognitively unimpaired adults",
@@ -461,7 +487,8 @@
       "Neural oscillations"
     ],
     "openalex": "W4406627574",
-    "synced": true
+    "synced": true,
+    "summary": "These findings suggest a role for neurophysiology in monitoring disease progression and potential treatment effects in pre-clinical Alzheimer's disease."
   },
   {
     "title": "Craving on the move: targeting smoking memories with a novel 3MDR–smoking cessation protocol",
@@ -476,7 +503,8 @@
       "Other"
     ],
     "openalex": "W4405215136",
-    "synced": true
+    "synced": true,
+    "summary": "The 3-day 3MDR-SC intervention resulted in a reduction in cue-induced craving and smoking behavior and showed very good treatment adherence."
   },
   {
     "title": "DELirium treatment with Transcranial Electrical Stimulation (DELTES): study protocol for a multicentre, randomised, double-blind, sham-controlled trial",
@@ -491,7 +519,8 @@
       "Brain stimulation"
     ],
     "openalex": "W4404001148",
-    "synced": true
+    "synced": true,
+    "summary": "Trial results will be disseminated via peer-reviewed publications and conference presentations."
   },
   {
     "title": "Functional network disruption in cognitively unimpaired autosomal dominant Alzheimer’s disease: a magnetoencephalography study",
@@ -512,7 +541,8 @@
       "Brain networks"
     ],
     "openalex": "W4404689985",
-    "synced": true
+    "synced": true,
+    "summary": "These insights may prove useful for early diagnosis and intervention in the future."
   },
   {
     "title": "David Ferrier’s “complex whole”: Early traces of a “brain network” concept",
@@ -527,7 +557,8 @@
       "Brain networks"
     ],
     "openalex": "W4402836466",
-    "synced": true
+    "synced": true,
+    "summary": "He referred to this perspective on the brain as a \"complex whole,\" which could be interpreted as an early precursor of the modern concept of brain networks."
   },
   {
     "title": "Population receptive field models capture the event-related magnetoencephalography response with millisecond resolution",
@@ -542,7 +573,8 @@
       "MEG"
     ],
     "openalex": "W4402157769",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, pRF models can predict event-related MEG responses, enabling routine investigation of the spatiotemporal dynamics of human pRFs with millisecond resolution."
   },
   {
     "title": "Minimum spanning tree analysis of unimpaired individuals at risk of Alzheimer’s disease",
@@ -558,7 +590,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4401974951",
-    "synced": true
+    "synced": true,
+    "summary": "Our results indicate that the network topology of cognitively unimpaired individuals with elevated plasma phosphorylated tau231 levels, a marker of Alzheimer's disease pathology and amyloid-β accumulation, is already altered, shifting towards a more integrated network increasing its vulnerability and hub-dependency, mostly in the alpha band."
   },
   {
     "title": "A Pilot Electroencephalography Study of the Effect of CT1812 Treatment on Synaptic Activity in Patients with Mild to Moderate Alzheimer's Disease",
@@ -575,7 +608,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4401218694",
-    "synced": true
+    "synced": true,
+    "summary": "CT1812 improved established EEG markers of spontaneous brain activity (spectral power, functional connectivity) in patients with mild-to-moderate AD, suggesting improved neuronal/synaptic function within a 4-week timespan."
   },
   {
     "title": "Individualized epidemic spreading models predict epilepsy surgery outcomes: A pseudo-prospective study",
@@ -591,7 +625,8 @@
       "Epilepsy"
     ],
     "openalex": "W4391310380",
-    "synced": true
+    "synced": true,
+    "summary": "Our results show that individualised computational models may inform surgical planning by suggesting alternative resections and providing information on the likelihood of a good outcome after a proposed resection."
   },
   {
     "title": "Clinical observation: Rhythmic and periodic EEG patterns in postanoxic coma can possibly be related to propofol discontinuation",
@@ -606,7 +641,8 @@
       "EEG"
     ],
     "openalex": "W4399028820",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings suggest that RPP after propofol discontinuation could be propofol-related."
   },
   {
     "title": "Network Hyperexcitability in Early-Stage Alzheimer’s Disease: Evaluation of Functional Connectivity Biomarkers in a Computational Disease Model",
@@ -624,7 +660,8 @@
       "Biomarkers"
     ],
     "openalex": "W4397000083",
-    "synced": true
+    "synced": true,
+    "summary": "Novel FC measures, which are better in detecting rapid fluctuations in neural activity and connectivity, may be superior to well-known measures such as the AECc and PLI in detecting early phase neurophysiological abnormalities and in particular NH in AD."
   },
   {
     "title": "Risk factors for neurophysiological events related to intraoperative halo-femoral traction in spinal deformity surgery",
@@ -639,7 +676,8 @@
       "Other"
     ],
     "openalex": "W4393990413",
-    "synced": true
+    "synced": true,
+    "summary": "Neurophysiologic events due to IOHFT were common, with the majority in patients with NMS."
   },
   {
     "title": "Hub overload and failure as a final common pathway in neurological brain network disorders",
@@ -654,7 +692,8 @@
       "Brain networks"
     ],
     "openalex": "W4387398442",
-    "synced": true
+    "synced": true,
+    "summary": "Early and reliable detection of hub pathology and disturbed connectivity in Alzheimer's disease with imaging and neurophysiological techniques opens up opportunities to detect patients with a network hyperexcitability profile, who could benefit from treatment with anti-epileptic drugs."
   },
   {
     "title": "Deep brain stimulation of the central thalamus restores arousal and motivation in a zolpidem-responsive patient with akinetic mutism after severe brain injury",
@@ -670,7 +709,8 @@
       "Brain stimulation"
     ],
     "openalex": "W4391541373",
-    "synced": true
+    "synced": true,
+    "summary": "The presence of hyperconnectivity after brain injury may be a possible future marker for a patient's responsiveness for restorative interventions, such as DBS, and suggests that lower degrees of overall brain synchronization may be conducive to cognition and behavioral responsiveness."
   },
   {
     "title": "Phase 2A Learnings Incorporated into RewinD-LB, a Phase 2B Clinical Trial of Neflamapimod in Dementia with Lewy Bodies",
@@ -685,7 +725,8 @@
       "Other"
     ],
     "openalex": "W4391545845",
-    "synced": true
+    "synced": true,
+    "summary": "In addition to use of a single dose regimen of neflamapimod (40mg TID), key distinctions between phase 2b and phase 2a include RewinD-LB (1) excluding patients with AD co-pathology, (2) having CDR-SB as the primary endpoint, and (3) having MRI studies to evaluate effects on basal forebrain atrophy."
   },
   {
     "title": "Functional brain alterations in symptomatic dermographism patients—An exploratory magnetoencephalography study",
@@ -701,7 +742,8 @@
       "MEG"
     ],
     "openalex": "W4391613928",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings may be cautiously interpreted as aberrant itch processing, and suggest involvement of the central nervous system in the aetiology of SD."
   },
   {
     "title": "The relationship between pathological brain activity and functional network connectivity in glioma patients",
@@ -717,7 +759,8 @@
       "Brain networks"
     ],
     "openalex": "W4391512402",
-    "synced": true
+    "synced": true,
+    "summary": "Our results indicate that pathological activity and connectivity co-localize in a complex manner in glioma."
   },
   {
     "title": "Neurophysiological brain function predicts response to cognitive rehabilitation and mindfulness in multiple sclerosis: a randomized trial",
@@ -733,7 +776,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W4391263499",
-    "synced": true
+    "synced": true,
+    "summary": "Brain network function predicted better cognitive goal achievement after MBCT and CRT, and IPS improvements after MBCT."
   },
   {
     "title": "Virtual neural network-guided optimization of non-invasive brain stimulation in Alzheimer’s disease",
@@ -742,9 +786,9 @@
     "url": "https://doi.org/10.1371/journal.pcbi.1011164",
     "source": "Luppi JJ, Stam CJ, Scheltens P, de Haan W · PLoS Computational Biology 20(1):e1011164",
     "members": [
+      "Janne J. Luppi",
       "Cees J. Stam",
-      "Willem de Haan",
-      "Janne J. Luppi"
+      "Willem de Haan"
     ],
     "topics": [
       "Alzheimer’s disease",
@@ -752,7 +796,8 @@
       "Brain stimulation"
     ],
     "openalex": "W4390938755",
-    "synced": true
+    "synced": true,
+    "summary": "Follow-up studies will compare the general predictions to personalized virtual models and validate them with tDCS-magnetoencephalography (MEG) in a clinical AD patient cohort."
   },
   {
     "title": "De Virtuele Neurochirurg: computermodellen om epilepsiechirurgie te optimaliseren",
@@ -768,7 +813,8 @@
       "Epilepsy"
     ],
     "openalex": "W4391495498",
-    "synced": true
+    "synced": true,
+    "summary": "Met deze modellen willen we de uitkomst van epilepsiechirurgie voorspellen, en uiteindelijk verbeteren."
   },
   {
     "title": "Longitudinal resting-state EEG in amyloid-positive patients along the Alzheimer’s disease continuum: considerations for clinical trials",
@@ -787,7 +833,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4387779790",
-    "synced": true
+    "synced": true,
+    "summary": "Resting-state EEG measures could facilitate early detection of treatment effects on neuronal function in AD patients."
   },
   {
     "title": "Surgical treatment options for spasticity in children and adolescents with hereditary spastic paraplegia",
@@ -802,7 +849,8 @@
       "Other"
     ],
     "openalex": "W4387244273",
-    "synced": true
+    "synced": true,
+    "summary": "SDR is a feasible treatment option in carefully selected children with HSP, especially in walking patients."
   },
   {
     "title": "Comparing individual and group-level simulated neurophysiological brain connectivity using the Jansen and Rit neural mass model",
@@ -818,7 +866,8 @@
       "Brain networks"
     ],
     "openalex": "W4316022660",
-    "synced": true
+    "synced": true,
+    "summary": "This work underlines the added value of FC simulations using individual instead of group-averaged SC for this particular computational model and could aid in a better understanding of mechanisms underlying individual functional network trajectories."
   },
   {
     "title": "Associations between psychotropic drugs and rsEEG connectivity and network characteristics: a cross-sectional study in hospital-admitted psychiatric patients",
@@ -833,7 +882,8 @@
       "Brain networks"
     ],
     "openalex": "W4386836873",
-    "synced": true
+    "synced": true,
+    "summary": "Our exploratory, cross-sectional study suggests small but significant associations between single and multi-class use of antidepressants, antipsychotics and benzodiazepines and macroscale rsEEG functional connectivity and network topology characteristics."
   },
   {
     "title": "Local signal variability and functional connectivity: Sensitive measures of the excitation-inhibition ratio?",
@@ -853,7 +903,8 @@
       "Excitation–inhibition"
     ],
     "openalex": "W4386388322",
-    "synced": true
+    "synced": true,
+    "summary": "These results suggest that abnormal functional connectivity and signal variability, as previously reported in patients across the AD continuum, can inform us about altered E-I ratios."
   },
   {
     "title": "Neurophysiological alterations in mice and humans carrying mutations in APP and PSEN1 genes",
@@ -870,7 +921,8 @@
       "Other"
     ],
     "openalex": "W4386047906",
-    "synced": true
+    "synced": true,
+    "summary": "Both mice and humans carrying APP and/or PSEN1 mutations show abnormal neurophysiological activity, but several measures do not translate one-to-one between species."
   },
   {
     "title": "The influence of very preterm birth on adolescent EEG connectivity, network organization and long-term outcome",
@@ -886,7 +938,8 @@
       "Brain networks"
     ],
     "openalex": "W4385250191",
-    "synced": true
+    "synced": true,
+    "summary": "This study shows that very preterm born adolescents may have altered functional connectivity and brain network organization in the beta frequency band."
   },
   {
     "title": "The role of epidemic spreading in seizure dynamics and epilepsy surgery",
@@ -902,7 +955,8 @@
       "Epilepsy"
     ],
     "openalex": "W4316022744",
-    "synced": true
+    "synced": true,
+    "summary": "Overall, our findings indicate that spreading models based on patient-specific MEG connectivity can be used to predict surgical outcomes, with better fit results and greater reduction on seizure propagation linked to higher likelihood of seizure freedom after surgery."
   },
   {
     "title": "Tau protein spreads through functionally connected neurons in Alzheimer’s disease: a combined MEG/PET study",
@@ -921,7 +975,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W4379600994",
-    "synced": true
+    "synced": true,
+    "summary": "These results suggest that in addition to structural connections, functional connections play an important role in tau spread, and highlight that neuronal dynamics play a key role in promoting this pathological process."
   },
   {
     "title": "Network Hyperexcitability in Early Alzheimer’s Disease: Is Functional Connectivity a Potential Biomarker?",
@@ -941,7 +996,8 @@
       "Biomarkers"
     ],
     "openalex": "W4376273323",
-    "synced": true
+    "synced": true,
+    "summary": "was supported by fitting the model to empirical data."
   },
   {
     "title": "Cortical and Subcortical Changes in MEG Activity Reflect Parkinson’s Progression over a Period of 7 Years",
@@ -958,7 +1014,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W4375955281",
-    "synced": true
+    "synced": true,
+    "summary": "Our results suggest that spectral measures are promising candidates in the search for non-invasive markers of both early-stage PD and of the ongoing disease process."
   },
   {
     "title": "Resting-state oscillations reveal disturbed excitation–inhibition ratio in Alzheimer’s disease patients",
@@ -978,7 +1035,8 @@
       "Neural oscillations"
     ],
     "openalex": "W4372782057",
-    "synced": true
+    "synced": true,
+    "summary": "of fE/I results."
   },
   {
     "title": "The longitudinal relation between executive functioning and multilayer network topology in glioma patients",
@@ -994,7 +1052,8 @@
       "Brain networks"
     ],
     "openalex": "W4366084164",
-    "synced": true
+    "synced": true,
+    "summary": "However, multilayer integration did not predict postoperative changes in executive functioning, which together with the fact that this correlate is also found in health and other diseases, limits its specific clinical relevance in glioma."
   },
   {
     "title": "Neurophysiological MEG markers of cognitive impairment and performance validity in multiple sclerosis",
@@ -1011,7 +1070,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W4360942120",
-    "synced": true
+    "synced": true,
+    "summary": "Neuronal slowing and altered rsFC can be considered cognitive markers in MS."
   },
   {
     "title": "Non-invasive measurements of ictal and interictal epileptiform activity using optically pumped magnetometers",
@@ -1028,7 +1088,8 @@
       "Epilepsy"
     ],
     "openalex": "W4328125659",
-    "synced": true
+    "synced": true,
+    "summary": "Wearable MEG thus provides an unprecedented opportunity for epilepsy, and given its patient-friendliness, we envisage that it will not only be used for presurgical evaluation of epilepsy patients, but also for diagnosis after a first seizure."
   },
   {
     "title": "Macroscale EEG characteristics in antipsychotic-naïve patients with first-episode psychosis and healthy controls",
@@ -1043,7 +1104,8 @@
       "EEG"
     ],
     "openalex": "W4317749959",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, in this largest antipsychotic- naïve EEG sample to date in FEP patients, we found no differences in macroscale EEG characteristics between patients with FEP and healthy controls."
   },
   {
     "title": "A multi-scale model explains oscillatory slowing and neuronal hyperactivity in Alzheimer’s disease",
@@ -1059,7 +1121,8 @@
       "Neural oscillations"
     ],
     "openalex": "W4313453320",
-    "synced": true
+    "synced": true,
+    "summary": "By testing different hypotheses, we show that hyperactivation and frequency slowing are not due to the topological interactions between different regions but are mostly the result of local neurotoxicity induced by amyloid-β and tau protein."
   },
   {
     "title": "Differential effects of left and right insula inhibition on craving and cognitive control in regular smokers – a research proposal",
@@ -1092,7 +1155,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W4376643596",
-    "synced": true
+    "synced": true,
+    "summary": "We demonstrate for the first time that stimulation of the dorsolateral (motor) STN in PD patients is associated with lower low-beta power values in the motor cortex."
   },
   {
     "title": "Multimodal multilayer network centrality relates to executive functioning",
@@ -1108,7 +1172,8 @@
       "Brain networks"
     ],
     "openalex": "W4304956815",
-    "synced": true
+    "synced": true,
+    "summary": "Overall, our results show the importance of FPN integration for EF and underline the promise of the multilayer framework toward better understanding cognitive functioning."
   },
   {
     "title": "Differences in Olivo-Cerebellar Circuit and Cerebellar Network Connectivity in Essential Tremor: a Resting State fMRI Study",
@@ -1123,7 +1188,8 @@
       "Brain networks"
     ],
     "openalex": "W4303984605",
-    "synced": true
+    "synced": true,
+    "summary": "Our results indicate the olivo-cerebellar circuit to be affected at rest."
   },
   {
     "title": "Regional healthy brain activity, glioma occurrence and symptomatology",
@@ -1139,7 +1205,8 @@
       "Other"
     ],
     "openalex": "W4296703279",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, gliomas more frequently occur in cortical brain regions with intrinsically higher activity levels, suggesting that more active regions are more vulnerable to glioma development."
   },
   {
     "title": "Disruption in structural–functional network repertoire and time-resolved subcortical fronto-temporoparietal connectivity in disorders of consciousness",
@@ -1154,7 +1221,8 @@
       "Brain networks"
     ],
     "openalex": "W4289638758",
-    "synced": true
+    "synced": true,
+    "summary": "These results are, amongst others, in support of the GNW theory and the mesocircuit hypothesis, underpinning the role of time-resolved thalamo-cortical connections and metastability in the recovery of consciousness."
   },
   {
     "title": "Clinical and neurophysiological effects of central thalamic deep brain stimulation in the minimally conscious state after severe brain injury",
@@ -1170,7 +1238,8 @@
       "Brain stimulation"
     ],
     "openalex": "W4288095998",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings provide new insights on the mechanistic understanding of neuromodulatory effects of DBS of the central thalamus in humans and suggest that DBS can re-activate dormant functional brain networks, but that the severely injured stimulated brain still lacks the ability to serve cognitive demands."
   },
   {
     "title": "A multiscale brain network model links Alzheimer’s disease-mediated neuronal hyperactivity to large-scale oscillatory slowing",
@@ -1190,7 +1259,8 @@
       "Neural oscillations"
     ],
     "openalex": "W4287218998",
-    "synced": true
+    "synced": true,
+    "summary": "Using a computational brain network model, we link findings from different scales and models and support the hypothesis of early-stage neuronal hyperactivity underlying E/I imbalance and whole-brain network dysfunction in prodromal AD."
   },
   {
     "title": "State Changes During Resting-State (Magneto)encephalographic Studies: The Effect of Drowsiness on Spectral, Connectivity, and Network Analyses",
@@ -1206,7 +1276,8 @@
       "Brain networks"
     ],
     "openalex": "W4282837871",
-    "synced": true
+    "synced": true,
+    "summary": "Drowsiness during eyes-closed resting-state MEG recordings is present in the majority of epochs, despite the instructions to stay awake."
   },
   {
     "title": "Minimum spanning tree analysis of brain networks: A systematic review of network size effects, sensitivity for neuropsychiatric pathology, and disorder specificity",
@@ -1222,7 +1293,8 @@
       "Brain networks"
     ],
     "openalex": "W4220720216",
-    "synced": true
+    "synced": true,
+    "summary": "Contradicting findings remain in the inconclusive literature of MST brain network studies, but some trends were seen: (1) a more linelike organization characterizes neurodegenerative disorders across pathologies, and is associated with symptom severity and disease progression; (2) neurophysiological studies in epilepsy show frequency band specific MST alterations that normalize after successful treatment; and (3) less efficient MST topology in alpha band is found across disorders associated with attention impairments."
   },
   {
     "title": "Network-level permutation entropy of resting-state MEG recordings: A novel biomarker for early-stage Alzheimer’s disease?",
@@ -1245,7 +1317,8 @@
       "Biomarkers"
     ],
     "openalex": "W4200462659",
-    "synced": true
+    "synced": true,
+    "summary": "The JPEinv is therefore a potential biomarker for early-stage AD that should be explored in larger studies."
   },
   {
     "title": "Predicting time‐resolved electrophysiological brain networks from structural eigenmodes",
@@ -1261,7 +1334,8 @@
       "Brain networks"
     ],
     "openalex": "W4282036606",
-    "synced": true
+    "synced": true,
+    "summary": "Our results show that even at short timescales, phase and amplitude connectivity can partly be expressed by structural eigenmodes, but hardly by direct structural connections."
   },
   {
     "title": "Structure-function coupling as a correlate and potential biomarker of cognitive impairment in multiple sclerosis",
@@ -1278,7 +1352,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W4206429080",
-    "synced": true
+    "synced": true,
+    "summary": "Long-range structure-function coupling was stronger in CI MS compared to HCs, but more research is needed to further explore this measure as biomarkers in MS."
   },
   {
     "title": "Oscillatory Activity of the Hippocampus in Prodromal Alzheimer’s Disease: A Source-Space Magnetoencephalography Study",
@@ -1287,12 +1362,12 @@
     "url": "https://doi.org/10.3233/jad-215464",
     "source": "Luppi JJ, Schoonhoven DN, van Nifterick AM, Gouw AA, Hillebrand A, Scheltens P, Stam CJ, de Haan W · Journal of Alzheimer s Disease 87(1):317–333",
     "members": [
+      "Janne J. Luppi",
       "Anne M. van Nifterick",
       "Alida A. Gouw",
       "Arjan Hillebrand",
       "Cees J. Stam",
-      "Willem de Haan",
-      "Janne J. Luppi"
+      "Willem de Haan"
     ],
     "topics": [
       "MEG",
@@ -1300,7 +1375,8 @@
       "Neural oscillations"
     ],
     "openalex": "W4220705771",
-    "synced": true
+    "synced": true,
+    "summary": "In this MEG study, we detected oscillatory abnormalities of the hippocampi in prodromal AD patients."
   },
   {
     "title": "Epidemic models characterize seizure propagation and the effects of epilepsy surgery in individualized brain networks based on MEG and invasive EEG recordings",
@@ -1319,7 +1395,8 @@
       "Brain networks"
     ],
     "openalex": "W4220786847",
-    "synced": true
+    "synced": true,
+    "summary": "MEG-based networks can provide a good approximation of structural connectivity for computational models of seizure propagation, and facilitate their clinical use."
   },
   {
     "title": "Sensitive and reproducible MEG resting-state metrics of functional connectivity in Alzheimer’s disease",
@@ -1338,7 +1415,8 @@
       "Brain networks"
     ],
     "openalex": "W4214562206",
-    "synced": true
+    "synced": true,
+    "summary": "For MEG, the AEC-c is a sensitive and reproducible metric, able to distinguish FC differences between patients with AD dementia and cognitively healthy controls."
   },
   {
     "title": "Schizophrenia induces abnormal frequency-dependent patterns of dynamic brain network reconfiguration during an auditory oddball task",
@@ -1353,7 +1431,8 @@
       "Brain networks"
     ],
     "openalex": "W4210479538",
-    "synced": true
+    "synced": true,
+    "summary": "Moreover, the results showed the ability of the methodology to find meaningful and task-relevant changes in dynamic connectivity and pathology-related group differences."
   },
   {
     "title": "Cortical and subcortical changes in resting-state neuronal activity and connectivity in early symptomatic ALS and advanced frontotemporal dementia",
@@ -1369,7 +1448,8 @@
       "Brain networks"
     ],
     "openalex": "W4211265486",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, MEG in early symptomatic ALS patients shows resting-state functional connectivity changes in frontal, limbic and subcortical regions that overlap considerably with bvFTD."
   },
   {
     "title": "Neonatal quantitative electroencephalography and long‐term outcomes: a systematic review",
@@ -1384,7 +1464,8 @@
       "EEG"
     ],
     "openalex": "W4200382783",
-    "synced": true
+    "synced": true,
+    "summary": "of the results is limited by heterogeneity in study design and populations."
   },
   {
     "title": "he effects of neurofeedback on attention and sleep in individuals with and without ADHD or insomnia: a literature review",
@@ -1399,7 +1480,8 @@
       "Other"
     ],
     "openalex": "W3215598008",
-    "synced": true
+    "synced": true,
+    "summary": "Sleep improvements have also been found in insomnia patients after standard E-NFT, although these subjective sleep improvements may likely depend on unspecific E-NFT training effects."
   },
   {
     "title": "Magnetoencephalography Brain Signatures Relate to Cognition and Cognitive Reserve in the Oldest-Old: The EMIF-AD 90 + Study",
@@ -1415,7 +1497,8 @@
       "MEG"
     ],
     "openalex": "W3215737119",
-    "synced": true
+    "synced": true,
+    "summary": "Our results shed new light on the neural underpinnings of cognitive functioning in the oldest-old population and indicate that cognitive performance and cognitive reserve may have distinct spectral electrophysiological substrates."
   },
   {
     "title": "Graph Analysis of EEG Functional Connectivity Networks During a Letter-Speech Sound Binding Task in Adult Dyslexics",
@@ -1431,7 +1514,8 @@
       "Brain networks"
     ],
     "openalex": "W3214060876",
-    "synced": true
+    "synced": true,
+    "summary": "This pattern suggests a role of theta oscillations in dyslexia and may reflect differences in task engagement between the groups, although robust correlations between MST metrics and performance indices were lacking."
   },
   {
     "title": "Generating diagnostic profiles of cognitive decline and dementia using magnetoencephalography",
@@ -1449,7 +1533,8 @@
       "MEG"
     ],
     "openalex": "W3211751537",
-    "synced": true
+    "synced": true,
+    "summary": "Diagnostic profiles could provide an intuitive tool to clinicians and may facilitate implementation of the classifier in the memory clinic."
   },
   {
     "title": "EEG Alpha and Beta Band Functional Connectivity and Network Structure Mark Hub Overload in Mild Cognitive Impairment During Memory Maintenance",
@@ -1466,7 +1551,8 @@
       "Brain networks"
     ],
     "openalex": "W3207274129",
-    "synced": true
+    "synced": true,
+    "summary": "Alpha- and beta-band FC measured by AEC-c correlates with cognitive load-related modulation, with subtle medial temporal lobe atrophy, and with the disruption of hippocampal fiber integrity in the earliest stages of cognitive decline."
   },
   {
     "title": "Cellular Substrates of Functional Network Integration and Memory in Temporal Lobe Epilepsy",
@@ -1483,7 +1569,8 @@
       "Brain networks"
     ],
     "openalex": "W3203192901",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that individual differences in cognitively relevant functional network integration of a DMN region are mirrored by differences in cellular integrative properties of this region in TLE patients."
   },
   {
     "title": "Optimization of epilepsy surgery through virtual resections on individual structural brain networks",
@@ -1500,7 +1587,8 @@
       "Brain networks"
     ],
     "openalex": "W3138612498",
-    "synced": true
+    "synced": true,
+    "summary": "The approach of using reduced EC as a surrogate for simulating seizure propagation can suggest more restrictive resection strategies, whilst obtaining an almost optimal effect on reducing seizure propagation, by taking into account the unique topology of individual structural brain networks of patients."
   },
   {
     "title": "Non-invasively measured brain activity and radiological progression in diffuse glioma",
@@ -1516,7 +1604,8 @@
       "Other"
     ],
     "openalex": "W3199380789",
-    "synced": true
+    "synced": true,
+    "summary": "Longitudinal studies in more homogeneous subgroups of glioma patients are necessary to further explore the clinical potential of non-invasively measured brain activity."
   },
   {
     "title": "Longitudinal consistency of source-space spectral power and functional connectivity using different magnetoencephalography recording systems",
@@ -1533,7 +1622,8 @@
       "Brain networks"
     ],
     "openalex": "W3192588028",
-    "synced": true
+    "synced": true,
+    "summary": "We demonstrated consistent neurophysiological findings in healthy subjects over a time span of seven years, despite using data recorded on different MEG systems and different implementations of the analysis pipeline."
   },
   {
     "title": "MEG detection of high frequency oscillations and intracranial-EEG validation in pediatric epilepsy surgery",
@@ -1568,7 +1658,8 @@
       "Neural oscillations"
     ],
     "openalex": "W3168789068",
-    "synced": true
+    "synced": true,
+    "summary": "Our results lay the ground for the use of the promising multilayer framework in this field with more-informed and justified interlayer connections."
   },
   {
     "title": "Combining advanced MRI and EEG techniques better explains long-term motor outcome after very preterm birth",
@@ -1599,7 +1690,8 @@
       "Other"
     ],
     "openalex": "W3161775984",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that mammalian dynamins organize DCV fusion sites, downstream of αSNAP, by regulating the equilibrium between fusogenic and non-fusogenic syntaxin-1 promoting its availability for SNARE (SNAP receptor) complex formation and DCV exocytosis."
   },
   {
     "title": "Neuronal excitation/inhibition imbalance: core element of a translational perspective on Alzheimer pathophysiology",
@@ -1615,7 +1707,8 @@
       "Excitation–inhibition"
     ],
     "openalex": "W3165858085",
-    "synced": true
+    "synced": true,
+    "summary": "We suggest that focusing on the integration of neurophysiological aspects of AD at the micro-, meso- and macroscale, with the support of computational network modeling, can unite fundamental and clinical knowledge, provide a general framework, and suggest rational therapeutic targets."
   },
   {
     "title": "Understanding Global Brain Network Alterations in Glioma Patients",
@@ -1631,7 +1724,8 @@
       "Brain networks"
     ],
     "openalex": "W3157040113",
-    "synced": true
+    "synced": true,
+    "summary": "Glioma patients show non-local network disturbances."
   },
   {
     "title": "The predictive value of normal EEGs in dementia due to Alzheimer’s disease",
@@ -1647,7 +1741,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W3140215268",
-    "synced": true
+    "synced": true,
+    "summary": "Patients with dementia due to AD and visually normal EEG recordings showed a milder clinical presentation and had a milder disease progression compared to patients with an abnormal EEG."
   },
   {
     "title": "Alterations in coordinated EEG activity precede the development of seizures in comatose children",
@@ -1678,7 +1773,8 @@
       "Other"
     ],
     "openalex": "W3132121723",
-    "synced": true
+    "synced": true,
+    "summary": "Baseline data of our prospective DLB cohort show clinically relevant associations between symptomatology and disease burden."
   },
   {
     "title": "Abnormal meta-state activation of dynamic brain networks across the Alzheimer spectrum",
@@ -1694,7 +1790,8 @@
       "Brain networks"
     ],
     "openalex": "W3130240379",
-    "synced": true
+    "synced": true,
+    "summary": "These results show evidence that AD progression is associated with alterations in meta-state switching, and a degradation of dynamic brain flexibility."
   },
   {
     "title": "Flexible brain dynamics underpins complex behaviours as observed in Parkinson’s disease",
@@ -1709,7 +1806,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W3133384732",
-    "synced": true
+    "synced": true,
+    "summary": "These findings highlight the importance of extensive functional repertoires for correct behaviour."
   },
   {
     "title": "In vivo tau pathology is associated with synaptic loss and altered synaptic function",
@@ -1725,7 +1823,8 @@
       "Other"
     ],
     "openalex": "W3127574616",
-    "synced": true
+    "synced": true,
+    "summary": "These results indicate that in Alzheimer's disease, tau pathology is closely associated with reduced synaptic density and synaptic dysfunction."
   },
   {
     "title": "Impaired saccadic eye movements in multiple sclerosis are related to altered functional connectivity of the oculomotor brain network",
@@ -1742,7 +1841,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W3202060796",
-    "synced": true
+    "synced": true,
+    "summary": "Impaired saccadic eye movements were related to functional connectivity of the oculomotor network and clinical performance in MS."
   },
   {
     "title": "Routine magnetoencephalography in memory clinic patients: A machine learning approach",
@@ -1759,7 +1859,8 @@
       "MEG"
     ],
     "openalex": "W3200891322",
-    "synced": true
+    "synced": true,
+    "summary": "DISCUSSION: MEG has been implemented successfully in the workup of memory clinic patients and has value in diagnostic decision-making."
   },
   {
     "title": "Structural and functional correlates of subthalamic deep brain stimulation-induced apathy in Parkinson’s disease",
@@ -1776,7 +1877,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W3114249752",
-    "synced": true
+    "synced": true,
+    "summary": "The present observations suggest that apathy after STN-DBS is not necessarily related to dose reductions of dopaminergic medication, but may be an effect of the stimulation itself."
   },
   {
     "title": "Examining electroencephalogram abnormalities in older adults with a mood disorder presenting at a memory clinic",
@@ -1791,7 +1893,8 @@
       "EEG"
     ],
     "openalex": "W3112170867",
-    "synced": true
+    "synced": true,
+    "summary": "of EEG in OAMD more carefully."
   },
   {
     "title": "Functional brain network organization measured with magnetoencephalography predicts cognitive decline in multiple sclerosis",
@@ -1809,7 +1912,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W3113260795",
-    "synced": true
+    "synced": true,
+    "summary": "The level of functional brain network integration was an independent predictive marker of cognitive decline, in addition to the severity of structural damage."
   },
   {
     "title": "Todestango: Music in Nazi Death Camps",
@@ -1840,7 +1944,8 @@
       "Brain networks"
     ],
     "openalex": "W3081392018",
-    "synced": true
+    "synced": true,
+    "summary": "It advocates further fundamental and clinical research on the role of increased beta band connectivity in the development of neurological deficits after severe brain injury."
   },
   {
     "title": "Functional brain networks in the schizophrenia spectrum and bipolar disorder with psychosis",
@@ -1855,7 +1960,8 @@
       "Brain networks"
     ],
     "openalex": "W3082765177",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that functional networks in patients prone to psychosis have different signatures for chronic SCZ patients and SCP compared to euthymic BD patients, with a limited role for medication."
   },
   {
     "title": "De macht van het getal: Over de waarde en de risico's van criminaliteitscijfers",
@@ -1903,7 +2009,8 @@
       "EEG"
     ],
     "openalex": "W3041993762",
-    "synced": true
+    "synced": true,
+    "summary": "Profound EEG abnormalities are already present in the prodromal stage of DLB and have diagnostic and prognostic value."
   },
   {
     "title": "The degree of prematurity affects functional brain activity in preterm born children at school-age: An EEG study",
@@ -1919,7 +2026,8 @@
       "EEG"
     ],
     "openalex": "W3033909015",
-    "synced": true
+    "synced": true,
+    "summary": "These results suggest that 9-10 years after birth, the effects of the degree of prematurity can be observed in terms of alterations in functional brain activity and that motor deficits are associated with decreases in relative upper alpha power."
   },
   {
     "title": "Reproducibility of EEG functional connectivity in Alzheimer’s disease",
@@ -1937,7 +2045,8 @@
       "Brain networks"
     ],
     "openalex": "W3030404085",
-    "synced": true
+    "synced": true,
+    "summary": "The choice of functional connectivity measure and frequency band can have a large impact on the outcome of EEG studies in AD."
   },
   {
     "title": "Brain Network Integration in Patients with Migraine: A Magnetoencephalography Study",
@@ -1954,7 +2063,8 @@
       "Brain networks"
     ],
     "openalex": "W3024911455",
-    "synced": true
+    "synced": true,
+    "summary": "This study shows that patients with migraine have a different network topology in the resting state compared with healthy controls, whereby specific brain areas have altered topological roles in a frequency-specific manner."
   },
   {
     "title": "Sensitivity of magnetoencephalography as a diagnostic tool for epilepsy: a prospective study",
@@ -1970,7 +2080,8 @@
       "Epilepsy"
     ],
     "openalex": "W3036065272",
-    "synced": true
+    "synced": true,
+    "summary": "Routine MEG may provide additional value during the initial diagnosis of epilepsy."
   },
   {
     "title": "Characterization of EEG-based functional brain networks in myotonic dystrophy type 1",
@@ -1987,7 +2098,8 @@
       "Brain networks"
     ],
     "openalex": "W3028680406",
-    "synced": true
+    "synced": true,
+    "summary": "This study supports the hypothesis that brain changes in DM1 give rise to disrupted functional network organization, as modelled with EEG-based networks."
   },
   {
     "title": "Classification of link-breaking and link-creation updating rules in susceptible-infected-susceptible epidemics on adaptive networks",
@@ -2002,7 +2114,8 @@
       "Brain networks"
     ],
     "openalex": "W3021674356",
-    "synced": true
+    "synced": true,
+    "summary": "We confirm our theoretical results with several numerical simulations."
   },
   {
     "title": "Mapping functional brain networks from the structural connectome: Relating the series expansion and eigenmode approaches",
@@ -2018,7 +2131,8 @@
       "Brain networks"
     ],
     "openalex": "W3017557395",
-    "synced": true
+    "synced": true,
+    "summary": "Taken together, these results provide an important step towards unification of existing theories regarding the structure-function relationships in brain networks."
   },
   {
     "title": "Human brain connectivity: Clinical applications for clinical neurophysiology",
@@ -2049,7 +2163,8 @@
       "Biomarkers"
     ],
     "openalex": "W3011252852",
-    "synced": true
+    "synced": true,
+    "summary": "A number of emerging biomarkers are able to measure synapse injury and loss in the brain and may correlate with cognitive function in AD."
   },
   {
     "title": "Predisposition for delirium and EEG characteristics",
@@ -2064,7 +2179,8 @@
       "EEG"
     ],
     "openalex": "W3008934075",
-    "synced": true
+    "synced": true,
+    "summary": "Functional impairment seems to be associated with decreased alpha connectivity strength."
   },
   {
     "title": "Postoperative oscillatory brain activity as an add-on prognostic marker in diffuse glioma",
@@ -2079,7 +2195,8 @@
       "Neural oscillations"
     ],
     "openalex": "W2998874533",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings suggest that postoperative broadband power is of additional value in predicting PFS beyond already known predictors."
   },
   {
     "title": "Mapping language networks and their association with verbal abilities in paediatric epilepsy using MEG and graph analysis",
@@ -2096,7 +2213,8 @@
       "Brain networks"
     ],
     "openalex": "W3023471755",
-    "synced": true
+    "synced": true,
+    "summary": "Our study is one of the first to apply task-based measures of MEG network synchronisation in paediatric epilepsy, and we propose that these measures of functional connectivity and node centrality could be used as tools to identify critical regions of the language network prior to epilepsy surgery."
   },
   {
     "title": "Motor effects of deep brain stimulation correlate with increased functional connectivity in Parkinson's disease: An MEG study",
@@ -2115,7 +2233,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W3008045547",
-    "synced": true
+    "synced": true,
+    "summary": "Beyond the local effects of DBS in and around the STN, functional connectivity changes in these frequency bands might therefore be considered as \"pro-kinetic\"."
   },
   {
     "title": "In pursuit of a sensitive EEG functional connectivity outcome measure for clinical trials in Alzheimer’s disease",
@@ -2148,7 +2267,8 @@
       "Brain networks"
     ],
     "openalex": "W2978669281",
-    "synced": true
+    "synced": true,
+    "summary": "Due to the universal character of phase transitions and noise robustness of TDA, our findings open perspectives toward establishing reliable topological and geometrical markers for group and possibly individual differences in functional brain network organization."
   },
   {
     "title": "What electrophysiology tells us about Alzheimer's disease: a window into the synchronization and connectivity of brain neurons",
@@ -2180,7 +2300,8 @@
       "Brain networks"
     ],
     "openalex": "W2946343356",
-    "synced": true
+    "synced": true,
+    "summary": "Our results suggest that patients with AD (and MCI subjects to a lesser degree) show less variation in neuronal connectivity during resting-state, supporting the notion that dFC can be found at the EEG time scale and is abnormal in the MCI-AD continuum."
   },
   {
     "title": "How Sensitive Are Conventional MEG Functional Connectivity Metrics With Sliding Windows to Detect Genuine Fluctuations in Dynamic Functional Connectivity?",
@@ -2196,7 +2317,8 @@
       "Brain networks"
     ],
     "openalex": "W2958152515",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that fixed sliding window approaches for connectivity can detect modulations of connectivity, but mostly if the underlying dynamics operate on moderate to slow timescales."
   },
   {
     "title": "Increased segregation of functional networks in developing brains",
@@ -2259,7 +2381,8 @@
       "EEG"
     ],
     "openalex": "W2946603155",
-    "synced": true
+    "synced": true,
+    "summary": "Despite the different levels of light sedation with midazolam and propofol, similar changes in power were found."
   },
   {
     "title": "Stroboscopic light effects during electronic dance music festivals and photosensitive epilepsy: a cohort study and case report",
@@ -2274,7 +2397,8 @@
       "Epilepsy"
     ],
     "openalex": "W2949246791",
-    "synced": true
+    "synced": true,
+    "summary": "Stroboscopic light effects during EDM concerts occurring in darkness probably more than triple the risk of epileptic seizures."
   },
   {
     "title": "Recent Developments in MEG Network Analysis",
@@ -2308,7 +2432,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W2920980233",
-    "synced": true
+    "synced": true,
+    "summary": "of future studies, which is essential for a better understanding of the disease process itself and the pathophysiological mechanisms underlying specific PD symptoms, as well as for the potential to use MEG in clinical care."
   },
   {
     "title": "Understanding cognitive functioning in glioma patients: The relevance of IDH‐mutation status and functional connectivity",
@@ -2324,7 +2449,8 @@
       "Brain networks"
     ],
     "openalex": "W2915663776",
-    "synced": true
+    "synced": true,
+    "summary": "Global functional connectivity is lower in patients with IDH-wt diffuse glioma compared to patients with IDH-mut diffuse glioma."
   },
   {
     "title": "Simultaneous MEG and EEG to detect ripples in people with focal epilepsy",
@@ -2356,7 +2482,8 @@
       "Other"
     ],
     "openalex": "W2914349016",
-    "synced": true
+    "synced": true,
+    "summary": "In hindsight, the multinational corporation they represented can, therefore, be viewed as ‘silently complicit’."
   },
   {
     "title": "Aberrant resting-state oscillatory brain activity in Parkinson's disease patients with visual hallucinations: An MEG source-space study",
@@ -2374,7 +2501,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W2921332207",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, a subset of PD patients with only VH showed slowing of MEG-based resting-state brain activity with an increase in theta activity, and a concomitant decrease in beta and gamma activity, which could indicate central cholinergic dysfunction as underlying mechanism of VH in PD."
   },
   {
     "title": "Brain network disintegration as a final common pathway for delirium: a systematic review and qualitative meta-analysis",
@@ -2389,7 +2517,8 @@
       "Brain networks"
     ],
     "openalex": "W2929359491",
-    "synced": true
+    "synced": true,
+    "summary": "Decreased connectivity strength and efficiency appear to characterize structural brain networks of patients at risk for delirium, possibly impairing the functional network, while functional network disintegration seems to be a final common pathway for the syndrome."
   },
   {
     "title": "The road ahead in clinical network neuroscience",
@@ -2407,7 +2536,8 @@
       "Brain networks"
     ],
     "openalex": "W2969375669",
-    "synced": true
+    "synced": true,
+    "summary": "By no means intended as a review of the current state of the field, it is instead meant as a conversation starter and source of inspiration to others."
   },
   {
     "title": "Amnestic Mild Cognitive Impairment Is Associated With Frequency-Specific Brain Network Alterations in Temporal Poles",
@@ -2422,7 +2552,8 @@
       "Brain networks"
     ],
     "openalex": "W2904081748",
-    "synced": true
+    "synced": true,
+    "summary": "Our results suggest that the TPs, which are involved early in AD pathology and belong to the memory circuitry, have an altered role in the functional network in aMCI."
   },
   {
     "title": "Resilience to cognitive impairment in the oldest-old: design of the EMIF-AD 90+ study",
@@ -2437,7 +2568,8 @@
       "Other"
     ],
     "openalex": "W2902480995",
-    "synced": true
+    "synced": true,
+    "summary": "TRIAL REGISTRATION: Nederlands Trial Register NTR5867 ."
   },
   {
     "title": "Resting-state MEG measurement of functional activation as a biomarker for cognitive decline in MS",
@@ -2454,7 +2586,8 @@
       "Biomarkers"
     ],
     "openalex": "W2901559245",
-    "synced": true
+    "synced": true,
+    "summary": "There is a clinically relevant slowing of neuronal activity in MS patients in parietotemporal cortical areas and the thalamus, strongly related to cognitive impairment."
   },
   {
     "title": "Safety, tolerability and efficacy of the glutaminyl cyclase inhibitor PQ912 in Alzheimer’s disease: results of a randomized, double-blind, placebo-controlled phase 2a study",
@@ -2469,7 +2602,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2895816045",
-    "synced": true
+    "synced": true,
+    "summary": "The maximal tolerated dose of PQ912 has been identified and the results support future studies at still lower doses reaching > 50% target occupancy, a longer up-titration phase to potentially induce adaptation and longer treatment periods to confirm the early signals of efficacy as seen in this study."
   },
   {
     "title": "Clinical correlates of quantitative EEG in Parkinson disease: A systematic review",
@@ -2486,7 +2620,8 @@
       "Parkinson’s disease"
     ],
     "openalex": "W2895561940",
-    "synced": true
+    "synced": true,
+    "summary": "qEEG measures reflecting EEG slowing, particularly decreased dominant frequency and increased θ power, correlate with cognitive impairment and predict future cognitive deterioration. qEEG could provide reliable and widely available biomarkers for nonmotor disease severity and progression in PD, potentially promoting early diagnosis of nonmotor symptoms and an objective monitoring of progression."
   },
   {
     "title": "Cognitive functioning and functional brain networks in postoperative WHO grade I meningioma patients",
@@ -2502,7 +2637,8 @@
       "Brain networks"
     ],
     "openalex": "W2891717414",
-    "synced": true
+    "synced": true,
+    "summary": "This study shows that cognitive functioning is correlated with functional connectivity in the default mode network and hub-pathology in WHO grade I meningioma patients."
   },
   {
     "title": "EEG Resting State Functional Connectivity in Adult Dyslexics Using Phase Lag Index and Graph Analysis",
@@ -2518,7 +2654,8 @@
       "Brain networks"
     ],
     "openalex": "W2888986025",
-    "synced": true
+    "synced": true,
+    "summary": "Finally, the current results extend our previous findings on children."
   },
   {
     "title": "A comparison between scalp- and source-reconstructed EEG networks",
@@ -2534,7 +2671,8 @@
       "Brain networks"
     ],
     "openalex": "W2952105217",
-    "synced": true
+    "synced": true,
+    "summary": "drawn regarding the topology of the underlying networks should, ideally, not depend on the approach."
   },
   {
     "title": "Oscillatory brain activity associates with neuroligin-3 expression and predicts progression free survival in patients with diffuse glioma",
@@ -2549,7 +2687,8 @@
       "Neural oscillations"
     ],
     "openalex": "W2887092549",
-    "synced": true
+    "synced": true,
+    "summary": "Lower levels of peritumor and global oscillatory brain activity are related to lower NLGN3 expression and longer PFS, corroborating preclinical research."
   },
   {
     "title": "Localization of the Epileptogenic Zone Using Interictal MEG and Machine Learning in a Large Cohort of Drug-Resistant Epilepsy Patients",
@@ -2566,7 +2705,8 @@
       "Epilepsy"
     ],
     "openalex": "W2885962237",
-    "synced": true
+    "synced": true,
+    "summary": "All four metrics localized the resection area but did not distinguish between surgery outcome groups, demonstrating that metrics derived from interictal MEG correspond to expert consensus based on several presurgical evaluation modalities, but do not yet localize the epileptogenic zone."
   },
   {
     "title": "The EMIF-AD PreclinAD study: study design and baseline cohort overview",
@@ -2581,7 +2721,8 @@
       "Other"
     ],
     "openalex": "W2886692233",
-    "synced": true
+    "synced": true,
+    "summary": "A rich baseline dataset of cognitively normal elderly individuals has been established to estimate risk factors and biomarkers for amyloid pathology and future cognitive decline."
   },
   {
     "title": "Strong Relation Between an EEG Functional Connectivity Measure and Postmenstrual Age: A New Potential Tool for Measuring Neonatal Brain Maturation",
@@ -2598,7 +2739,8 @@
       "Brain networks"
     ],
     "openalex": "W2883941759",
-    "synced": true
+    "synced": true,
+    "summary": "Moreover, PLI could be used to develop biomarkers for brain maturation and expose segregation processes in the neonatal brain."
   },
   {
     "title": "Interactions between frontal and posterior oscillatory dynamics support adjustment of stimulus processing during reinforcement learning",
@@ -2613,7 +2755,8 @@
       "Neural oscillations"
     ],
     "openalex": "W2881907413",
-    "synced": true
+    "synced": true,
+    "summary": "These results suggest that long-range oscillatory coupling supports post-feedback updating of stimulus processing."
   },
   {
     "title": "EEG Characteristics of Dementia With Lewy Bodies, Alzheimer’s Disease and Mixed Pathology",
@@ -2630,7 +2773,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2810418980",
-    "synced": true
+    "synced": true,
+    "summary": "It suggests that EEG slowing in DLB is influenced more by the α-synucleinopathy, or the associated cholinergic deficit, than by amyloid and tau pathology."
   },
   {
     "title": "Structural and Functional Neuroimaging in Multiple Sclerosis: From Atrophy, Lesions to Global Network Disruption",
@@ -2679,7 +2823,8 @@
       "Other"
     ],
     "openalex": "W2805348608",
-    "synced": true
+    "synced": true,
+    "summary": "The findings suggest a role of sleep-wake rhythm fragmentation in age-related medial temporal lobe atrophy, that might in part be prevented or reversible."
   },
   {
     "title": "Op weg naar klinisch gebruik van hoog-frequente oscillaties",
@@ -2694,7 +2839,8 @@
       "Neural oscillations"
     ],
     "openalex": "W3216247142",
-    "synced": true
+    "synced": true,
+    "summary": "Nicole onderzocht het nut van hoog-frequente oscillaties in zowel oppervlakte-EEG, magneto-encephalogram en intra-operatief elektrocorticogram voor diagnostiek en behandeling van epilepsie en kwam hierbij tot een aantal relevante conclusies."
   },
   {
     "title": "Quantitative EEG reflects non-dopaminergic disease severity in Parkinson’s disease",
@@ -2760,7 +2906,8 @@
       "Epilepsy"
     ],
     "openalex": "W2790125319",
-    "synced": true
+    "synced": true,
+    "summary": "Kurtosis beamforming may provide additional value when spikes are not clearly discernible on the sensors and support ECD localizations when dipoles are scattered."
   },
   {
     "title": "An exploratory clinical study of p38α kinase inhibition in Alzheimer's disease",
@@ -2776,7 +2923,8 @@
       "Excitation–inhibition"
     ],
     "openalex": "W2793237966",
-    "synced": true
+    "synced": true,
+    "summary": "Selective p38α inhibition in patients with early AD may improve episodic memory and potentially impact β-amyloid production."
   },
   {
     "title": "Explaining the heterogeneity of functional connectivity findings in multiple sclerosis: An empirically informed modeling study",
@@ -2793,7 +2941,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W2792510705",
-    "synced": true
+    "synced": true,
+    "summary": "Insufficient attention to these aspects likely explains contradictory findings in multiple sclerosis functional imaging studies so far."
   },
   {
     "title": "Minimum spanning tree analysis of the human connectome",
@@ -2808,7 +2957,8 @@
       "Other"
     ],
     "openalex": "W2790780660",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that the MST provides an elegant and straightforward approach to analyze structural brain networks, and to test network topological features of individual subjects in comparison to empirical null models."
   },
   {
     "title": "Virtual localization of the seizure onset zone: Using non-invasive MEG virtual electrodes at stereo-EEG electrode locations in refractory epilepsy patients",
@@ -2826,7 +2976,8 @@
       "Epilepsy"
     ],
     "openalex": "W2805042218",
-    "synced": true
+    "synced": true,
+    "summary": "Our findings show that spectral and functional connectivity properties of non-invasively obtained MEG-VEs match those of invasive SEEG recordings, and can characterize the SOZ."
   },
   {
     "title": "Comparing multilayer brain networks between groups: Introducing graph metrics and recommendations",
@@ -2889,7 +3040,8 @@
       "Brain networks"
     ],
     "openalex": "W2763902125",
-    "synced": true
+    "synced": true,
+    "summary": "DISCUSSION: These findings indicate that there is no (systematic) bias or inconsistency between template and native MRI co-registration of MEG."
   },
   {
     "title": "Neural network topology in ADHD; evidence for maturational delay and default-mode network alterations",
@@ -2923,7 +3075,8 @@
       "Brain networks"
     ],
     "openalex": "W2759472391",
-    "synced": true
+    "synced": true,
+    "summary": "The present approach may help to explore therapeutic effects aimed at preserving or restoring neuronal network integrity and contribute to better-informed intervention choices in future clinical trials in AD."
   },
   {
     "title": "Gray matter networks and clinical progression in subjects with predementia Alzheimer's disease",
@@ -2957,7 +3110,8 @@
       "Brain networks"
     ],
     "openalex": "W2745451165",
-    "synced": true
+    "synced": true,
+    "summary": "Since MZ twin pairs are genetically identical these results suggest a high genetic contribution to MEG-based EC patterns, leading to large similarities in brain connectivity patterns between two individuals even after 60 years of life or more."
   },
   {
     "title": "Brain network clustering with information flow motifs",
@@ -2972,7 +3126,8 @@
       "Brain networks"
     ],
     "openalex": "W2742650929",
-    "synced": true
+    "synced": true,
+    "summary": "A clustering based on this motif exposes a spatially coherent yet frequency-dependent sub-division between the posterior, occipital and frontal brain regions."
   },
   {
     "title": "Structure‐function relationships in the visual system in multiple sclerosis: an MEG and OCT study",
@@ -2989,7 +3144,8 @@
       "Multiple sclerosis"
     ],
     "openalex": "W2739150733",
-    "synced": true
+    "synced": true,
+    "summary": "These results suggest that visual cortex FC more than activity alters in the presence of MSON, which may guide the understanding of FC plasticity effects following MSON."
   },
   {
     "title": "Meditation is associated with increased brain network integration",
@@ -3036,7 +3192,8 @@
       "Other"
     ],
     "openalex": "W2775053725",
-    "synced": true
+    "synced": true,
+    "summary": "In particular, we show how strategic and essentialist silences as well as denial (literal, interpretative, implicatory) feature in political debates about human rights and political violence."
   },
   {
     "title": "Alzheimer’s disease: The state of the art in resting-state magnetoencephalography",
@@ -3087,7 +3244,8 @@
       "Brain networks"
     ],
     "openalex": "W2616690320",
-    "synced": true
+    "synced": true,
+    "summary": "Our results showed that lower levels of serum IGF-1 relate to a globally less integrated functional network in the beta and theta band."
   },
   {
     "title": "Changes in resting-state directed connectivity in cortico-subcortical networks correlate with cognitive function in Parkinson’s disease",
@@ -3120,7 +3278,8 @@
       "Brain networks"
     ],
     "openalex": "W2612332867",
-    "synced": true
+    "synced": true,
+    "summary": "Hum Brain Mapp 38:4019-4033, 2017. © 2017 Wiley Periodicals, Inc."
   },
   {
     "title": "Low normal cerebrospinal fluid Aβ42 levels predict clinical progression in nondemented subjects",
@@ -3135,7 +3294,8 @@
       "Other"
     ],
     "openalex": "W2598117906",
-    "synced": true
+    "synced": true,
+    "summary": "These findings suggest that research on preclinical markers for Alzheimer disease should take the continuum of CSF amyloid β1-42 levels within the normal range into account."
   },
   {
     "title": "MEG Beamformer-Based Reconstructions of Functional Networks in Mild Cognitive Impairment",
@@ -3152,7 +3312,8 @@
       "Brain networks"
     ],
     "openalex": "W2608456900",
-    "synced": true
+    "synced": true,
+    "summary": "As an exploratory study, we may conclude that: (1) the increases and decreases observed in PLI values in lower and upper alpha bands in MCI patients may be interpreted as a dual pattern of disconnection and aberrant functioning; (2) network measures are in line with connectivity findings, indicating a lower efficiency of the brain networks in MCI patients; (3) the MST centrality measures are more sensitive to detect subtle differences in the functional brain networks in MCI than traditional graph theoretical metrics."
   },
   {
     "title": "Selective impairment of hippocampus and posterior hub areas in Alzheimer’s disease: an MEG-based multiplex network study",
@@ -3171,7 +3332,8 @@
       "Brain networks"
     ],
     "openalex": "W2597055301",
-    "synced": true
+    "synced": true,
+    "summary": "Overall, our multiplex network study provides an effective framework to integrate the frequency-specific networks with different frequency patterns and reveal neuropathological mechanism of hub disruption in Alzheimer's disease."
   },
   {
     "title": "The Virtual Trial",
@@ -3186,7 +3348,8 @@
       "Other"
     ],
     "openalex": "W2592476491",
-    "synced": true
+    "synced": true,
+    "summary": "The virtual trial approach might become what both dementia and connectivity researchers have been waiting for: a versatile tool that turns our growing connectome knowledge into clinical predictions."
   },
   {
     "title": "Functional connectivity and network analysis during hypoactive delirium and recovery from anesthesia",
@@ -3232,7 +3395,8 @@
       "Other"
     ],
     "openalex": "W2586940689",
-    "synced": true
+    "synced": true,
+    "summary": "In summary, dynamic hub load relates to cognitive functioning in patients undergoing lesion resection: postoperative cognitive decline can be tracked and even predicted using dynamic hub load, suggesting it may be used as a prognostic marker for tailored treatment planning."
   },
   {
     "title": "The epidemic spreading model and the direction of information flow in brain networks",
@@ -3265,7 +3429,8 @@
       "Neural oscillations"
     ],
     "openalex": "W2663530779",
-    "synced": true
+    "synced": true,
+    "summary": "Our method requires minimal user effort and is easily applicable in a clinical setting."
   },
   {
     "title": "Directional information flow in patients with Alzheimer's disease. A source-space resting-state MEG study",
@@ -3283,7 +3448,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2641279378",
-    "synced": true
+    "synced": true,
+    "summary": "We conclude that AD pathology may affect the flow of information between brain regions, particularly from posterior hub regions, and that changes in the information flow in the beta band indicate an aspect of the pathophysiological process in AD."
   },
   {
     "title": "EEG functional network topology is associated with disability in patients with amyotrophic lateral sclerosis",
@@ -3299,7 +3465,8 @@
       "Brain networks"
     ],
     "openalex": "W2950423309",
-    "synced": true
+    "synced": true,
+    "summary": "These findings suggest that the topology of resting-state functional networks in ALS is affected by the disease in relation to disability."
   },
   {
     "title": "Relation between carotid stiffness, cognitive performance and brain connectivity in a healthy middle-aged population: an observational neurophysiological cohort study with magnetoencephalography",
@@ -3315,7 +3482,8 @@
       "Brain networks"
     ],
     "openalex": "W2567223657",
-    "synced": true
+    "synced": true,
+    "summary": "The increased connectivity might be a maladaptive phenomenon caused by disinhibition of neurons which may explain the direction of the results."
   },
   {
     "title": "Motif-Based Analysis of Effective Connectivity in Brain Networks",
@@ -3348,7 +3516,8 @@
       "Brain networks"
     ],
     "openalex": "W2551722370",
-    "synced": true
+    "synced": true,
+    "summary": "Identifying hubs noninvasively before surgery is a valuable approach with the potential of indicating the epileptogenic zone in patients without interictal abnormalities."
   },
   {
     "title": "Magnetoencephalography for the Detection of Intervention Effects of a Specific Nutrient Combination in Patients with Mild Alzheimer’s Disease: Results from an Exploratory Double-Blind, Randomized, Controlled Study",
@@ -3365,7 +3534,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2531841142",
-    "synced": true
+    "synced": true,
+    "summary": "MEG in randomized controlled trials is feasible but its value to disclose intervention effects of Souvenaid in mild AD patients needs to be studied further."
   },
   {
     "title": "Localising the auditory N1m with event-related beamformers: localisation accuracy following bilateral and unilateral stimulation",
@@ -3380,7 +3550,8 @@
       "Brain stimulation"
     ],
     "openalex": "W2514924894",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, event-related beamformers provide a useful alternative to equivalent-current dipole models in localisation of auditory evoked responses."
   },
   {
     "title": "Integrating cross-frequency and within band functional networks in resting-state MEG: A multi-layer network approach",
@@ -3412,7 +3583,8 @@
       "Other"
     ],
     "openalex": "W2473143713",
-    "synced": true
+    "synced": true,
+    "summary": "Higher scores on baseline MMSE were the only neuropsychological predictors of NI after 10 years."
   },
   {
     "title": "Graph analysis of EEG resting state functional networks in dyslexic readers",
@@ -3428,7 +3600,8 @@
       "Brain networks"
     ],
     "openalex": "W2468478141",
-    "synced": true
+    "synced": true,
+    "summary": "Collectively, our findings point to a less efficient network configuration in dyslexics relative to the more proficient configuration in the control group."
   },
   {
     "title": "Detecting epileptiform activity from deeper brain regions in spatially filtered MEG data",
@@ -3462,7 +3635,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2404819667",
-    "synced": true
+    "synced": true,
+    "summary": "We postulate that this novel approach using virtual electrodes can be used in future research to quantify functional interactions between the hippocampi and cortical areas."
   },
   {
     "title": "Preoperative evaluation using magnetoencephalography: Experience in 382 epilepsy patients",
@@ -3496,7 +3670,8 @@
       "Brain networks"
     ],
     "openalex": "W2345475267",
-    "synced": true
+    "synced": true,
+    "summary": "The present work suggests that both PLI and AEC depend on epoch length and that this has an impact on the reconstructed network topology, particularly at the scalp-level."
   },
   {
     "title": "Bayesian exponential random graph modeling of whole-brain structural networks across lifespan",
@@ -3584,7 +3759,8 @@
       "Brain networks"
     ],
     "openalex": "W2311303842",
-    "synced": true
+    "synced": true,
+    "summary": "Our results provide evidence that large-scale resting-state patterns of information flow in the human brain form frequency-dependent reentry loops that are dominated by flow from parieto-occipital cortex to integrative frontal areas in the higher-frequency bands, which is mirrored by a theta band anterior-to-posterior flow."
   },
   {
     "title": "Preclinical Alzheimer's disease: Definition, natural history, and diagnostic criteria",
@@ -3599,7 +3775,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2309442902",
-    "synced": true
+    "synced": true,
+    "summary": "This article is aimed at addressing all the different issues by providing for each of them an updated review of the literature and evidence, with practical recommendations."
   },
   {
     "title": "EEG-directed connectivity from posterior brain regions is decreased in dementia with Lewy bodies: a comparison with Alzheimer's disease and controls",
@@ -3632,7 +3809,8 @@
       "Brain networks"
     ],
     "openalex": "W2371711577",
-    "synced": true
+    "synced": true,
+    "summary": "We confirm that brain network connectivity shows quantitative changes across the life span and additionally demonstrate parallel qualitative changes in the connectivity pattern."
   },
   {
     "title": "A Mapping Between Structural and Functional Brain Networks",
@@ -3647,7 +3825,8 @@
       "Brain networks"
     ],
     "openalex": "W2257375677",
-    "synced": true
+    "synced": true,
+    "summary": "Even though similar overall properties for the structure-function mapping are found for different functional modalities, our results indicate that the structure-function relationship is modality dependent."
   },
   {
     "title": "High frequency oscillations and high frequency functional network characteristics in the intraoperative electrocorticogram in epilepsy",
@@ -3664,7 +3843,8 @@
       "Neural oscillations"
     ],
     "openalex": "W2547334805",
-    "synced": true
+    "synced": true,
+    "summary": "We confirmed previous findings of functional isolation in the gamma-band and found a first proof of functional integration in the FR-band network of channels covering presumed epileptogenic tissue."
   },
   {
     "title": "Predicting haemodynamic networks using electrophysiology: The role of non-linear and cross-frequency interactions",
@@ -3679,7 +3859,8 @@
       "Brain networks"
     ],
     "openalex": "W2292853453",
-    "synced": true
+    "synced": true,
+    "summary": "Our results indicate that a complete understanding of the electrophysiological basis of RSNs goes beyond simple frequency-specific analysis, and further exploration of non-linear and cross-frequency interactions will shed new light on distributed network connectivity, and its perturbation in pathology."
   },
   {
     "title": "Random forest to differentiate dementia with Lewy bodies from Alzheimer's disease",
@@ -3694,7 +3875,8 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2513920758",
-    "synced": true
+    "synced": true,
+    "summary": "DISCUSSION: Quantitative EEG has a higher discriminating value than the combination of the other multimodal variables in the differentiation between DLB and AD."
   },
   {
     "title": "Structural Brain Network Disturbances in the Psychosis Spectrum",
@@ -3709,7 +3891,8 @@
       "Brain networks"
     ],
     "openalex": "W2216897486",
-    "synced": true
+    "synced": true,
+    "summary": "These differences are more notable in clinical than in subclinical subjects with psychotic experiences."
   },
   {
     "title": "Magnetoencephalographic study of hand and foot sensorimotor organization in 325 consecutive patients evaluated for tumor or epilepsy surgery",
@@ -3726,7 +3909,8 @@
       "Epilepsy"
     ],
     "openalex": "W2127641670",
-    "synced": true
+    "synced": true,
+    "summary": "MEG localization of sensorimotor cortex activation was more successful for the hand compared to the foot."
   },
   {
     "title": "Knowing What We Know Now: International Crimes in Historical Perspective",
@@ -3741,7 +3925,8 @@
       "Other"
     ],
     "openalex": "W2402972377",
-    "synced": true
+    "synced": true,
+    "summary": "Legal scholars may also encounter problems when applying contemporary concepts to past atrocities."
   },
   {
     "title": "Declining functional connectivity and changing hub locations in Alzheimer’s disease: an EEG study",
@@ -3758,7 +3943,8 @@
       "Brain networks"
     ],
     "openalex": "W1914540552",
-    "synced": true
+    "synced": true,
+    "summary": "In conclusion, we observed decreasing functional connectivity in the posterior regions, together with a shifted hub location from posterior to central regions with increasing AD severity."
   },
   {
     "title": "Loss of EEG Network Efficiency Is Related to Cognitive Impairment in Dementia With Lewy Bodies",
@@ -3774,7 +3960,8 @@
       "Brain networks"
     ],
     "openalex": "W1949464660",
-    "synced": true
+    "synced": true,
+    "summary": "Functional networks of dementia with Lewy bodies patients are characterized by decreased connectivity strength and a loss of network efficiency and hubs."
   },
   {
     "title": "Identification of epileptic high frequency oscillations in the time domain by using MEG beamformer-based virtual sensors",
@@ -3822,7 +4009,8 @@
       "Other"
     ],
     "openalex": "W2397130986",
-    "synced": true
+    "synced": true,
+    "summary": "By mobilizing a contested and obsolete psychiatric concept as a title for a painting, the subject itself is mystified and the effect on the viewer of the painting is not only disorienting, but also ethically problematic."
   },
   {
     "title": "Hierarchical clustering in minimum spanning trees",
@@ -3838,7 +4026,8 @@
       "Other"
     ],
     "openalex": "W1979312837",
-    "synced": true
+    "synced": true,
+    "summary": "Our results therefore not only indicate that clusters can be found in MSTs, but also that the MSTs contain information about the underlying clusters of the original weighted network."
   },
   {
     "title": "Aging alterations in whole-brain networks during adulthood mapped with the minimum spanning tree indices: The interplay of density, connectivity cost and life-time trajectory",
