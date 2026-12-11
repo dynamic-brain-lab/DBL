@@ -134,7 +134,7 @@ def summarise(cache, wid, title, abstract):
 
 
 session = requests.Session()
-session.headers['User-Agent'] = 'DynamicBrainLab-publication-sync/2.0 (+https://github.com/leeghart/DBL)'
+session.headers['User-Agent'] = 'DynamicBrainLab-publication-sync/2.0 (+https://github.com/dynamic-brain-lab/DBL)'
 
 
 def get(path, **params):
