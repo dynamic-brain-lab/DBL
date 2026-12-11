@@ -1,0 +1,33 @@
+{
+  "label": {
+    "en": "Mission",
+    "nl": "Missie",
+    "pro": "Mission"
+  },
+  "heading": {
+    "en": "How does brain activity become thought?",
+    "nl": "Hoe wordt hersenactiviteit denken?",
+    "pro": "Linking brain dynamics to cognition"
+  },
+  "text_1": {
+    "en": "Our mission is to unravel how the activity of the brain relates to cognition: how remembering, paying attention and thinking arise from billions of nerve cells working together in rhythm, and what goes wrong when disease disturbs that teamwork.",
+    "nl": "Onze missie is ontrafelen hoe de activiteit van het brein samenhangt met cognitie: hoe onthouden, opletten en denken ontstaan uit miljarden zenuwcellen die samen in een ritme werken, en wat er misgaat als ziekte dat samenspel verstoort.",
+    "pro": "Our mission is to understand how large-scale brain dynamics relate to cognition: how oscillatory activity, functional connectivity and network organisation support memory, attention and thought, and how their disruption drives cognitive decline in neurological disease."
+  },
+  "text_2": {
+    "en": "That cannot be done with existing tools alone. Innovation is part of the job: new ways to measure the brain, new ways to read its signals, and new models and treatments. We build the methods we need, and share them.",
+    "nl": "Dat lukt niet met alleen de bestaande gereedschappen. Vernieuwing hoort bij het werk: nieuwe manieren om het brein te meten, om zijn signalen te lezen, en nieuwe modellen en behandelingen. We bouwen de methoden die we nodig hebben, en delen ze.",
+    "pro": "This requires methodological innovation as much as application: new recording technology, connectivity and complexity measures that are robust to known confounds, mechanistic models that link scales, and interventions that test causality. We develop these methods and make them available to the field."
+  },
+  "tribute": {
+    "label": {
+      "en": "Inspiration",
+      "nl": "Inspiratie"
+    },
+    "text": {
+      "en": "Much of this path was opened by <strong>Prof. Kees Stam</strong>. For decades he has been a great source of inspiration and an innovative force in clinical neurophysiology: he was among the first to study the brain as a network, developed new ways to measure how brain areas communicate, and inspired generations of researchers, including all of us.",
+      "nl": "Veel van deze weg is gebaand door <strong>prof. Kees Stam</strong>. Al decennia is hij een grote inspirator en een innovatieve kracht in de klinische neurofysiologie: hij was een van de eersten die het brein als netwerk bestudeerden, ontwikkelde nieuwe manieren om te meten hoe hersengebieden communiceren, en inspireerde generaties onderzoekers, ook ons allemaal.",
+      "pro": "Much of this work builds on <strong>Prof. Kees Stam</strong>, a great inspiration and innovative force in clinical neurophysiology over the past decades, from synchronization likelihood and the phase lag index to the early application of graph theory to EEG/MEG networks in neurological disease. He inspired generations of researchers, including all of us."
+    }
+  }
+}

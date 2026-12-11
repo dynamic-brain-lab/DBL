@@ -588,8 +588,8 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="switches">
     <div class="aud-switch" role="group" aria-label="Kies hoe de site wordt uitgelegd / Choose how the site is explained">
       <span class="thumb" aria-hidden="true"></span>
-      <button type="button" data-aud="gen" aria-pressed="true"><span class="long"><span class="l-en">For everyone</span><span class="l-nl">Voor geïnteresseerden</span></span><span class="short"><span class="l-en">Everyone</span><span class="l-nl">Geïnteresseerden</span></span></button>
-      <button type="button" data-aud="pro" aria-pressed="false"><span class="long"><span class="l-en">For researchers</span><span class="l-nl">Voor vakgenoten</span></span><span class="short"><span class="l-en">Researchers</span><span class="l-nl">Vakgenoten</span></span></button>
+      <button type="button" data-aud="gen" aria-pressed="true"><span class="long"><span data-cms="menu.audience_switch.everyone_button.long.en" class="l-en">For everyone</span><span data-cms="menu.audience_switch.everyone_button.long.nl" class="l-nl">Voor geïnteresseerden</span></span><span class="short"><span data-cms="menu.audience_switch.everyone_button.short.en" class="l-en">Everyone</span><span data-cms="menu.audience_switch.everyone_button.short.nl" class="l-nl">Geïnteresseerden</span></span></button>
+      <button type="button" data-aud="pro" aria-pressed="false"><span class="long"><span data-cms="menu.audience_switch.researchers_button.long.en" class="l-en">For researchers</span><span data-cms="menu.audience_switch.researchers_button.long.nl" class="l-nl">Voor vakgenoten</span></span><span class="short"><span data-cms="menu.audience_switch.researchers_button.short.en" class="l-en">Researchers</span><span data-cms="menu.audience_switch.researchers_button.short.nl" class="l-nl">Vakgenoten</span></span></button>
     </div>
     <div class="lang-switch" role="group" aria-label="Taal / Language">
       <button type="button" data-lang="nl" aria-pressed="false" lang="nl">NL</button>
@@ -598,15 +598,15 @@ dialog.viz[open]{animation:pop .3s ease}
   </div>
 
   <div class="nav-links" id="navlinks">
-    <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
-    <a href="#mission"><span class="l-en">Mission</span><span class="l-nl">Missie</span></a>
-    <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
-    <a href="#story"><span class="l-en">Story</span><span class="l-nl">Verhaal</span></a>
-    <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
-    <a href="#people"><span class="l-en">People</span><span class="l-nl">Team</span></a>
-    <a href="#publications"><span class="l-en">Publications</span><span class="l-nl">Publicaties</span></a>
-    <a href="#participate"><span class="aud-gen"><span class="l-en">Participate</span><span class="l-nl">Meedoen</span></span><span class="aud-pro">Refer a patient</span></a>
-    <a class="nav-cta" href="#contact">Contact</a>
+    <a href="#why"><span data-cms="menu.menu.item_1.en" class="l-en">Why</span><span data-cms="menu.menu.item_1.nl" class="l-nl">Waarom</span></a>
+    <a href="#mission"><span data-cms="menu.menu.item_2.en" class="l-en">Mission</span><span data-cms="menu.menu.item_2.nl" class="l-nl">Missie</span></a>
+    <a href="#research"><span data-cms="menu.menu.item_3.en" class="l-en">Research</span><span data-cms="menu.menu.item_3.nl" class="l-nl">Onderzoek</span></a>
+    <a href="#story"><span data-cms="menu.menu.item_4.en" class="l-en">Story</span><span data-cms="menu.menu.item_4.nl" class="l-nl">Verhaal</span></a>
+    <a href="#projects"><span data-cms="menu.menu.item_5.en" class="l-en">Projects</span><span data-cms="menu.menu.item_5.nl" class="l-nl">Projecten</span></a>
+    <a href="#people"><span data-cms="menu.menu.item_6.en" class="l-en">People</span><span data-cms="menu.menu.item_6.nl" class="l-nl">Team</span></a>
+    <a href="#publications"><span data-cms="menu.menu.item_7.en" class="l-en">Publications</span><span data-cms="menu.menu.item_7.nl" class="l-nl">Publicaties</span></a>
+    <a href="#participate"><span class="aud-gen"><span data-cms="menu.menu.item_8.en" class="l-en">Participate</span><span data-cms="menu.menu.item_8.nl" class="l-nl">Meedoen</span></span><span data-cms="menu.menu.item_8.pro" class="aud-pro">Refer a patient</span></a>
+    <a data-cms="menu.menu.item_9" class="nav-cta" href="#contact">Contact</a>
   </div>
   <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">≡</button>
 </nav>
@@ -621,25 +621,25 @@ dialog.viz[open]{animation:pop .3s ease}
 
     <!-- Amsterdam UMC logo: put the official (white/negative) logo at img/amsterdam-umc-logo.svg (or change the src to a .png). Hidden while the file is missing. -->
     <a class="hero-org" href="https://www.amsterdamumc.org" target="_blank" rel="noopener"><img src="img/amsterdam-umc-logo.svg" alt="Amsterdam UMC" onerror="this.parentElement.hidden=true"></a>
-    <span class="eyebrow"><span class="l-en">Clinical Neurophysiology · Amsterdam UMC</span><span class="l-nl">Klinische neurofysiologie · Amsterdam UMC</span></span>
+    <span class="eyebrow"><span data-cms="top.label.en" class="l-en">Clinical Neurophysiology · Amsterdam UMC</span><span data-cms="top.label.nl" class="l-nl">Klinische neurofysiologie · Amsterdam UMC</span></span>
 
-    <h1 class="aud-gen l-en" style="--c:42"><span class="ln">The brain is a communication network.</span><span class="ln lit">We study how and when communication fails.</span></h1>
-    <h1 class="aud-gen l-nl" style="--c:55"><span class="ln">Het brein is een communicatienetwerk.</span><span class="ln lit">Wij onderzoeken hoe en wanneer die communicatie hapert.</span></h1>
-    <h1 class="aud-pro" style="--c:38"><span class="ln">The brain is a network of oscillators.</span><span class="ln lit">We study how it falls out of tune.</span></h1>
+    <h1 class="aud-gen l-en" style="--c:42"><span data-cms="top.line_1.en" class="ln">The brain is a communication network.</span><span data-cms="top.line_2.en" class="ln lit">We study how and when communication fails.</span></h1>
+    <h1 class="aud-gen l-nl" style="--c:55"><span data-cms="top.line_1.nl" class="ln">Het brein is een communicatienetwerk.</span><span data-cms="top.line_2.nl" class="ln lit">Wij onderzoeken hoe en wanneer die communicatie hapert.</span></h1>
+    <h1 class="aud-pro" style="--c:38"><span data-cms="top.line_1.pro" class="ln">The brain is a network of oscillators.</span><span data-cms="top.line_2.pro" class="ln lit">We study how it falls out of tune.</span></h1>
 
     <div class="aud-gen">
-      <p class="plain l-en">We measure the brain's electrical rhythms to see how its networks change in diseases like Alzheimer's and epilepsy, and test whether gentle, non-invasive stimulation can help them work better again.</p>
-      <p class="plain l-nl">We meten de elektrische ritmes van de hersenen om te zien hoe hersennetwerken veranderen bij ziektes als alzheimer en epilepsie, en onderzoeken of milde stimulatie van buitenaf kan helpen om ze weer beter te laten werken.</p>
+      <p data-cms="top.text.en" class="plain l-en">We measure the brain's electrical rhythms to see how its networks change in diseases like Alzheimer's and epilepsy, and test whether gentle, non-invasive stimulation can help them work better again.</p>
+      <p data-cms="top.text.nl" class="plain l-nl">We meten de elektrische ritmes van de hersenen om te zien hoe hersennetwerken veranderen bij ziektes als alzheimer en epilepsie, en onderzoeken of milde stimulatie van buitenaf kan helpen om ze weer beter te laten werken.</p>
     </div>
     <div class="aud-pro">
-      <p class="plain">We use EEG and MEG to map how brain network activity relates to brain function and its failure, build computational models that explain the mechanisms, and test what those models predict with non-invasive stimulation, across dementia, epilepsy and other neurological disease.</p>
+      <p data-cms="top.text.pro" class="plain">We use EEG and MEG to map how brain network activity relates to brain function and its failure, build computational models that explain the mechanisms, and test what those models predict with non-invasive stimulation, across dementia, epilepsy and other neurological disease.</p>
     </div>
 
     <div class="cta-row">
-      <a class="btn btn-primary" href="#why"><span class="aud-gen"><span class="l-en">Why brain dynamics? →</span><span class="l-nl">Waarom hersendynamiek? →</span></span><span class="aud-pro">Why dynamics? →</span></a>
-      <a class="btn btn-ghost" href="#research"><span class="l-en">Explore our research</span><span class="l-nl">Ontdek ons onderzoek</span></a>
-      <a class="btn btn-ghost aud-gen" href="#participate"><span class="l-en">Take part in a study</span><span class="l-nl">Doe mee aan onderzoek</span></a>
-      <a class="btn btn-ghost aud-pro" href="#participate">Refer a patient</a>
+      <a class="btn btn-primary" href="#why"><span class="aud-gen"><span data-cms="top.buttons.button_1.en" class="l-en">Why brain dynamics? →</span><span data-cms="top.buttons.button_1.nl" class="l-nl">Waarom hersendynamiek? →</span></span><span data-cms="top.buttons.button_1.pro" class="aud-pro">Why dynamics? →</span></a>
+      <a class="btn btn-ghost" href="#research"><span data-cms="top.buttons.button_2.en" class="l-en">Explore our research</span><span data-cms="top.buttons.button_2.nl" class="l-nl">Ontdek ons onderzoek</span></a>
+      <a class="btn btn-ghost aud-gen" href="#participate"><span data-cms="top.buttons.button_3.en" class="l-en">Take part in a study</span><span data-cms="top.buttons.button_3.nl" class="l-nl">Doe mee aan onderzoek</span></a>
+      <a data-cms="top.buttons.button_3.pro" class="btn btn-ghost aud-pro" href="#participate">Refer a patient</a>
     </div>
   </div>
   <div class="scrollcue"><span class="bar"></span>Scroll</div>
@@ -651,40 +651,40 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="why-veil"></div>
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="aud-gen"><span class="l-en">Why dynamics</span><span class="l-nl">Waarom dynamiek</span></span><span class="aud-pro">Why dynamics</span></span>
+      <span class="eyebrow"><span class="aud-gen"><span data-cms="why.label.en" class="l-en">Why dynamics</span><span data-cms="why.label.nl" class="l-nl">Waarom dynamiek</span></span><span data-cms="why.label.pro" class="aud-pro">Why dynamics</span></span>
       <div class="aud-gen">
-        <h2 class="l-en">Why we look at the brain in motion</h2>
-        <p class="l-en">Most brain scans show what the brain looks like: its structure, or where harmful proteins have built up. But memory, attention and thinking don't live in a picture. They happen in activity that changes from moment to moment. That is why we study the brain's dynamics: its rhythms and teamwork over time.</p>
-        <h2 class="l-nl">Waarom we naar het brein in beweging kijken</h2>
-        <p class="l-nl">De meeste hersenscans laten zien hoe het brein eruitziet: de bouw, of waar schadelijke eiwitten zich hebben opgestapeld. Maar geheugen, aandacht en denken zitten niet in een foto. Ze ontstaan in activiteit die van moment tot moment verandert. Daarom bestuderen we de dynamiek van het brein: zijn ritmes en samenwerking in de tijd.</p>
+        <h2 data-cms="why.heading.en" class="l-en">Why we look at the brain in motion</h2>
+        <p data-cms="why.text.en" class="l-en">Most brain scans show what the brain looks like: its structure, or where harmful proteins have built up. But memory, attention and thinking don't live in a picture. They happen in activity that changes from moment to moment. That is why we study the brain's dynamics: its rhythms and teamwork over time.</p>
+        <h2 data-cms="why.heading.nl" class="l-nl">Waarom we naar het brein in beweging kijken</h2>
+        <p data-cms="why.text.nl" class="l-nl">De meeste hersenscans laten zien hoe het brein eruitziet: de bouw, of waar schadelijke eiwitten zich hebben opgestapeld. Maar geheugen, aandacht en denken zitten niet in een foto. Ze ontstaan in activiteit die van moment tot moment verandert. Daarom bestuderen we de dynamiek van het brein: zijn ritmes en samenwerking in de tijd.</p>
       </div>
       <div class="aud-pro">
-        <h2>Brain is time: the case for dynamics</h2>
-        <p>Structural and molecular markers (atrophy, amyloid, tau) describe the substrate, but cognition is a dynamical phenomenon: it lives in the temporal organisation of activity across large-scale networks. Pathology alone cannot explain cognitive decline, because the brain is not a linear system.</p>
+        <h2 data-cms="why.heading.pro">Brain is time: the case for dynamics</h2>
+        <p data-cms="why.text.pro">Structural and molecular markers (atrophy, amyloid, tau) describe the substrate, but cognition is a dynamical phenomenon: it lives in the temporal organisation of activity across large-scale networks. Pathology alone cannot explain cognitive decline, because the brain is not a linear system.</p>
       </div>
     </div>
 
     <div class="why-grid reveal">
       <div class="why-card">
         <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="10" width="16" height="20" rx="2"/><circle cx="10" cy="18" r="3"/><path d="M5 27l5-4 5 4"/><rect x="24" y="4" width="26" height="32" rx="2"/><path d="M28 4v32M46 4v32M24 12h4M24 20h4M24 28h4M46 12h4M46 20h4M46 28h4"/><path d="M32 22c2-6 4-6 6 0s4 6 6 0" /></svg><span class="n">01</span></div>
-        <h3><span class="aud-gen"><span class="l-en">A scan is a photo. The brain is a film.</span><span class="l-nl">Een scan is een foto. Het brein is een film.</span></span><span class="aud-pro">Function lives in dynamics</span></h3>
-        <p class="aud-gen l-en">A photo shows where things are, not how they move. To understand how the brain works, and how it fails, we need to watch it in action, in fractions of a second.</p>
-        <p class="aud-gen l-nl">Een foto laat zien waar dingen zijn, niet hoe ze bewegen. Om te begrijpen hoe het brein werkt en hoe het ontspoort, moeten we het in actie zien, in fracties van een seconde.</p>
-        <p class="aud-pro">Oscillations, synchronisation and network reconfiguration on millisecond-to-second timescales are the level at which cognition is implemented, and the level that EEG and MEG measure directly.</p>
+        <h3><span class="aud-gen"><span data-cms="why.card_1.title.en" class="l-en">A scan is a photo. The brain is a film.</span><span data-cms="why.card_1.title.nl" class="l-nl">Een scan is een foto. Het brein is een film.</span></span><span data-cms="why.card_1.title.pro" class="aud-pro">Function lives in dynamics</span></h3>
+        <p data-cms="why.card_1.text.en" class="aud-gen l-en">A photo shows where things are, not how they move. To understand how the brain works, and how it fails, we need to watch it in action, in fractions of a second.</p>
+        <p data-cms="why.card_1.text.nl" class="aud-gen l-nl">Een foto laat zien waar dingen zijn, niet hoe ze bewegen. Om te begrijpen hoe het brein werkt en hoe het ontspoort, moeten we het in actie zien, in fracties van een seconde.</p>
+        <p data-cms="why.card_1.text.pro" class="aud-pro">Oscillations, synchronisation and network reconfiguration on millisecond-to-second timescales are the level at which cognition is implemented, and the level that EEG and MEG measure directly.</p>
       </div>
       <div class="why-card">
         <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="10" r="3"/><circle cx="22" cy="6" r="3"/><circle cx="16" cy="22" r="3.5"/><circle cx="6" cy="32" r="3"/><circle cx="26" cy="32" r="3"/><path d="M10.5 11.5l3.5 8M19.5 7.5l-2.5 11M14 25l-6 5M19 25l5 5" opacity=".6"/><path d="M33 20h8m-3-3l3 3-3 3"/><circle cx="47" cy="12" r="3.5"/><path d="M41 32c0-6 2.5-9 6-9s6 3 6 9"/></svg><span class="n">02</span></div>
-        <h3><span class="aud-gen"><span class="l-en">Symptoms follow the network</span><span class="l-nl">Klachten volgen het netwerk</span></span><span class="aud-pro">Symptoms track network function</span></h3>
-        <p class="aud-gen l-en">How well someone remembers and thinks is more directly tied to how well their brain networks work together than to the amount of protein build-up. Treatments that act on brain function have so far often worked better than medicines aimed at the proteins.</p>
-        <p class="aud-gen l-nl">Hoe goed iemand onthoudt en denkt, hangt directer samen met hoe goed de hersennetwerken samenwerken dan met de hoeveelheid opgestapeld eiwit. Behandelingen die ingrijpen op het functioneren van het brein werken tot nu toe vaak beter dan medicijnen die op de eiwitten mikken.</p>
-        <p class="aud-pro">In neurodegeneration, symptomatic interventions acting on network function (levodopa, cholinesterase inhibitors, neuromodulation) have so far outperformed disease-modifying approaches, consistent with symptoms being more proximally linked to network dysfunction than to protein accumulation.</p>
+        <h3><span class="aud-gen"><span data-cms="why.card_2.title.en" class="l-en">Symptoms follow the network</span><span data-cms="why.card_2.title.nl" class="l-nl">Klachten volgen het netwerk</span></span><span data-cms="why.card_2.title.pro" class="aud-pro">Symptoms track network function</span></h3>
+        <p data-cms="why.card_2.text.en" class="aud-gen l-en">How well someone remembers and thinks is more directly tied to how well their brain networks work together than to the amount of protein build-up. Treatments that act on brain function have so far often worked better than medicines aimed at the proteins.</p>
+        <p data-cms="why.card_2.text.nl" class="aud-gen l-nl">Hoe goed iemand onthoudt en denkt, hangt directer samen met hoe goed de hersennetwerken samenwerken dan met de hoeveelheid opgestapeld eiwit. Behandelingen die ingrijpen op het functioneren van het brein werken tot nu toe vaak beter dan medicijnen die op de eiwitten mikken.</p>
+        <p data-cms="why.card_2.text.pro" class="aud-pro">In neurodegeneration, symptomatic interventions acting on network function (levodopa, cholinesterase inhibitors, neuromodulation) have so far outperformed disease-modifying approaches, consistent with symptoms being more proximally linked to network dysfunction than to protein accumulation.</p>
       </div>
       <div class="why-card">
         <div class="top"><svg viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14a15 12 0 0 1 28 0"/><path d="M36 10l4 4 4-5"/><path d="M40 26a15 12 0 0 1-28 0"/><path d="M16 30l-4-4-4 5"/><path d="M14 20c2.4-5 4.8-5 7.2 0s4.8 5 7.2 0 4.8-5 7.2 0" opacity=".7"/></svg><span class="n">03</span></div>
-        <h3><span class="aud-gen"><span class="l-en">Activity shapes the disease</span><span class="l-nl">Activiteit stuurt de ziekte</span></span><span class="aud-pro">Dynamics feed back on pathology</span></h3>
-        <p class="aud-gen l-en">The brain is not a simple chain of cause and effect. Disturbed activity can speed up damage to the brain, and restoring healthier activity might slow it down. That makes brain activity both something to measure and something to treat.</p>
-        <p class="aud-gen l-nl">Het brein is geen simpele keten van oorzaak en gevolg. Verstoorde activiteit kan de schade aan het brein versnellen, en gezondere activiteit herstellen zou die misschien kunnen afremmen. Hersenactiviteit is dus zowel iets om te meten als iets om te behandelen.</p>
-        <p class="aud-pro">Neural activity is not merely a readout: dysfunctional activity patterns can accelerate neurodegeneration (activity-dependent degeneration explains hub vulnerability), and early hyperactivity precedes oscillatory slowing in multiscale models. Restoring healthier dynamics may therefore slow degeneration: a hypothesis we test with model-guided stimulation.</p>
+        <h3><span class="aud-gen"><span data-cms="why.card_3.title.en" class="l-en">Activity shapes the disease</span><span data-cms="why.card_3.title.nl" class="l-nl">Activiteit stuurt de ziekte</span></span><span data-cms="why.card_3.title.pro" class="aud-pro">Dynamics feed back on pathology</span></h3>
+        <p data-cms="why.card_3.text.en" class="aud-gen l-en">The brain is not a simple chain of cause and effect. Disturbed activity can speed up damage to the brain, and restoring healthier activity might slow it down. That makes brain activity both something to measure and something to treat.</p>
+        <p data-cms="why.card_3.text.nl" class="aud-gen l-nl">Het brein is geen simpele keten van oorzaak en gevolg. Verstoorde activiteit kan de schade aan het brein versnellen, en gezondere activiteit herstellen zou die misschien kunnen afremmen. Hersenactiviteit is dus zowel iets om te meten als iets om te behandelen.</p>
+        <p data-cms="why.card_3.text.pro" class="aud-pro">Neural activity is not merely a readout: dysfunctional activity patterns can accelerate neurodegeneration (activity-dependent degeneration explains hub vulnerability), and early hyperactivity precedes oscillatory slowing in multiscale models. Restoring healthier dynamics may therefore slow degeneration: a hypothesis we test with model-guided stimulation.</p>
       </div>
     </div>
 
@@ -696,22 +696,22 @@ dialog.viz[open]{animation:pop .3s ease}
 <section class="band" id="mission">
   <div class="wrap mission-grid">
     <div class="mission-text">
-      <span class="eyebrow"><span class="aud-gen"><span class="l-en">Mission</span><span class="l-nl">Missie</span></span><span class="aud-pro">Mission</span></span>
-      <h2><span class="aud-gen"><span class="l-en">How does brain activity become thought?</span><span class="l-nl">Hoe wordt hersenactiviteit denken?</span></span><span class="aud-pro">Linking brain dynamics to cognition</span></h2>
-      <p class="aud-gen l-en">Our mission is to unravel how the activity of the brain relates to cognition: how remembering, paying attention and thinking arise from billions of nerve cells working together in rhythm, and what goes wrong when disease disturbs that teamwork.</p>
-      <p class="aud-gen l-nl">Onze missie is ontrafelen hoe de activiteit van het brein samenhangt met cognitie: hoe onthouden, opletten en denken ontstaan uit miljarden zenuwcellen die samen in een ritme werken, en wat er misgaat als ziekte dat samenspel verstoort.</p>
-      <p class="aud-pro">Our mission is to understand how large-scale brain dynamics relate to cognition: how oscillatory activity, functional connectivity and network organisation support memory, attention and thought, and how their disruption drives cognitive decline in neurological disease.</p>
-      <p class="aud-gen l-en">That cannot be done with existing tools alone. Innovation is part of the job: new ways to measure the brain, new ways to read its signals, and new models and treatments. We build the methods we need, and share them.</p>
-      <p class="aud-gen l-nl">Dat lukt niet met alleen de bestaande gereedschappen. Vernieuwing hoort bij het werk: nieuwe manieren om het brein te meten, om zijn signalen te lezen, en nieuwe modellen en behandelingen. We bouwen de methoden die we nodig hebben, en delen ze.</p>
-      <p class="aud-pro">This requires methodological innovation as much as application: new recording technology, connectivity and complexity measures that are robust to known confounds, mechanistic models that link scales, and interventions that test causality. We develop these methods and make them available to the field.</p>
+      <span class="eyebrow"><span class="aud-gen"><span data-cms="mission.label.en" class="l-en">Mission</span><span data-cms="mission.label.nl" class="l-nl">Missie</span></span><span data-cms="mission.label.pro" class="aud-pro">Mission</span></span>
+      <h2><span class="aud-gen"><span data-cms="mission.heading.en" class="l-en">How does brain activity become thought?</span><span data-cms="mission.heading.nl" class="l-nl">Hoe wordt hersenactiviteit denken?</span></span><span data-cms="mission.heading.pro" class="aud-pro">Linking brain dynamics to cognition</span></h2>
+      <p data-cms="mission.text_1.en" class="aud-gen l-en">Our mission is to unravel how the activity of the brain relates to cognition: how remembering, paying attention and thinking arise from billions of nerve cells working together in rhythm, and what goes wrong when disease disturbs that teamwork.</p>
+      <p data-cms="mission.text_1.nl" class="aud-gen l-nl">Onze missie is ontrafelen hoe de activiteit van het brein samenhangt met cognitie: hoe onthouden, opletten en denken ontstaan uit miljarden zenuwcellen die samen in een ritme werken, en wat er misgaat als ziekte dat samenspel verstoort.</p>
+      <p data-cms="mission.text_1.pro" class="aud-pro">Our mission is to understand how large-scale brain dynamics relate to cognition: how oscillatory activity, functional connectivity and network organisation support memory, attention and thought, and how their disruption drives cognitive decline in neurological disease.</p>
+      <p data-cms="mission.text_2.en" class="aud-gen l-en">That cannot be done with existing tools alone. Innovation is part of the job: new ways to measure the brain, new ways to read its signals, and new models and treatments. We build the methods we need, and share them.</p>
+      <p data-cms="mission.text_2.nl" class="aud-gen l-nl">Dat lukt niet met alleen de bestaande gereedschappen. Vernieuwing hoort bij het werk: nieuwe manieren om het brein te meten, om zijn signalen te lezen, en nieuwe modellen en behandelingen. We bouwen de methoden die we nodig hebben, en delen ze.</p>
+      <p data-cms="mission.text_2.pro" class="aud-pro">This requires methodological innovation as much as application: new recording technology, connectivity and complexity measures that are robust to known confounds, mechanistic models that link scales, and interventions that test causality. We develop these methods and make them available to the field.</p>
     </div>
     <figure class="tribute">
       <img src="img/people/cees-stam.webp" alt="Kees Stam" width="240" height="240" loading="lazy">
       <figcaption>
-        <span class="eyebrow"><span class="l-en">Inspiration</span><span class="l-nl">Inspiratie</span></span>
-        <p class="aud-gen l-en">Much of this path was opened by <strong>Prof. Kees Stam</strong>. For decades he has been a great source of inspiration and an innovative force in clinical neurophysiology: he was among the first to study the brain as a network, developed new ways to measure how brain areas communicate, and inspired generations of researchers, including all of us.</p>
-        <p class="aud-gen l-nl">Veel van deze weg is gebaand door <strong>prof. Kees Stam</strong>. Al decennia is hij een grote inspirator en een innovatieve kracht in de klinische neurofysiologie: hij was een van de eersten die het brein als netwerk bestudeerden, ontwikkelde nieuwe manieren om te meten hoe hersengebieden communiceren, en inspireerde generaties onderzoekers, ook ons allemaal.</p>
-        <p class="aud-pro">Much of this work builds on <strong>Prof. Kees Stam</strong>, a great inspiration and innovative force in clinical neurophysiology over the past decades, from synchronization likelihood and the phase lag index to the early application of graph theory to EEG/MEG networks in neurological disease. He inspired generations of researchers, including all of us.</p>
+        <span class="eyebrow"><span data-cms="mission.tribute.label.en" class="l-en">Inspiration</span><span data-cms="mission.tribute.label.nl" class="l-nl">Inspiratie</span></span>
+        <p data-cms="mission.tribute.text.en" class="aud-gen l-en">Much of this path was opened by <strong>Prof. Kees Stam</strong>. For decades he has been a great source of inspiration and an innovative force in clinical neurophysiology: he was among the first to study the brain as a network, developed new ways to measure how brain areas communicate, and inspired generations of researchers, including all of us.</p>
+        <p data-cms="mission.tribute.text.nl" class="aud-gen l-nl">Veel van deze weg is gebaand door <strong>prof. Kees Stam</strong>. Al decennia is hij een grote inspirator en een innovatieve kracht in de klinische neurofysiologie: hij was een van de eersten die het brein als netwerk bestudeerden, ontwikkelde nieuwe manieren om te meten hoe hersengebieden communiceren, en inspireerde generaties onderzoekers, ook ons allemaal.</p>
+        <p data-cms="mission.tribute.text.pro" class="aud-pro">Much of this work builds on <strong>Prof. Kees Stam</strong>, a great inspiration and innovative force in clinical neurophysiology over the past decades, from synchronization likelihood and the phase lag index to the early application of graph theory to EEG/MEG networks in neurological disease. He inspired generations of researchers, including all of us.</p>
       </figcaption>
     </figure>
   </div>
@@ -721,16 +721,16 @@ dialog.viz[open]{animation:pop .3s ease}
 <section class="band" id="research">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="l-en">What we work on</span><span class="l-nl">Waar we aan werken</span></span>
+      <span class="eyebrow"><span data-cms="research.label.en" class="l-en">What we work on</span><span data-cms="research.label.nl" class="l-nl">Waar we aan werken</span></span>
       <div class="aud-gen">
-        <h2 class="l-en">How does a dynamic brain network go wrong, and can we help it?</h2>
-        <p class="l-en">Your brain works because billions of nerve cells keep up a shared rhythm. In diseases like Alzheimer's, that teamwork slowly breaks down. Our research follows four steps: measure, analyse, simulate and stimulate. Click a step for a short visual explanation.</p>
-        <h2 class="l-nl">Hoe raakt een dynamisch hersennetwerk ontregeld, en kunnen we helpen?</h2>
-        <p class="l-nl">Je hersenen werken doordat miljarden zenuwcellen samen een gedeeld ritme aanhouden. Bij ziektes als alzheimer raakt dat samenspel langzaam verstoord. Ons onderzoek volgt vier stappen: meten, analyseren, simuleren en stimuleren. Klik op een stap voor een korte uitleg in beeld.</p>
+        <h2 data-cms="research.heading.en" class="l-en">How does a dynamic brain network go wrong, and can we help it?</h2>
+        <p data-cms="research.text.en" class="l-en">Your brain works because billions of nerve cells keep up a shared rhythm. In diseases like Alzheimer's, that teamwork slowly breaks down. Our research follows four steps: measure, analyse, simulate and stimulate. Click a step for a short visual explanation.</p>
+        <h2 data-cms="research.heading.nl" class="l-nl">Hoe raakt een dynamisch hersennetwerk ontregeld, en kunnen we helpen?</h2>
+        <p data-cms="research.text.nl" class="l-nl">Je hersenen werken doordat miljarden zenuwcellen samen een gedeeld ritme aanhouden. Bij ziektes als alzheimer raakt dat samenspel langzaam verstoord. Ons onderzoek volgt vier stappen: meten, analyseren, simuleren en stimuleren. Klik op een stap voor een korte uitleg in beeld.</p>
       </div>
       <div class="aud-pro">
-        <h2>From measured brain dynamics to mechanistic models</h2>
-        <p>Four intertwined threads, all circling the same question: what does a failing brain network look like, and where can we intervene? Each card opens a schematic illustration.</p>
+        <h2 data-cms="research.heading.pro">From measured brain dynamics to mechanistic models</h2>
+        <p data-cms="research.text.pro">Four intertwined threads, all circling the same question: what does a failing brain network look like, and where can we intervene? Each card opens a schematic illustration.</p>
       </div>
     </div>
 
@@ -739,52 +739,52 @@ dialog.viz[open]{animation:pop .3s ease}
       <button type="button" class="card rcard" data-topic="measure">
         <span class="idx">01</span>
         <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 23h7l3.5-10 5.5 20 5-25 5 22 3.5-7H43"/></svg>
-        <span class="tag"><span class="aud-gen"><span class="l-en">Measure</span><span class="l-nl">Meet</span></span><span class="aud-pro">EEG · MEG · OPM</span></span>
-        <span class="ttl"><span class="aud-gen"><span class="l-en">Listening to brain rhythms</span><span class="l-nl">Luisteren naar hersenritmes</span></span><span class="aud-pro">Measure</span></span>
+        <span class="tag"><span class="aud-gen"><span data-cms="research.step_1.tag.en" class="l-en">Measure</span><span data-cms="research.step_1.tag.nl" class="l-nl">Meet</span></span><span data-cms="research.step_1.tag.pro" class="aud-pro">EEG · MEG · OPM</span></span>
+        <span class="ttl"><span class="aud-gen"><span data-cms="research.step_1.title.en" class="l-en">Listening to brain rhythms</span><span data-cms="research.step_1.title.nl" class="l-nl">Luisteren naar hersenritmes</span></span><span data-cms="research.step_1.title.pro" class="aud-pro">Measure</span></span>
         <span class="txt">
-          <span class="aud-gen"><span class="l-en">With EEG (sensors on the scalp) and MEG (a scanner that picks up tiny magnetic fields) we record the brain's electrical activity: safely, painlessly and from outside the head.</span><span class="l-nl">Met EEG (sensoren op de hoofdhuid) en MEG (een scanner die minuscule magnetische velden oppikt) meten we de elektrische activiteit van de hersenen: veilig, pijnloos en van buitenaf.</span></span>
-          <span class="aud-pro">High-density EEG and MEG across cohorts and multicentre trials, from conventional cryogenic MEG to wearable OPM-MEG, with atlas-based beamformer source reconstruction.</span>
+          <span class="aud-gen"><span data-cms="research.step_1.text.en" class="l-en">With EEG (sensors on the scalp) and MEG (a scanner that picks up tiny magnetic fields) we record the brain's electrical activity: safely, painlessly and from outside the head.</span><span data-cms="research.step_1.text.nl" class="l-nl">Met EEG (sensoren op de hoofdhuid) en MEG (een scanner die minuscule magnetische velden oppikt) meten we de elektrische activiteit van de hersenen: veilig, pijnloos en van buitenaf.</span></span>
+          <span data-cms="research.step_1.text.pro" class="aud-pro">High-density EEG and MEG across cohorts and multicentre trials, from conventional cryogenic MEG to wearable OPM-MEG, with atlas-based beamformer source reconstruction.</span>
         </span>
-        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+        <span class="more"><span class="aud-gen"><span data-cms="research.step_1.link.en" class="l-en">See how it works</span><span data-cms="research.step_1.link.nl" class="l-nl">Bekijk hoe het werkt</span></span><span data-cms="research.step_1.link.pro" class="aud-pro">Open illustration</span><i>→</i></span>
       </button>
 
       <!-- 02 ANALYSE -->
       <button type="button" class="card rcard" data-topic="analyse">
         <span class="idx">02</span>
         <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 13l8.5 9.5M33 10l-8 11M20.5 26l-8 8M25.5 26l8 7M14 12l16-2.5" opacity=".55"/><circle cx="10.5" cy="12.5" r="3.5"/><circle cx="34" cy="9" r="3"/><circle cx="23" cy="24" r="4.5"/><circle cx="10" cy="36" r="3"/><circle cx="36" cy="35" r="3.5"/></svg>
-        <span class="tag"><span class="aud-gen"><span class="l-en">Analyse</span><span class="l-nl">Analyseer</span></span><span class="aud-pro">Connectivity · Biomarkers</span></span>
-        <span class="ttl"><span class="aud-gen"><span class="l-en">Finding the patterns</span><span class="l-nl">Patronen ontdekken</span></span><span class="aud-pro">Analyse</span></span>
+        <span class="tag"><span class="aud-gen"><span data-cms="research.step_2.tag.en" class="l-en">Analyse</span><span data-cms="research.step_2.tag.nl" class="l-nl">Analyseer</span></span><span data-cms="research.step_2.tag.pro" class="aud-pro">Connectivity · Biomarkers</span></span>
+        <span class="ttl"><span class="aud-gen"><span data-cms="research.step_2.title.en" class="l-en">Finding the patterns</span><span data-cms="research.step_2.title.nl" class="l-nl">Patronen ontdekken</span></span><span data-cms="research.step_2.title.pro" class="aud-pro">Analyse</span></span>
         <span class="txt">
-          <span class="aud-gen"><span class="l-en">From the recordings we work out which brain areas keep pace with each other, and how that network changes with disease and age. Reliable patterns can help recognise disease and show whether a treatment works.</span><span class="l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen, en hoe dat netwerk verandert bij ziekte en ouder worden. Betrouwbare patronen kunnen helpen ziekte te herkennen en te laten zien of een behandeling werkt.</span></span>
-          <span class="aud-pro">Functional connectivity and graph-theoretic analysis of large-scale networks across disease and lifespan, and the development and validation of robust EEG/MEG biomarkers for diagnosis, monitoring and trial endpoints.</span>
+          <span class="aud-gen"><span data-cms="research.step_2.text.en" class="l-en">From the recordings we work out which brain areas keep pace with each other, and how that network changes with disease and age. Reliable patterns can help recognise disease and show whether a treatment works.</span><span data-cms="research.step_2.text.nl" class="l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen, en hoe dat netwerk verandert bij ziekte en ouder worden. Betrouwbare patronen kunnen helpen ziekte te herkennen en te laten zien of een behandeling werkt.</span></span>
+          <span data-cms="research.step_2.text.pro" class="aud-pro">Functional connectivity and graph-theoretic analysis of large-scale networks across disease and lifespan, and the development and validation of robust EEG/MEG biomarkers for diagnosis, monitoring and trial endpoints.</span>
         </span>
-        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+        <span class="more"><span class="aud-gen"><span data-cms="research.step_2.link.en" class="l-en">See how it works</span><span data-cms="research.step_2.link.nl" class="l-nl">Bekijk hoe het werkt</span></span><span data-cms="research.step_2.link.pro" class="aud-pro">Open illustration</span><i>→</i></span>
       </button>
 
       <!-- 03 SIMULATE -->
       <button type="button" class="card rcard" data-topic="simulate">
         <span class="idx">03</span>
         <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="23" cy="23" r="15" opacity=".25"/><path d="M23 23l9-6"/><circle cx="38" cy="23" r="2.6" fill="currentColor"/><circle cx="33.6" cy="33.6" r="2" fill="currentColor"/><circle cx="23" cy="38" r="2.6" fill="currentColor"/><circle cx="12.4" cy="33.6" r="2" fill="currentColor"/><circle cx="8" cy="23" r="2.6" fill="currentColor"/><circle cx="12.4" cy="12.4" r="2" fill="currentColor"/><circle cx="23" cy="8" r="2.6" fill="currentColor"/><circle cx="33.6" cy="12.4" r="2" fill="currentColor"/></svg>
-        <span class="tag"><span class="aud-gen"><span class="l-en">Simulate</span><span class="l-nl">Simuleer</span></span><span class="aud-pro">Neural mass · E/I · Virtual brain</span></span>
-        <span class="ttl"><span class="aud-gen"><span class="l-en">A brain in the computer</span><span class="l-nl">Een brein in de computer</span></span><span class="aud-pro">Simulate</span></span>
+        <span class="tag"><span class="aud-gen"><span data-cms="research.step_3.tag.en" class="l-en">Simulate</span><span data-cms="research.step_3.tag.nl" class="l-nl">Simuleer</span></span><span data-cms="research.step_3.tag.pro" class="aud-pro">Neural mass · E/I · Virtual brain</span></span>
+        <span class="ttl"><span class="aud-gen"><span data-cms="research.step_3.title.en" class="l-en">A brain in the computer</span><span data-cms="research.step_3.title.nl" class="l-nl">Een brein in de computer</span></span><span data-cms="research.step_3.title.pro" class="aud-pro">Simulate</span></span>
         <span class="txt">
-          <span class="aud-gen"><span class="l-en">We build computer models in which brain areas behave like rhythms that influence each other. In the model we can test what goes wrong in a disease, and try out treatments virtually first.</span><span class="l-nl">We bouwen computermodellen waarin hersengebieden zich gedragen als ritmes die elkaar beïnvloeden. In het model testen we wat er bij een ziekte misgaat, en proberen we behandelingen eerst virtueel uit.</span></span>
-          <span class="aud-pro">Whole-brain neural mass and coupled-oscillator models with excitation–inhibition balance as a core axis, simulating how pathology and activity spread over the connectome, up to virtual epilepsy surgery.</span>
+          <span class="aud-gen"><span data-cms="research.step_3.text.en" class="l-en">We build computer models in which brain areas behave like rhythms that influence each other. In the model we can test what goes wrong in a disease, and try out treatments virtually first.</span><span data-cms="research.step_3.text.nl" class="l-nl">We bouwen computermodellen waarin hersengebieden zich gedragen als ritmes die elkaar beïnvloeden. In het model testen we wat er bij een ziekte misgaat, en proberen we behandelingen eerst virtueel uit.</span></span>
+          <span data-cms="research.step_3.text.pro" class="aud-pro">Whole-brain neural mass and coupled-oscillator models with excitation–inhibition balance as a core axis, simulating how pathology and activity spread over the connectome, up to virtual epilepsy surgery.</span>
         </span>
-        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+        <span class="more"><span class="aud-gen"><span data-cms="research.step_3.link.en" class="l-en">See how it works</span><span data-cms="research.step_3.link.nl" class="l-nl">Bekijk hoe het werkt</span></span><span data-cms="research.step_3.link.pro" class="aud-pro">Open illustration</span><i>→</i></span>
       </button>
 
       <!-- 04 STIMULATE -->
       <button type="button" class="card rcard" data-topic="stimulate">
         <span class="idx">04</span>
         <svg class="ico" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="9" r="5"/><circle cx="29" cy="9" r="5"/><path d="M13 20a14 10 0 0 0 20 0M9 26.5a19 13 0 0 0 28 0" opacity=".6"/><path d="M8 43a15 13 0 0 1 30 0"/></svg>
-        <span class="tag"><span class="aud-gen"><span class="l-en">Stimulate</span><span class="l-nl">Stimuleer</span></span><span class="aud-pro">tACS · TMS</span></span>
-        <span class="ttl"><span class="aud-gen"><span class="l-en">Gently nudging the brain</span><span class="l-nl">Het brein een zetje geven</span></span><span class="aud-pro">Stimulate</span></span>
+        <span class="tag"><span class="aud-gen"><span data-cms="research.step_4.tag.en" class="l-en">Stimulate</span><span data-cms="research.step_4.tag.nl" class="l-nl">Stimuleer</span></span><span data-cms="research.step_4.tag.pro" class="aud-pro">tACS · TMS</span></span>
+        <span class="ttl"><span class="aud-gen"><span data-cms="research.step_4.title.en" class="l-en">Gently nudging the brain</span><span data-cms="research.step_4.title.nl" class="l-nl">Het brein een zetje geven</span></span><span data-cms="research.step_4.title.pro" class="aud-pro">Stimulate</span></span>
         <span class="txt">
-          <span class="aud-gen"><span class="l-en">With weak electrical currents (tACS) or magnetic pulses (TMS), applied from outside the head, we try to steer disrupted brain activity back towards a healthier rhythm.</span><span class="l-nl">Met zwakke stroompjes (tACS) of magnetische pulsjes (TMS) van buitenaf proberen we verstoorde hersenactiviteit terug te sturen naar een gezonder ritme.</span></span>
-          <span class="aud-pro">Personalised, increasingly closed-loop tACS and TMS protocols that test model predictions and aim to nudge disrupted network activity back toward healthier regimes.</span>
+          <span class="aud-gen"><span data-cms="research.step_4.text.en" class="l-en">With weak electrical currents (tACS) or magnetic pulses (TMS), applied from outside the head, we try to steer disrupted brain activity back towards a healthier rhythm.</span><span data-cms="research.step_4.text.nl" class="l-nl">Met zwakke stroompjes (tACS) of magnetische pulsjes (TMS) van buitenaf proberen we verstoorde hersenactiviteit terug te sturen naar een gezonder ritme.</span></span>
+          <span data-cms="research.step_4.text.pro" class="aud-pro">Personalised, increasingly closed-loop tACS and TMS protocols that test model predictions and aim to nudge disrupted network activity back toward healthier regimes.</span>
         </span>
-        <span class="more"><span class="aud-gen"><span class="l-en">See how it works</span><span class="l-nl">Bekijk hoe het werkt</span></span><span class="aud-pro">Open illustration</span><i>→</i></span>
+        <span class="more"><span class="aud-gen"><span data-cms="research.step_4.link.en" class="l-en">See how it works</span><span data-cms="research.step_4.link.nl" class="l-nl">Bekijk hoe het werkt</span></span><span data-cms="research.step_4.link.pro" class="aud-pro">Open illustration</span><i>→</i></span>
       </button>
     </div>
   </div>
@@ -794,45 +794,45 @@ dialog.viz[open]{animation:pop .3s ease}
 <section class="band" id="story">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="aud-gen"><span class="l-en">Our story</span><span class="l-nl">Ons verhaal</span></span><span class="aud-pro">Research trajectory</span></span>
-      <h2><span class="aud-gen"><span class="l-en">From seeing brain networks to steering them</span><span class="l-nl">Van hersennetwerken zien naar ze bijsturen</span></span><span class="aud-pro">From mapping networks to modulating them</span></h2>
-      <p class=" aud-gen l-en">Our research has grown step by step. First we learned to see the brain’s networks, then to understand how they fail, and now we are testing whether we can help them recover.</p><p class=" aud-gen l-nl">Ons onderzoek is stap voor stap gegroeid. Eerst leerden we de netwerken van het brein te zien, daarna te begrijpen hoe ze ontsporen, en nu onderzoeken we of we ze kunnen helpen herstellen.</p><p class=" aud-pro">A trajectory from MEG methodology, via network phenotypes of neurological disease and mechanistic modelling, to model-guided intervention.</p>
+      <span class="eyebrow"><span class="aud-gen"><span data-cms="story.label.en" class="l-en">Our story</span><span data-cms="story.label.nl" class="l-nl">Ons verhaal</span></span><span data-cms="story.label.pro" class="aud-pro">Research trajectory</span></span>
+      <h2><span class="aud-gen"><span data-cms="story.heading.en" class="l-en">From seeing brain networks to steering them</span><span data-cms="story.heading.nl" class="l-nl">Van hersennetwerken zien naar ze bijsturen</span></span><span data-cms="story.heading.pro" class="aud-pro">From mapping networks to modulating them</span></h2>
+      <p data-cms="story.text.en" class=" aud-gen l-en">Our research has grown step by step. First we learned to see the brain’s networks, then to understand how they fail, and now we are testing whether we can help them recover.</p><p data-cms="story.text.nl" class=" aud-gen l-nl">Ons onderzoek is stap voor stap gegroeid. Eerst leerden we de netwerken van het brein te zien, daarna te begrijpen hoe ze ontsporen, en nu onderzoeken we of we ze kunnen helpen herstellen.</p><p data-cms="story.text.pro" class=" aud-pro">A trajectory from MEG methodology, via network phenotypes of neurological disease and mechanistic modelling, to model-guided intervention.</p>
     </div>
 
     <ol class="timeline reveal">
       <li class="phase" style="--i:0">
         <span class="node" aria-hidden="true"></span>
-        <span class="era">2005 – 2012</span>
-        <h3><span class="aud-gen"><span class="l-en">Seeing the network</span><span class="l-nl">Het netwerk zichtbaar maken</span></span><span class="aud-pro">Source-space network methods</span></h3>
-        <p class=" aud-gen l-en">We developed ways to turn MEG recordings into maps of brain activity, and of which brain areas communicate with each other.</p><p class=" aud-gen l-nl">We ontwikkelden manieren om MEG-metingen om te zetten in kaarten van hersenactiviteit, en van welke hersengebieden met elkaar communiceren.</p><p class=" aud-pro">Beamformer source reconstruction and atlas-based, leakage-insensitive connectivity (PLI) made frequency-specific whole-brain networks measurable.</p>
+        <span data-cms="story.period_1.years" class="era">2005 – 2012</span>
+        <h3><span class="aud-gen"><span data-cms="story.period_1.title.en" class="l-en">Seeing the network</span><span data-cms="story.period_1.title.nl" class="l-nl">Het netwerk zichtbaar maken</span></span><span data-cms="story.period_1.title.pro" class="aud-pro">Source-space network methods</span></h3>
+        <p data-cms="story.period_1.text.en" class=" aud-gen l-en">We developed ways to turn MEG recordings into maps of brain activity, and of which brain areas communicate with each other.</p><p data-cms="story.period_1.text.nl" class=" aud-gen l-nl">We ontwikkelden manieren om MEG-metingen om te zetten in kaarten van hersenactiviteit, en van welke hersengebieden met elkaar communiceren.</p><p data-cms="story.period_1.text.pro" class=" aud-pro">Beamformer source reconstruction and atlas-based, leakage-insensitive connectivity (PLI) made frequency-specific whole-brain networks measurable.</p>
       </li>
       <li class="phase" style="--i:1">
         <span class="node" aria-hidden="true"></span>
-        <span class="era"><span class="l-en">2010s</span><span class="l-nl">jaren 2010</span></span>
-        <h3><span class="aud-gen"><span class="l-en">Networks in disease</span><span class="l-nl">Netwerken bij ziekte</span></span><span class="aud-pro">Network phenotypes of disease</span></h3>
-        <p class=" aud-gen l-en">We mapped how brain networks change in Alzheimer's disease, epilepsy, MS and Parkinson's disease, and a computer model showed why the busiest hubs are hit hardest.</p><p class=" aud-gen l-nl">We brachten in kaart hoe hersennetwerken veranderen bij alzheimer, epilepsie, MS en parkinson, en een computermodel liet zien waarom juist de drukste knooppunten het hardst geraakt worden.</p><p class=" aud-pro">Graph-theoretic network analysis across neurological disease; a neural mass model showed that activity-dependent degeneration explains hub vulnerability in AD.</p>
+        <span class="era"><span data-cms="story.period_2.years.en" class="l-en">2010s</span><span data-cms="story.period_2.years.nl" class="l-nl">jaren 2010</span></span>
+        <h3><span class="aud-gen"><span data-cms="story.period_2.title.en" class="l-en">Networks in disease</span><span data-cms="story.period_2.title.nl" class="l-nl">Netwerken bij ziekte</span></span><span data-cms="story.period_2.title.pro" class="aud-pro">Network phenotypes of disease</span></h3>
+        <p data-cms="story.period_2.text.en" class=" aud-gen l-en">We mapped how brain networks change in Alzheimer's disease, epilepsy, MS and Parkinson's disease, and a computer model showed why the busiest hubs are hit hardest.</p><p data-cms="story.period_2.text.nl" class=" aud-gen l-nl">We brachten in kaart hoe hersennetwerken veranderen bij alzheimer, epilepsie, MS en parkinson, en een computermodel liet zien waarom juist de drukste knooppunten het hardst geraakt worden.</p><p data-cms="story.period_2.text.pro" class=" aud-pro">Graph-theoretic network analysis across neurological disease; a neural mass model showed that activity-dependent degeneration explains hub vulnerability in AD.</p>
       </li>
       <li class="phase" style="--i:2">
         <span class="node" aria-hidden="true"></span>
-        <span class="era">2020 – 2023</span>
-        <h3><span class="aud-gen"><span class="l-en">From pattern to mechanism</span><span class="l-nl">Van patroon naar mechanisme</span></span><span class="aud-pro">Mechanisms and markers</span></h3>
-        <p class=" aud-gen l-en">Computer models linked overactive brain cells to the slowing of brain rhythms, and new measures captured the balance between excitation and inhibition.</p><p class=" aud-gen l-nl">Computermodellen verbonden overactieve hersencellen met het trager worden van hersenritmes, en nieuwe maten legden de balans tussen prikkeling en remming vast.</p><p class=" aud-pro">Multiscale neural mass models link neuronal hyperactivity to oscillatory slowing; MEG markers of E/I balance and network complexity for early-stage AD.</p>
+        <span data-cms="story.period_3.years" class="era">2020 – 2023</span>
+        <h3><span class="aud-gen"><span data-cms="story.period_3.title.en" class="l-en">From pattern to mechanism</span><span data-cms="story.period_3.title.nl" class="l-nl">Van patroon naar mechanisme</span></span><span data-cms="story.period_3.title.pro" class="aud-pro">Mechanisms and markers</span></h3>
+        <p data-cms="story.period_3.text.en" class=" aud-gen l-en">Computer models linked overactive brain cells to the slowing of brain rhythms, and new measures captured the balance between excitation and inhibition.</p><p data-cms="story.period_3.text.nl" class=" aud-gen l-nl">Computermodellen verbonden overactieve hersencellen met het trager worden van hersenritmes, en nieuwe maten legden de balans tussen prikkeling en remming vast.</p><p data-cms="story.period_3.text.pro" class=" aud-pro">Multiscale neural mass models link neuronal hyperactivity to oscillatory slowing; MEG markers of E/I balance and network complexity for early-stage AD.</p>
       </li>
       <li class="phase" style="--i:3">
         <span class="node" aria-hidden="true"></span>
-        <span class="era"><span class="l-en">2024 – now</span><span class="l-nl">2024 – nu</span></span>
-        <h3><span class="aud-gen"><span class="l-en">From mechanism to treatment</span><span class="l-nl">Van mechanisme naar behandeling</span></span><span class="aud-pro">Towards intervention</span></h3>
-        <p class=" aud-gen l-en">Network changes turn out to start before symptoms, our measures hold up in new patient groups, and we now test model-guided brain stimulation in patients.</p><p class=" aud-gen l-nl">Netwerkveranderingen blijken al vóór de klachten te beginnen, onze maten houden stand in nieuwe patiëntgroepen, en we testen nu modelgestuurde hersenstimulatie bij patiënten.</p><p class=" aud-pro">Pre-symptomatic network changes in autosomal dominant AD, replicated connectivity markers, wearable OPM-MEG, and model-guided stimulation trials (TMSLA, ELEKTRA).</p>
+        <span class="era"><span data-cms="story.period_4.years.en" class="l-en">2024 – now</span><span data-cms="story.period_4.years.nl" class="l-nl">2024 – nu</span></span>
+        <h3><span class="aud-gen"><span data-cms="story.period_4.title.en" class="l-en">From mechanism to treatment</span><span data-cms="story.period_4.title.nl" class="l-nl">Van mechanisme naar behandeling</span></span><span data-cms="story.period_4.title.pro" class="aud-pro">Towards intervention</span></h3>
+        <p data-cms="story.period_4.text.en" class=" aud-gen l-en">Network changes turn out to start before symptoms, our measures hold up in new patient groups, and we now test model-guided brain stimulation in patients.</p><p data-cms="story.period_4.text.nl" class=" aud-gen l-nl">Netwerkveranderingen blijken al vóór de klachten te beginnen, onze maten houden stand in nieuwe patiëntgroepen, en we testen nu modelgestuurde hersenstimulatie bij patiënten.</p><p data-cms="story.period_4.text.pro" class=" aud-pro">Pre-symptomatic network changes in autosomal dominant AD, replicated connectivity markers, wearable OPM-MEG, and model-guided stimulation trials (TMSLA, ELEKTRA).</p>
       </li>
     </ol>
 
     <figure class="trend reveal" id="trend" hidden>
       <div class="trend-head">
-        <h3><span class="aud-gen"><span class="l-en">Where our work is heading</span><span class="l-nl">Waar ons werk naartoe gaat</span></span><span class="aud-pro">Shift in output</span></h3>
-        <div class="legend"><span><i style="background:#ECE2CA"></i><span class="l-en">EEG/MEG analysis</span><span class="l-nl">EEG/MEG-analyse</span></span><span><i style="background:var(--tide)"></i><span class="l-en">Computer models</span><span class="l-nl">Computermodellen</span></span><span><i style="background:var(--pulse)"></i><span class="l-en">Brain stimulation</span><span class="l-nl">Hersenstimulatie</span></span></div>
+        <h3><span class="aud-gen"><span data-cms="story.chart.title.en" class="l-en">Where our work is heading</span><span data-cms="story.chart.title.nl" class="l-nl">Waar ons werk naartoe gaat</span></span><span data-cms="story.chart.title.pro" class="aud-pro">Shift in output</span></h3>
+        <div class="legend"><span><i style="background:#ECE2CA"></i><span data-cms="story.chart.legend.item_1.en" class="l-en">EEG/MEG analysis</span><span data-cms="story.chart.legend.item_1.nl" class="l-nl">EEG/MEG-analyse</span></span><span><i style="background:var(--tide)"></i><span data-cms="story.chart.legend.item_2.en" class="l-en">Computer models</span><span data-cms="story.chart.legend.item_2.nl" class="l-nl">Computermodellen</span></span><span><i style="background:var(--pulse)"></i><span data-cms="story.chart.legend.item_3.en" class="l-en">Brain stimulation</span><span data-cms="story.chart.legend.item_3.nl" class="l-nl">Hersenstimulatie</span></span></div>
       </div>
       <svg id="trend-svg" viewBox="0 0 720 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Share of publications on EEG/MEG analysis, computer models and brain stimulation"></svg>
-      <figcaption class=" aud-gen l-en">Share of our publications about EEG/MEG analysis, computer models and brain stimulation, per 3-year window (2015–2017 up to now). Based on automatic topic labels, so read it as a trend rather than exact numbers.</figcaption><figcaption class=" aud-gen l-nl">Aandeel van onze publicaties over EEG/MEG-analyse, computermodellen en hersenstimulatie, per periode van 3 jaar (2015–2017 tot nu). Gebaseerd op automatische onderwerplabels: lees het als trend, niet als exacte getallen.</figcaption><figcaption class=" aud-pro">Proportion of lab publications labelled EEG/MEG (incl. OPM-MEG), computational modelling / excitation–inhibition, and brain stimulation (TMS, tACS, tDCS, e-field modelling), 3-year trailing windows from 2015–2017; automatic labels from the publication catalogue.</figcaption>
+      <figcaption data-cms="story.chart.caption.en" class=" aud-gen l-en">Share of our publications about EEG/MEG analysis, computer models and brain stimulation, per 3-year window (2015–2017 up to now). Based on automatic topic labels, so read it as a trend rather than exact numbers.</figcaption><figcaption data-cms="story.chart.caption.nl" class=" aud-gen l-nl">Aandeel van onze publicaties over EEG/MEG-analyse, computermodellen en hersenstimulatie, per periode van 3 jaar (2015–2017 tot nu). Gebaseerd op automatische onderwerplabels: lees het als trend, niet als exacte getallen.</figcaption><figcaption data-cms="story.chart.caption.pro" class=" aud-pro">Proportion of lab publications labelled EEG/MEG (incl. OPM-MEG), computational modelling / excitation–inhibition, and brain stimulation (TMS, tACS, tDCS, e-field modelling), 3-year trailing windows from 2015–2017; automatic labels from the publication catalogue.</figcaption>
     </figure>
   </div>
 </section>
@@ -841,40 +841,40 @@ dialog.viz[open]{animation:pop .3s ease}
 <section class="band" id="projects" style="background:var(--abyss)">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="l-en">Active work</span><span class="l-nl">Lopend werk</span></span>
-      <h2><span class="l-en">Projects &amp; trials</span><span class="l-nl">Projecten &amp; studies</span></h2>
-      <p class="aud-gen l-en">What we're working on right now: a new kind of brain scanner, studies with patients, and brain measurements for large medicine studies.</p>
-      <p class="aud-gen l-nl">Waar we nu aan werken: een nieuw soort hersenscanner, studies met patiënten en hersenmetingen voor grote geneesmiddelenstudies.</p>
-      <p class="aud-pro">New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials.</p>
+      <span class="eyebrow"><span data-cms="projects.label.en" class="l-en">Active work</span><span data-cms="projects.label.nl" class="l-nl">Lopend werk</span></span>
+      <h2><span data-cms="projects.heading.en" class="l-en">Projects &amp; trials</span><span data-cms="projects.heading.nl" class="l-nl">Projecten &amp; studies</span></h2>
+      <p data-cms="projects.text.en" class="aud-gen l-en">What we're working on right now: a new kind of brain scanner, studies with patients, and brain measurements for large medicine studies.</p>
+      <p data-cms="projects.text.nl" class="aud-gen l-nl">Waar we nu aan werken: een nieuw soort hersenscanner, studies met patiënten en hersenmetingen voor grote geneesmiddelenstudies.</p>
+      <p data-cms="projects.text.pro" class="aud-pro">New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials.</p>
     </div>
     <div class="projects reveal">
       <div class="project has-bg" style="--bg:url(img/projects/opm-meg.webp)">
         <div class="acr">OPM-MEG<span><span class="l-en">with Cerca</span><span class="l-nl">met Cerca</span></span></div>
-        <p class="aud-gen l-en">A new kind of brain scanner: a lightweight helmet instead of a large, fixed machine. It fits every head size, lets people move, and can pick up activity from deeper parts of the brain. Developed together with Cerca Magnetics, led by Arjan Hillebrand.</p>
-        <p class="aud-gen l-nl">Een nieuw soort hersenscanner: een lichte helm in plaats van een groot, vast apparaat. Hij past op elk hoofd, je mag erin bewegen en hij kan activiteit uit diepere delen van de hersenen oppikken. Ontwikkeld samen met Cerca Magnetics, onder leiding van Arjan Hillebrand.</p>
-        <p class="aud-pro">Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
-        <div class="yrs"><span class="l-en">Ongoing</span><span class="l-nl">Lopend</span></div>
+        <p data-cms="projects.project_1.text.en" class="aud-gen l-en">A new kind of brain scanner: a lightweight helmet instead of a large, fixed machine. It fits every head size, lets people move, and can pick up activity from deeper parts of the brain. Developed together with Cerca Magnetics, led by Arjan Hillebrand.</p>
+        <p data-cms="projects.project_1.text.nl" class="aud-gen l-nl">Een nieuw soort hersenscanner: een lichte helm in plaats van een groot, vast apparaat. Hij past op elk hoofd, je mag erin bewegen en hij kan activiteit uit diepere delen van de hersenen oppikken. Ontwikkeld samen met Cerca Magnetics, onder leiding van Arjan Hillebrand.</p>
+        <p data-cms="projects.project_1.text.pro" class="aud-pro">Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand.</p>
+        <div class="yrs"><span data-cms="projects.project_1.status.en" class="l-en">Ongoing</span><span data-cms="projects.project_1.status.nl" class="l-nl">Lopend</span></div>
       </div>
       <div class="project has-bg" style="--bg:url(img/projects/tmsla.webp)" id="tmsla">
         <div class="acr">TMSLA<span><span class="l-en">RCT · recruiting</span><span class="l-nl">RCT · werving loopt</span></span></div>
-        <p class="aud-gen l-en">Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href="#participate" style="color:var(--tide)">Want to take part? →</a></p>
-        <p class="aud-gen l-nl">Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href="#participate" style="color:var(--tide)">Wilt u meedoen? →</a></p>
-        <p class="aud-pro">A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="#participate" style="color:var(--tide)">Refer a patient →</a></p>
-        <div class="yrs"><span class="l-en">Recruiting</span><span class="l-nl">Werving</span></div>
+        <p data-cms="projects.project_2.text.en" class="aud-gen l-en">Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href="#participate" style="color:var(--tide)">Want to take part? →</a></p>
+        <p data-cms="projects.project_2.text.nl" class="aud-gen l-nl">Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href="#participate" style="color:var(--tide)">Wilt u meedoen? →</a></p>
+        <p data-cms="projects.project_2.text.pro" class="aud-pro">A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href="#participate" style="color:var(--tide)">Refer a patient →</a></p>
+        <div class="yrs"><span data-cms="projects.project_2.status.en" class="l-en">Recruiting</span><span data-cms="projects.project_2.status.nl" class="l-nl">Werving</span></div>
       </div>
       <div class="project has-bg" style="--bg:url(img/projects/elektra.webp)" id="elektra">
         <div class="acr">ELEKTRA<span>ZonMw</span></div>
-        <p class="aud-gen l-en">Brain stimulation at home for people with early Alzheimer’s disease: a personal treatment with weak electrical currents that adapts to the user's own brain activity, and that patients can apply themselves.</p>
-        <p class="aud-gen l-nl">Hersenstimulatie thuis voor mensen met beginnende alzheimer: een persoonlijke behandeling met zwakke stroompjes die zich aanpast aan de eigen hersenactiviteit, en die patiënten zelf kunnen toepassen.</p>
-        <p class="aud-pro">Personalised, adaptive, home-based transcranial alternating current stimulation (tACS) in patients with early Alzheimer’s disease.</p>
-        <div class="yrs">2026 – 2029</div>
+        <p data-cms="projects.project_3.text.en" class="aud-gen l-en">Brain stimulation at home for people with early Alzheimer’s disease: a personal treatment with weak electrical currents that adapts to the user's own brain activity, and that patients can apply themselves.</p>
+        <p data-cms="projects.project_3.text.nl" class="aud-gen l-nl">Hersenstimulatie thuis voor mensen met beginnende alzheimer: een persoonlijke behandeling met zwakke stroompjes die zich aanpast aan de eigen hersenactiviteit, en die patiënten zelf kunnen toepassen.</p>
+        <p data-cms="projects.project_3.text.pro" class="aud-pro">Personalised, adaptive, home-based transcranial alternating current stimulation (tACS) in patients with early Alzheimer’s disease.</p>
+        <div data-cms="projects.project_3.status" class="yrs">2026 – 2029</div>
       </div>
       <div class="project has-bg" style="--bg:url(img/projects/eeglab.webp)">
         <div class="acr">EEGlab<span><span class="l-en">Trial analysis</span><span class="l-nl">Trial-analyse</span></span></div>
-        <p class="aud-gen l-en">For medicine studies that run in several hospitals at once, we analyse the brain measurements (EEG) centrally, without knowing who received which treatment, so the results stay objective.</p>
-        <p class="aud-gen l-nl">Voor geneesmiddelenstudies die in meerdere ziekenhuizen tegelijk lopen, analyseren we de hersenmetingen (EEG) centraal, zonder te weten wie welke behandeling kreeg, zodat de resultaten objectief blijven.</p>
-        <p class="aud-pro">Central, blinded EEG analysis for multicentre pharmacological trials, providing neurophysiological endpoints for industry-sponsored drug studies.</p>
-        <div class="yrs"><span class="l-en">Ongoing</span><span class="l-nl">Lopend</span></div>
+        <p data-cms="projects.project_4.text.en" class="aud-gen l-en">For medicine studies that run in several hospitals at once, we analyse the brain measurements (EEG) centrally, without knowing who received which treatment, so the results stay objective.</p>
+        <p data-cms="projects.project_4.text.nl" class="aud-gen l-nl">Voor geneesmiddelenstudies die in meerdere ziekenhuizen tegelijk lopen, analyseren we de hersenmetingen (EEG) centraal, zonder te weten wie welke behandeling kreeg, zodat de resultaten objectief blijven.</p>
+        <p data-cms="projects.project_4.text.pro" class="aud-pro">Central, blinded EEG analysis for multicentre pharmacological trials, providing neurophysiological endpoints for industry-sponsored drug studies.</p>
+        <div class="yrs"><span data-cms="projects.project_4.status.en" class="l-en">Ongoing</span><span data-cms="projects.project_4.status.nl" class="l-nl">Lopend</span></div>
       </div>
     </div>
   </div>
@@ -895,13 +895,13 @@ dialog.viz[open]{animation:pop .3s ease}
     <div id="publications-container"></div>
 
     <div class="reveal" style="margin-top:70px;padding-top:50px;border-top:1px solid var(--line)">
-      <span class="eyebrow"><span class="l-en">Support</span><span class="l-nl">Steun</span></span>
-      <h3 style="font-size:1.35rem;margin:14px 0 6px"><span class="l-en">Funding &amp; collaboration</span><span class="l-nl">Financiering &amp; samenwerking</span></h3>
-      <p class="l-en" style="color:var(--mute);max-width:620px;margin:0">Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.</p>
-      <p class="l-nl" style="color:var(--mute);max-width:620px;margin:0">Ons werk wordt gesteund door publieke onderzoeksfinanciers. Daarnaast doet het EEGlab centrale, geblindeerde EEG-analyses voor klinische studies van bedrijven.</p>
+      <span class="eyebrow"><span data-cms="funding.label.en" class="l-en">Support</span><span data-cms="funding.label.nl" class="l-nl">Steun</span></span>
+      <h3 style="font-size:1.35rem;margin:14px 0 6px"><span data-cms="funding.title.en" class="l-en">Funding &amp; collaboration</span><span data-cms="funding.title.nl" class="l-nl">Financiering &amp; samenwerking</span></h3>
+      <p data-cms="funding.text.en" class="l-en" style="color:var(--mute);max-width:620px;margin:0">Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.</p>
+      <p data-cms="funding.text.nl" class="l-nl" style="color:var(--mute);max-width:620px;margin:0">Ons werk wordt gesteund door publieke onderzoeksfinanciers. Daarnaast doet het EEGlab centrale, geblindeerde EEG-analyses voor klinische studies van bedrijven.</p>
       <div class="funders">
-        <a href="https://www.zonmw.nl/" target="_blank" rel="noopener">ZonMw</a><a href="https://www.nwo.nl/" target="_blank" rel="noopener">NWO</a><a href="https://www.alzheimer-nederland.nl/" target="_blank" rel="noopener">Alzheimer Nederland</a><span>Stichting VUmc funds</span>
-        <a href="https://www.hersenstichting.nl/" target="_blank" rel="noopener">Hersenstichting</a><a href="https://www.health-holland.com/" target="_blank" rel="noopener">Health~Holland</a><span>Collectebussenfonds</span><a href="https://amsterdamneuroscience.nl/" target="_blank" rel="noopener">Amsterdam Neuroscience</a>
+        <a data-cms="funding.funders.item_1" href="https://www.zonmw.nl/" target="_blank" rel="noopener">ZonMw</a><a data-cms="funding.funders.item_2" href="https://www.nwo.nl/" target="_blank" rel="noopener">NWO</a><a data-cms="funding.funders.item_3" href="https://www.alzheimer-nederland.nl/" target="_blank" rel="noopener">Alzheimer Nederland</a><span data-cms="funding.funders.text_1">Stichting VUmc funds</span>
+        <a data-cms="funding.funders.item_4" href="https://www.hersenstichting.nl/" target="_blank" rel="noopener">Hersenstichting</a><a data-cms="funding.funders.item_5" href="https://www.health-holland.com/" target="_blank" rel="noopener">Health~Holland</a><span data-cms="funding.funders.text_2">Collectebussenfonds</span><a data-cms="funding.funders.item_6" href="https://amsterdamneuroscience.nl/" target="_blank" rel="noopener">Amsterdam Neuroscience</a>
       </div>
     </div>
   </div>
@@ -912,96 +912,96 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="wrap">
     <div class="aud-gen">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="l-en">Take part in research</span><span class="l-nl">Meedoen aan onderzoek</span></span>
-      <h2>Deelnemen aan onderzoek</h2>
-      <p class="l-en">Our studies depend on the people who take part. Information for participants is in Dutch, as our studies run at Amsterdam UMC.</p>
-      <p class="l-nl">Ons onderzoek kan niet zonder de mensen die meedoen. Hieronder vindt u de studie waarvoor we nu deelnemers zoeken.</p>
+      <span class="eyebrow"><span data-cms="participate.patients.label.en" class="l-en">Take part in research</span><span data-cms="participate.patients.label.nl" class="l-nl">Meedoen aan onderzoek</span></span>
+      <h2 data-cms="participate.patients.heading">Deelnemen aan onderzoek</h2>
+      <p data-cms="participate.patients.text.en" class="l-en">Our studies depend on the people who take part. Information for participants is in Dutch, as our studies run at Amsterdam UMC.</p>
+      <p data-cms="participate.patients.text.nl" class="l-nl">Ons onderzoek kan niet zonder de mensen die meedoen. Hieronder vindt u de studie waarvoor we nu deelnemers zoeken.</p>
     </div>
 
     <div class="trial reveal" lang="nl">
       <div class="trial-main">
-        <span class="trial-status"><span class="dot"></span><span class="l-en">Recruiting</span><span class="l-nl">Werving loopt</span></span>
-        <h3>TMSLA: kan magnetische hersenstimulatie de ziekte van Alzheimer afremmen?</h3>
-        <p>In deze studie onderzoeken we of herhaalde transcraniële magnetische stimulatie (TMS) achteruitgang van het geheugen en denken kan vertragen bij mensen in een vroege fase van de ziekte van Alzheimer. TMS is een niet-invasieve behandeling: een spoel tegen het hoofd geeft korte magnetische pulsjes af. De helft van de deelnemers krijgt een nepbehandeling (placebo), zodat we het effect eerlijk kunnen vergelijken.</p>
+        <span class="trial-status"><span class="dot"></span><span data-cms="participate.patients.study.status.en" class="l-en">Recruiting</span><span data-cms="participate.patients.study.status.nl" class="l-nl">Werving loopt</span></span>
+        <h3 data-cms="participate.patients.study.title">TMSLA: kan magnetische hersenstimulatie de ziekte van Alzheimer afremmen?</h3>
+        <p data-cms="participate.patients.study.text">In deze studie onderzoeken we of herhaalde transcraniële magnetische stimulatie (TMS) achteruitgang van het geheugen en denken kan vertragen bij mensen in een vroege fase van de ziekte van Alzheimer. TMS is een niet-invasieve behandeling: een spoel tegen het hoofd geeft korte magnetische pulsjes af. De helft van de deelnemers krijgt een nepbehandeling (placebo), zodat we het effect eerlijk kunnen vergelijken.</p>
 
         <div class="trial-cols">
           <div>
-            <h4>Wie kan meedoen?</h4>
+            <h4 data-cms="participate.patients.study.column_1.subheading">Wie kan meedoen?</h4>
             <ul>
-              <li>Vroege fase van de ziekte van Alzheimer</li>
-              <li>Tussen 50 en 85 jaar oud</li>
-              <li>Met een mantelzorger die betrokken is</li>
-              <li>Geen actieve epilepsie</li>
-              <li>Geen andere redenen waarom TMS of de metingen niet mogelijk zijn</li>
+              <li data-cms="participate.patients.study.column_1.point_1">Vroege fase van de ziekte van Alzheimer</li>
+              <li data-cms="participate.patients.study.column_1.point_2">Tussen 50 en 85 jaar oud</li>
+              <li data-cms="participate.patients.study.column_1.point_3">Met een mantelzorger die betrokken is</li>
+              <li data-cms="participate.patients.study.column_1.point_4">Geen actieve epilepsie</li>
+              <li data-cms="participate.patients.study.column_1.point_5">Geen andere redenen waarom TMS of de metingen niet mogelijk zijn</li>
             </ul>
           </div>
           <div>
-            <h4>Wat houdt het in?</h4>
+            <h4 data-cms="participate.patients.study.column_2.subheading">Wat houdt het in?</h4>
             <ul>
-              <li>24 weken behandeling: 2 weken dagelijks (ma–vr), daarna 22 weken één keer per week</li>
-              <li>Ongeveer 45 minuten per sessie</li>
-              <li>Bij het Alzheimercentrum Amsterdam, Amsterdam UMC</li>
-              <li>Behandeling en extra onderzoeken zijn kosteloos; reis- en parkeerkosten worden vergoed</li>
+              <li data-cms="participate.patients.study.column_2.point_1">24 weken behandeling: 2 weken dagelijks (ma–vr), daarna 22 weken één keer per week</li>
+              <li data-cms="participate.patients.study.column_2.point_2">Ongeveer 45 minuten per sessie</li>
+              <li data-cms="participate.patients.study.column_2.point_3">Bij het Alzheimercentrum Amsterdam, Amsterdam UMC</li>
+              <li data-cms="participate.patients.study.column_2.point_4">Behandeling en extra onderzoeken zijn kosteloos; reis- en parkeerkosten worden vergoed</li>
             </ul>
           </div>
         </div>
       </div>
 
       <div class="trial-side">
-        <h4>Interesse?</h4>
-        <p>Op de studiewebsite vindt u alle informatie en kunt u zich aanmelden. Twijfelt u of u in aanmerking komt? Neem gerust contact op.</p>
-        <a class="btn btn-primary" href="https://www.tmsla.nl/aanmelden.html" target="_blank" rel="noopener"><span class="l-en">Sign up (in Dutch) →</span><span class="l-nl">Aanmelden →</span></a>
-        <a class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener"><span class="l-en">About the study (in Dutch)</span><span class="l-nl">Meer over de studie</span></a>
-        <div class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
+        <h4 data-cms="participate.patients.signup.subheading">Interesse?</h4>
+        <p data-cms="participate.patients.signup.text">Op de studiewebsite vindt u alle informatie en kunt u zich aanmelden. Twijfelt u of u in aanmerking komt? Neem gerust contact op.</p>
+        <a class="btn btn-primary" href="https://www.tmsla.nl/aanmelden.html" target="_blank" rel="noopener"><span data-cms="participate.patients.signup.button_1.en" class="l-en">Sign up (in Dutch) →</span><span data-cms="participate.patients.signup.button_1.nl" class="l-nl">Aanmelden →</span></a>
+        <a class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener"><span data-cms="participate.patients.signup.button_2.en" class="l-en">About the study (in Dutch)</span><span data-cms="participate.patients.signup.button_2.nl" class="l-nl">Meer over de studie</span></a>
+        <div data-cms="participate.patients.signup.email" class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
       </div>
     </div>
 
-    <p class="note reveal" lang="nl">Deelname is altijd vrijwillig en u kunt op elk moment stoppen, zonder opgave van reden. Voor vragen over andere studies of over ons onderzoek kunt u <a href="#contact" style="color:var(--tide)">contact met ons opnemen</a>.</p>
+    <p data-cms="participate.patients.note" class="note reveal" lang="nl">Deelname is altijd vrijwillig en u kunt op elk moment stoppen, zonder opgave van reden. Voor vragen over andere studies of over ons onderzoek kunt u <a href="#contact" style="color:var(--tide)">contact met ons opnemen</a>.</p>
     </div>
 
     <div class="aud-pro">
       <div class="sec-head reveal">
-        <span class="eyebrow">For clinicians</span>
-        <h2>Refer a patient to TMSLA</h2>
-        <p>We are recruiting patients with early Alzheimer's disease for TMSLA, a randomised, sham-controlled trial of repetitive TMS at Amsterdam UMC. If you see a patient who may be eligible, we welcome your referral.</p>
+        <span data-cms="participate.clinicians.label" class="eyebrow">For clinicians</span>
+        <h2 data-cms="participate.clinicians.heading">Refer a patient to TMSLA</h2>
+        <p data-cms="participate.clinicians.text">We are recruiting patients with early Alzheimer's disease for TMSLA, a randomised, sham-controlled trial of repetitive TMS at Amsterdam UMC. If you see a patient who may be eligible, we welcome your referral.</p>
       </div>
 
       <div class="trial reveal">
         <div class="trial-main">
           <span class="trial-status"><span class="dot"></span>Recruiting</span>
-          <h3>TMSLA: repetitive TMS in early Alzheimer's disease</h3>
-          <p>Single-centre, randomised, sham-controlled trial testing whether rTMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Primary outcome: change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures.</p>
+          <h3 data-cms="participate.clinicians.study.title">TMSLA: repetitive TMS in early Alzheimer's disease</h3>
+          <p data-cms="participate.clinicians.study.text">Single-centre, randomised, sham-controlled trial testing whether rTMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Primary outcome: change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures.</p>
           <div class="trial-cols">
             <div>
-              <h4>Eligibility (summary)</h4>
+              <h4 data-cms="participate.clinicians.study.column_1.subheading">Eligibility (summary)</h4>
               <ul>
-                <li>Early-stage Alzheimer's disease</li>
-                <li>Aged 50–85</li>
-                <li>An involved study partner or caregiver</li>
-                <li>No active epilepsy</li>
-                <li>No contraindications for TMS or the study measurements</li>
+                <li data-cms="participate.clinicians.study.column_1.point_1">Early-stage Alzheimer's disease</li>
+                <li data-cms="participate.clinicians.study.column_1.point_2">Aged 50–85</li>
+                <li data-cms="participate.clinicians.study.column_1.point_3">An involved study partner or caregiver</li>
+                <li data-cms="participate.clinicians.study.column_1.point_4">No active epilepsy</li>
+                <li data-cms="participate.clinicians.study.column_1.point_5">No contraindications for TMS or the study measurements</li>
               </ul>
             </div>
             <div>
-              <h4>What it involves for the patient</h4>
+              <h4 data-cms="participate.clinicians.study.column_2.subheading">What it involves for the patient</h4>
               <ul>
-                <li>24 weeks of treatment: daily (Mon–Fri) for 2 weeks, then weekly for 22 weeks</li>
-                <li>About 45 minutes per session</li>
-                <li>At the Alzheimer Center Amsterdam, Amsterdam UMC</li>
-                <li>Treatment and additional assessments free of charge; travel and parking costs reimbursed</li>
+                <li data-cms="participate.clinicians.study.column_2.point_1">24 weeks of treatment: daily (Mon–Fri) for 2 weeks, then weekly for 22 weeks</li>
+                <li data-cms="participate.clinicians.study.column_2.point_2">About 45 minutes per session</li>
+                <li data-cms="participate.clinicians.study.column_2.point_3">At the Alzheimer Center Amsterdam, Amsterdam UMC</li>
+                <li data-cms="participate.clinicians.study.column_2.point_4">Treatment and additional assessments free of charge; travel and parking costs reimbursed</li>
               </ul>
             </div>
           </div>
         </div>
         <div class="trial-side">
-          <h4>Refer or ask about eligibility</h4>
-          <p>Email the study team to discuss a potential participant. Patients can also register themselves via the study website (in Dutch).</p>
-          <a class="btn btn-primary" href="mailto:tmsla@amsterdamumc.nl?subject=TMSLA%20referral">Email the study team →</a>
-          <a class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener">Patient information (Dutch)</a>
-          <div class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
+          <h4 data-cms="participate.clinicians.signup.subheading">Refer or ask about eligibility</h4>
+          <p data-cms="participate.clinicians.signup.text">Email the study team to discuss a potential participant. Patients can also register themselves via the study website (in Dutch).</p>
+          <a data-cms="participate.clinicians.signup.button_1" class="btn btn-primary" href="mailto:tmsla@amsterdamumc.nl?subject=TMSLA%20referral">Email the study team →</a>
+          <a data-cms="participate.clinicians.signup.button_2" class="btn btn-ghost" href="https://www.tmsla.nl/" target="_blank" rel="noopener">Patient information (Dutch)</a>
+          <div data-cms="participate.clinicians.signup.email" class="trial-mail">E-mail: <a href="mailto:tmsla@amsterdamumc.nl">tmsla@amsterdamumc.nl</a></div>
         </div>
       </div>
-      <p class="note reveal">The criteria above are a summary; the study team assesses full eligibility. Please do not include identifiable patient information in a first email.</p>
+      <p data-cms="participate.clinicians.note" class="note reveal">The criteria above are a summary; the study team assesses full eligibility. Please do not include identifiable patient information in a first email.</p>
     </div>
   </div>
 </section>
@@ -1011,25 +1011,25 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="wrap">
     <div class="contact-grid">
       <div class="reveal">
-        <span class="eyebrow"><span class="l-en">Get in touch</span><span class="l-nl">Contact</span></span>
+        <span class="eyebrow"><span data-cms="contact.label.en" class="l-en">Get in touch</span><span data-cms="contact.label.nl" class="l-nl">Contact</span></span>
         <div class="aud-gen">
-          <h2 class="l-en">Questions about our research?</h2>
-          <p class="lede l-en">Whether you're a patient, a carer, a student or simply curious, we're happy to hear from you.</p>
-          <h2 class="l-nl">Vragen over ons onderzoek?</h2>
-          <p class="lede l-nl">Of u nu patiënt, mantelzorger, student of gewoon nieuwsgierig bent, we horen graag van u.</p>
+          <h2 data-cms="contact.heading.en" class="l-en">Questions about our research?</h2>
+          <p data-cms="contact.text.en" class="lede l-en">Whether you're a patient, a carer, a student or simply curious, we're happy to hear from you.</p>
+          <h2 data-cms="contact.heading.nl" class="l-nl">Vragen over ons onderzoek?</h2>
+          <p data-cms="contact.text.nl" class="lede l-nl">Of u nu patiënt, mantelzorger, student of gewoon nieuwsgierig bent, we horen graag van u.</p>
         </div>
         <div class="aud-pro">
-          <h2>Interested in collaborating, or in joining the lab?</h2>
-          <p class="lede">We welcome collaborations across neurophysiology, computational modeling and trials, and are happy to hear from prospective students and postdocs.</p>
+          <h2 data-cms="contact.heading.pro">Interested in collaborating, or in joining the lab?</h2>
+          <p data-cms="contact.text.pro" class="lede">We welcome collaborations across neurophysiology, computational modeling and trials, and are happy to hear from prospective students and postdocs.</p>
         </div>
-        <a class="btn btn-primary" href="mailto:w.dehaan@amsterdamumc.nl"><span class="l-en">Email the lab →</span><span class="l-nl">Mail het lab →</span></a>
+        <a class="btn btn-primary" href="mailto:w.dehaan@amsterdamumc.nl"><span data-cms="contact.button.en" class="l-en">Email the lab →</span><span data-cms="contact.button.nl" class="l-nl">Mail het lab →</span></a>
       </div>
       <div class="contact-info reveal">
-        <div><span class="lbl"><span class="l-en">Group</span><span class="l-nl">Groep</span></span> Dynamic Brain Lab</div>
-        <div><span class="lbl"><span class="l-en">Dept.</span><span class="l-nl">Afdeling</span></span> <span class="l-en">Neurology · Clinical Neurophysiology &amp; MEG Center</span><span class="l-nl">Neurologie · Klinische Neurofysiologie &amp; MEG Centrum</span></div>
-        <div><span class="lbl"><span class="l-en">Institute</span><span class="l-nl">Instituut</span></span> <span class="l-en">Amsterdam UMC, location VUmc</span><span class="l-nl">Amsterdam UMC, locatie VUmc</span></div>
-        <div><span class="lbl"><span class="l-en">Address</span><span class="l-nl">Adres</span></span> De Boelelaan 1118, 1081 HZ Amsterdam</div>
-        <div><span class="lbl">E-mail</span> <a href="mailto:w.dehaan@amsterdamumc.nl">w.dehaan@amsterdamumc.nl</a></div>
+        <div><span class="lbl"><span data-cms="contact.details.line_1.label.en" class="l-en">Group</span><span data-cms="contact.details.line_1.label.nl" class="l-nl">Groep</span></span> <span data-cms="contact.details.line_1.text">Dynamic Brain Lab</span></div>
+        <div><span class="lbl"><span data-cms="contact.details.line_2.label.en" class="l-en">Dept.</span><span data-cms="contact.details.line_2.label.nl" class="l-nl">Afdeling</span></span> <span data-cms="contact.details.line_2.text.en" class="l-en">Neurology · Clinical Neurophysiology &amp; MEG Center</span><span data-cms="contact.details.line_2.text.nl" class="l-nl">Neurologie · Klinische Neurofysiologie &amp; MEG Centrum</span></div>
+        <div><span class="lbl"><span data-cms="contact.details.line_3.label.en" class="l-en">Institute</span><span data-cms="contact.details.line_3.label.nl" class="l-nl">Instituut</span></span> <span data-cms="contact.details.line_3.text.en" class="l-en">Amsterdam UMC, location VUmc</span><span data-cms="contact.details.line_3.text.nl" class="l-nl">Amsterdam UMC, locatie VUmc</span></div>
+        <div><span class="lbl"><span data-cms="contact.details.line_4.label.en" class="l-en">Address</span><span data-cms="contact.details.line_4.label.nl" class="l-nl">Adres</span></span> <span data-cms="contact.details.line_4.text">De Boelelaan 1118, 1081 HZ Amsterdam</span></div>
+        <div><span data-cms="contact.details.line_5.label" class="lbl">E-mail</span> <a data-cms="contact.details.line_5.button" href="mailto:w.dehaan@amsterdamumc.nl">w.dehaan@amsterdamumc.nl</a></div>
       </div>
     </div>
 
@@ -1038,19 +1038,19 @@ dialog.viz[open]{animation:pop .3s ease}
         <img src="img/vumc-aerial-1600.webp" srcset="img/vumc-aerial-800.webp 800w, img/vumc-aerial-1600.webp 1600w" sizes="(max-width:900px) 100vw, 700px"
              width="1600" height="625" loading="lazy" alt="Aerial view of Amsterdam UMC, location VUmc"
              data-alt-en="Aerial view of Amsterdam UMC, location VUmc" data-alt-nl="Luchtfoto van Amsterdam UMC, locatie VUmc" />
-        <figcaption><span class="l-en">Amsterdam UMC · location VUmc</span><span class="l-nl">Amsterdam UMC · locatie VUmc</span></figcaption>
+        <figcaption><span data-cms="contact.map.caption.en" class="l-en">Amsterdam UMC · location VUmc</span><span data-cms="contact.map.caption.nl" class="l-nl">Amsterdam UMC · locatie VUmc</span></figcaption>
       </figure>
       <a class="loc-map" href="https://www.google.com/maps/dir/?api=1&amp;destination=De+Boelelaan+1118%2C+1081+HZ+Amsterdam" target="_blank" rel="noopener">
         <img src="img/location-map.webp" srcset="img/location-map-640.webp 640w, img/location-map.webp 1200w" sizes="(max-width:900px) 100vw, 440px"
              width="1200" height="700" loading="lazy" alt="Map of the location in Amsterdam-Zuid"
              data-alt-en="Map of the location in Amsterdam-Zuid" data-alt-nl="Kaart van de locatie in Amsterdam-Zuid" />
         <span class="loc-card">
-          <b>Dynamic Brain Lab</b>
-          <span>De Boelelaan 1118, 1081 HZ Amsterdam</span>
-          <span class="go"><span class="l-en">Plan your route ↗</span><span class="l-nl">Plan je route ↗</span></span>
+          <b data-cms="contact.map.name">Dynamic Brain Lab</b>
+          <span data-cms="contact.map.button_1">De Boelelaan 1118, 1081 HZ Amsterdam</span>
+          <span class="go"><span data-cms="contact.map.button_2.en" class="l-en">Plan your route ↗</span><span data-cms="contact.map.button_2.nl" class="l-nl">Plan je route ↗</span></span>
         </span>
       </a>
-      <p class="loc-credit"><span class="l-en">Map data © Google</span><span class="l-nl">Kaartgegevens © Google</span></p>
+      <p class="loc-credit"><span data-cms="contact.map.credit.en" class="l-en">Map data © Google</span><span data-cms="contact.map.credit.nl" class="l-nl">Kaartgegevens © Google</span></p>
     </div>
   </div>
 </section>
@@ -1061,15 +1061,15 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="wrap footer-row">
     <span>© <span id="yr"></span> The Dynamic Brain Lab · Amsterdam UMC</span>
     <div class="links">
-      <a href="#why"><span class="l-en">Why</span><span class="l-nl">Waarom</span></a>
-      <a href="#mission"><span class="l-en">Mission</span><span class="l-nl">Missie</span></a>
-      <a href="#research"><span class="l-en">Research</span><span class="l-nl">Onderzoek</span></a>
-      <a href="#story"><span class="l-en">Story</span><span class="l-nl">Verhaal</span></a>
-      <a href="#projects"><span class="l-en">Projects</span><span class="l-nl">Projecten</span></a>
-      <a href="#people"><span class="l-en">People</span><span class="l-nl">Team</span></a>
-      <a href="#publications"><span class="l-en">Publications</span><span class="l-nl">Publicaties</span></a>
-      <a href="#participate"><span class="aud-gen"><span class="l-en">Participate</span><span class="l-nl">Meedoen</span></span><span class="aud-pro">Refer a patient</span></a>
-      <a href="#contact">Contact</a>
+      <a href="#why"><span data-cms="footer.menu.item_1.en" class="l-en">Why</span><span data-cms="footer.menu.item_1.nl" class="l-nl">Waarom</span></a>
+      <a href="#mission"><span data-cms="footer.menu.item_2.en" class="l-en">Mission</span><span data-cms="footer.menu.item_2.nl" class="l-nl">Missie</span></a>
+      <a href="#research"><span data-cms="footer.menu.item_3.en" class="l-en">Research</span><span data-cms="footer.menu.item_3.nl" class="l-nl">Onderzoek</span></a>
+      <a href="#story"><span data-cms="footer.menu.item_4.en" class="l-en">Story</span><span data-cms="footer.menu.item_4.nl" class="l-nl">Verhaal</span></a>
+      <a href="#projects"><span data-cms="footer.menu.item_5.en" class="l-en">Projects</span><span data-cms="footer.menu.item_5.nl" class="l-nl">Projecten</span></a>
+      <a href="#people"><span data-cms="footer.menu.item_6.en" class="l-en">People</span><span data-cms="footer.menu.item_6.nl" class="l-nl">Team</span></a>
+      <a href="#publications"><span data-cms="footer.menu.item_7.en" class="l-en">Publications</span><span data-cms="footer.menu.item_7.nl" class="l-nl">Publicaties</span></a>
+      <a href="#participate"><span class="aud-gen"><span data-cms="footer.menu.item_8.en" class="l-en">Participate</span><span data-cms="footer.menu.item_8.nl" class="l-nl">Meedoen</span></span><span data-cms="footer.menu.item_8.pro" class="aud-pro">Refer a patient</span></a>
+      <a data-cms="footer.menu.item_9" href="#contact">Contact</a>
     </div>
   </div>
 </footer>
@@ -1081,8 +1081,8 @@ dialog.viz[open]{animation:pop .3s ease}
 
     <!-- 01 MEASURE -->
     <div class="viz-topic" data-topic="measure">
-      <span class="eyebrow">01 · <span class="aud-gen"><span class="l-en">Measure</span><span class="l-nl">Meet</span></span><span class="aud-pro">Measure</span></span>
-      <h3><span class="aud-gen"><span class="l-en">Listening to brain rhythms</span><span class="l-nl">Luisteren naar hersenritmes</span></span><span class="aud-pro">EEG and MEG acquisition</span></h3>
+      <span class="eyebrow">01 · <span class="aud-gen"><span data-cms="illustrations.illustration_1.label.en" class="l-en">Measure</span><span data-cms="illustrations.illustration_1.label.nl" class="l-nl">Meet</span></span><span data-cms="illustrations.illustration_1.label.pro" class="aud-pro">Measure</span></span>
+      <h3><span class="aud-gen"><span data-cms="illustrations.illustration_1.title.en" class="l-en">Listening to brain rhythms</span><span data-cms="illustrations.illustration_1.title.nl" class="l-nl">Luisteren naar hersenritmes</span></span><span data-cms="illustrations.illustration_1.title.pro" class="aud-pro">EEG and MEG acquisition</span></h3>
       <div class="viz-stage"><canvas role="img" aria-label="EEG / MEG"></canvas></div>
       <div class="viz-ctrl">
         <div class="seg" role="group" aria-label="EEG / MEG">
@@ -1091,15 +1091,15 @@ dialog.viz[open]{animation:pop .3s ease}
         </div>
         <span class="readout" data-ro></span>
       </div>
-      <p class="viz-cap aud-gen l-en">Brain cells communicate with tiny electrical signals. Together, millions of them produce rhythms (<b>brain waves</b>) that we can pick up from outside the head. <b>EEG</b> uses sensors on the scalp; <b>MEG</b> measures the magnetic fields that those currents create, with sensors in a helmet. Each sensor picks up its own signal. Both methods are safe and painless.</p>
-      <p class="viz-cap aud-gen l-nl">Hersencellen communiceren met kleine elektrische signaaltjes. Samen maken miljoenen cellen ritmes (<b>hersengolven</b>) die we van buitenaf kunnen oppikken. <b>EEG</b> gebruikt sensoren op de hoofdhuid; <b>MEG</b> meet met sensoren in een helm de magnetische velden die deze stroompjes opwekken. Elke sensor vangt zijn eigen signaal op. Beide methoden zijn veilig en pijnloos.</p>
-      <p class="viz-cap aud-pro">Scalp EEG (electrodes) versus MEG (sensor array in a helmet; with OPM sensors the array can sit directly on the scalp). Each channel records a mixture of underlying source activity; the traces shown are synthetic.</p>
+      <p data-cms="illustrations.illustration_1.text.en" class="viz-cap aud-gen l-en">Brain cells communicate with tiny electrical signals. Together, millions of them produce rhythms (<b>brain waves</b>) that we can pick up from outside the head. <b>EEG</b> uses sensors on the scalp; <b>MEG</b> measures the magnetic fields that those currents create, with sensors in a helmet. Each sensor picks up its own signal. Both methods are safe and painless.</p>
+      <p data-cms="illustrations.illustration_1.text.nl" class="viz-cap aud-gen l-nl">Hersencellen communiceren met kleine elektrische signaaltjes. Samen maken miljoenen cellen ritmes (<b>hersengolven</b>) die we van buitenaf kunnen oppikken. <b>EEG</b> gebruikt sensoren op de hoofdhuid; <b>MEG</b> meet met sensoren in een helm de magnetische velden die deze stroompjes opwekken. Elke sensor vangt zijn eigen signaal op. Beide methoden zijn veilig en pijnloos.</p>
+      <p data-cms="illustrations.illustration_1.text.pro" class="viz-cap aud-pro">Scalp EEG (electrodes) versus MEG (sensor array in a helmet; with OPM sensors the array can sit directly on the scalp). Each channel records a mixture of underlying source activity; the traces shown are synthetic.</p>
     </div>
 
     <!-- 02 ANALYSE -->
     <div class="viz-topic" data-topic="analyse">
-      <span class="eyebrow">02 · <span class="aud-gen"><span class="l-en">Analyse</span><span class="l-nl">Analyseer</span></span><span class="aud-pro">Analyse</span></span>
-      <h3><span class="aud-gen"><span class="l-en">Finding the patterns</span><span class="l-nl">Patronen ontdekken</span></span><span class="aud-pro">Functional networks and hub vulnerability</span></h3>
+      <span class="eyebrow">02 · <span class="aud-gen"><span data-cms="illustrations.illustration_2.label.en" class="l-en">Analyse</span><span data-cms="illustrations.illustration_2.label.nl" class="l-nl">Analyseer</span></span><span data-cms="illustrations.illustration_2.label.pro" class="aud-pro">Analyse</span></span>
+      <h3><span class="aud-gen"><span data-cms="illustrations.illustration_2.title.en" class="l-en">Finding the patterns</span><span data-cms="illustrations.illustration_2.title.nl" class="l-nl">Patronen ontdekken</span></span><span data-cms="illustrations.illustration_2.title.pro" class="aud-pro">Functional networks and hub vulnerability</span></h3>
       <div class="viz-stage"><canvas role="img" aria-label="Brain network"></canvas></div>
       <div class="viz-ctrl">
         <div class="seg" role="group" aria-label="Healthy / Alzheimer">
@@ -1108,45 +1108,45 @@ dialog.viz[open]{animation:pop .3s ease}
         </div>
         <span class="readout" data-ro></span>
       </div>
-      <p class="viz-cap aud-gen l-en">From the recordings we work out which brain areas keep pace with each other. Each dot is a brain area, each line a working connection: <b>the thicker the line, the stronger the teamwork</b>. The large dots are busy junctions, called <b>hubs</b>. Switch to Alzheimer's: connections weaken, and the hubs are hit hardest.</p>
-      <p class="viz-cap aud-gen l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen. Elke stip is een hersengebied, elke lijn een werkende verbinding: <b>hoe dikker de lijn, hoe sterker de samenwerking</b>. De grote stippen zijn drukke knooppunten, <b>hubs</b> genoemd. Schakel naar alzheimer: de verbindingen worden zwakker, en vooral de hubs worden geraakt.</p>
-      <p class="viz-cap aud-pro">Nodes are cortical regions, edge width encodes functional connectivity strength, node size encodes strength (weighted degree). The AD state illustrates preferential loss of hub connectivity, in line with activity-dependent degeneration models. Schematic topology, not data.</p>
+      <p data-cms="illustrations.illustration_2.text.en" class="viz-cap aud-gen l-en">From the recordings we work out which brain areas keep pace with each other. Each dot is a brain area, each line a working connection: <b>the thicker the line, the stronger the teamwork</b>. The large dots are busy junctions, called <b>hubs</b>. Switch to Alzheimer's: connections weaken, and the hubs are hit hardest.</p>
+      <p data-cms="illustrations.illustration_2.text.nl" class="viz-cap aud-gen l-nl">Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen. Elke stip is een hersengebied, elke lijn een werkende verbinding: <b>hoe dikker de lijn, hoe sterker de samenwerking</b>. De grote stippen zijn drukke knooppunten, <b>hubs</b> genoemd. Schakel naar alzheimer: de verbindingen worden zwakker, en vooral de hubs worden geraakt.</p>
+      <p data-cms="illustrations.illustration_2.text.pro" class="viz-cap aud-pro">Nodes are cortical regions, edge width encodes functional connectivity strength, node size encodes strength (weighted degree). The AD state illustrates preferential loss of hub connectivity, in line with activity-dependent degeneration models. Schematic topology, not data.</p>
     </div>
 
     <!-- 03 SIMULATE -->
     <div class="viz-topic" data-topic="simulate">
-      <span class="eyebrow">03 · <span class="aud-gen"><span class="l-en">Simulate</span><span class="l-nl">Simuleer</span></span><span class="aud-pro">Simulate</span></span>
-      <h3><span class="aud-gen"><span class="l-en">A brain in the computer</span><span class="l-nl">Een brein in de computer</span></span><span class="aud-pro">Coupled oscillators and emergent synchrony</span></h3>
+      <span class="eyebrow">03 · <span class="aud-gen"><span data-cms="illustrations.illustration_3.label.en" class="l-en">Simulate</span><span data-cms="illustrations.illustration_3.label.nl" class="l-nl">Simuleer</span></span><span data-cms="illustrations.illustration_3.label.pro" class="aud-pro">Simulate</span></span>
+      <h3><span class="aud-gen"><span data-cms="illustrations.illustration_3.title.en" class="l-en">A brain in the computer</span><span data-cms="illustrations.illustration_3.title.nl" class="l-nl">Een brein in de computer</span></span><span data-cms="illustrations.illustration_3.title.pro" class="aud-pro">Coupled oscillators and emergent synchrony</span></h3>
       <div class="viz-stage"><canvas role="img" aria-label="Coupled oscillators"></canvas></div>
       <div class="viz-ctrl">
-        <label class="rng"><span class="aud-gen"><span class="l-en">Interaction between areas</span><span class="l-nl">Samenwerking tussen gebieden</span></span><span class="aud-pro">Global coupling K</span>
+        <label class="rng"><span class="aud-gen"><span data-cms="illustrations.illustration_3.slider.en" class="l-en">Interaction between areas</span><span data-cms="illustrations.illustration_3.slider.nl" class="l-nl">Samenwerking tussen gebieden</span></span><span data-cms="illustrations.illustration_3.slider.pro" class="aud-pro">Global coupling K</span>
           <input type="range" min="0" max="4" step="0.05" value="0.5" data-k />
         </label>
         <span class="readout" data-ro></span>
       </div>
-      <p class="viz-cap aud-gen l-en">In our computer model, every brain area is a rhythm (a dot that lights up and fades) that influences the others. <b>Move the slider.</b> With little interaction, every area keeps its own beat and the total signal stays small and messy. With more interaction the areas fall into step, and a clear shared rhythm appears, just like in real recordings. In the model we can test what goes wrong in disease, and what might help.</p>
-      <p class="viz-cap aud-gen l-nl">In ons computermodel is elk hersengebied een ritme (een stip die oplicht en dooft) dat de andere beïnvloedt. <b>Verschuif de schuifbalk.</b> Bij weinig samenwerking houdt elk gebied zijn eigen tempo en blijft het totaalsignaal klein en rommelig. Bij meer samenwerking gaan de gebieden in de maat lopen en ontstaat een duidelijk gezamenlijk ritme, net als in echte metingen. In het model testen we wat er bij ziekte misgaat, en wat zou kunnen helpen.</p>
-      <p class="viz-cap aud-pro">Kuramoto network of N = 22 phase oscillators with Gaussian-distributed natural frequencies and all-to-all coupling K. Above a critical coupling the population synchronises; the arrow shows the complex order parameter r·e<sup>iψ</sup>, the trace the resulting mean-field signal. Our neural mass models are far richer, but the same principle underlies them: macroscopic rhythms emerging from interacting local dynamics.</p>
+      <p data-cms="illustrations.illustration_3.text.en" class="viz-cap aud-gen l-en">In our computer model, every brain area is a rhythm (a dot that lights up and fades) that influences the others. <b>Move the slider.</b> With little interaction, every area keeps its own beat and the total signal stays small and messy. With more interaction the areas fall into step, and a clear shared rhythm appears, just like in real recordings. In the model we can test what goes wrong in disease, and what might help.</p>
+      <p data-cms="illustrations.illustration_3.text.nl" class="viz-cap aud-gen l-nl">In ons computermodel is elk hersengebied een ritme (een stip die oplicht en dooft) dat de andere beïnvloedt. <b>Verschuif de schuifbalk.</b> Bij weinig samenwerking houdt elk gebied zijn eigen tempo en blijft het totaalsignaal klein en rommelig. Bij meer samenwerking gaan de gebieden in de maat lopen en ontstaat een duidelijk gezamenlijk ritme, net als in echte metingen. In het model testen we wat er bij ziekte misgaat, en wat zou kunnen helpen.</p>
+      <p data-cms="illustrations.illustration_3.text.pro" class="viz-cap aud-pro">Kuramoto network of N = 22 phase oscillators with Gaussian-distributed natural frequencies and all-to-all coupling K. Above a critical coupling the population synchronises; the arrow shows the complex order parameter r·e<sup>iψ</sup>, the trace the resulting mean-field signal. Our neural mass models are far richer, but the same principle underlies them: macroscopic rhythms emerging from interacting local dynamics.</p>
     </div>
 
     <!-- 04 STIMULATE -->
     <div class="viz-topic" data-topic="stimulate">
-      <span class="eyebrow">04 · <span class="aud-gen"><span class="l-en">Stimulate</span><span class="l-nl">Stimuleer</span></span><span class="aud-pro">Stimulate</span></span>
-      <h3><span class="aud-gen"><span class="l-en">Gently nudging the brain</span><span class="l-nl">Het brein een zetje geven</span></span><span class="aud-pro">Entrainment by periodic stimulation</span></h3>
+      <span class="eyebrow">04 · <span class="aud-gen"><span data-cms="illustrations.illustration_4.label.en" class="l-en">Stimulate</span><span data-cms="illustrations.illustration_4.label.nl" class="l-nl">Stimuleer</span></span><span data-cms="illustrations.illustration_4.label.pro" class="aud-pro">Stimulate</span></span>
+      <h3><span class="aud-gen"><span data-cms="illustrations.illustration_4.title.en" class="l-en">Gently nudging the brain</span><span data-cms="illustrations.illustration_4.title.nl" class="l-nl">Het brein een zetje geven</span></span><span data-cms="illustrations.illustration_4.title.pro" class="aud-pro">Entrainment by periodic stimulation</span></h3>
       <div class="viz-stage"><canvas role="img" aria-label="Stimulation"></canvas></div>
       <div class="viz-ctrl">
         <button type="button" class="btn-sm" data-stim></button>
         <span class="readout" data-ro></span>
       </div>
-      <p class="viz-cap aud-gen l-en">In some diseases the brain's rhythm becomes slower and less regular. With a gentle, rhythmic stimulus from outside the head, such as weak currents (tACS) or magnetic pulses (TMS), we try to nudge it toward a healthier beat. <b>Press start</b> and watch the brain rhythm gradually follow along; stop, and it slowly drifts back. Whether, and how well, this helps patients is exactly what we are studying.</p>
-      <p class="viz-cap aud-gen l-nl">Bij sommige ziektes wordt het ritme van de hersenen trager en onregelmatiger. Met een zachte, ritmische prikkel van buitenaf, zoals zwakke stroompjes (tACS) of magnetische pulsjes (TMS), proberen we het een zetje te geven richting een gezonder ritme. <b>Druk op start</b> en zie hoe het hersenritme langzaam meegaat; stop, en het zakt weer terug. Of, en hoe goed, dit patiënten helpt, is precies wat we onderzoeken.</p>
-      <p class="viz-cap aud-pro">Schematic entrainment: a periodic drive pulls a slowed, irregular endogenous rhythm toward the drive frequency once the effective coupling exceeds the frequency mismatch (phase locking inside the Arnold tongue), and the effect decays after the drive stops. Illustrative only, not a model of a specific tACS or rTMS protocol.</p>
+      <p data-cms="illustrations.illustration_4.text.en" class="viz-cap aud-gen l-en">In some diseases the brain's rhythm becomes slower and less regular. With a gentle, rhythmic stimulus from outside the head, such as weak currents (tACS) or magnetic pulses (TMS), we try to nudge it toward a healthier beat. <b>Press start</b> and watch the brain rhythm gradually follow along; stop, and it slowly drifts back. Whether, and how well, this helps patients is exactly what we are studying.</p>
+      <p data-cms="illustrations.illustration_4.text.nl" class="viz-cap aud-gen l-nl">Bij sommige ziektes wordt het ritme van de hersenen trager en onregelmatiger. Met een zachte, ritmische prikkel van buitenaf, zoals zwakke stroompjes (tACS) of magnetische pulsjes (TMS), proberen we het een zetje te geven richting een gezonder ritme. <b>Druk op start</b> en zie hoe het hersenritme langzaam meegaat; stop, en het zakt weer terug. Of, en hoe goed, dit patiënten helpt, is precies wat we onderzoeken.</p>
+      <p data-cms="illustrations.illustration_4.text.pro" class="viz-cap aud-pro">Schematic entrainment: a periodic drive pulls a slowed, irregular endogenous rhythm toward the drive frequency once the effective coupling exceeds the frequency mismatch (phase locking inside the Arnold tongue), and the effect decays after the drive stops. Illustrative only, not a model of a specific tACS or rTMS protocol.</p>
     </div>
 
     <div class="viz-foot">
-      <button type="button" class="viz-nav" data-step="-1"><span class="l-en">← Previous</span><span class="l-nl">← Vorige</span></button>
-      <span class="fine"><span class="aud-gen"><span class="l-en">Simplified illustration, not real measurement data.</span><span class="l-nl">Vereenvoudigde illustratie, geen echte meetgegevens.</span></span><span class="aud-pro">Schematic illustration with synthetic signals.</span></span>
-      <button type="button" class="viz-nav" data-step="1"><span class="l-en">Next →</span><span class="l-nl">Volgende →</span></button>
+      <button type="button" class="viz-nav" data-step="-1"><span data-cms="illustrations.bottom_bar.button_1.en" class="l-en">← Previous</span><span data-cms="illustrations.bottom_bar.button_1.nl" class="l-nl">← Vorige</span></button>
+      <span class="fine"><span class="aud-gen"><span data-cms="illustrations.bottom_bar.note.en" class="l-en">Simplified illustration, not real measurement data.</span><span data-cms="illustrations.bottom_bar.note.nl" class="l-nl">Vereenvoudigde illustratie, geen echte meetgegevens.</span></span><span data-cms="illustrations.bottom_bar.note.pro" class="aud-pro">Schematic illustration with synthetic signals.</span></span>
+      <button type="button" class="viz-nav" data-step="1"><span data-cms="illustrations.bottom_bar.button_2.en" class="l-en">Next →</span><span data-cms="illustrations.bottom_bar.button_2.nl" class="l-nl">Volgende →</span></button>
     </div>
   </div>
 </dialog>

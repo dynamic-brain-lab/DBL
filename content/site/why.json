@@ -1,0 +1,53 @@
+{
+  "label": {
+    "en": "Why dynamics",
+    "nl": "Waarom dynamiek",
+    "pro": "Why dynamics"
+  },
+  "heading": {
+    "en": "Why we look at the brain in motion",
+    "nl": "Waarom we naar het brein in beweging kijken",
+    "pro": "Brain is time: the case for dynamics"
+  },
+  "text": {
+    "en": "Most brain scans show what the brain looks like: its structure, or where harmful proteins have built up. But memory, attention and thinking don't live in a picture. They happen in activity that changes from moment to moment. That is why we study the brain's dynamics: its rhythms and teamwork over time.",
+    "nl": "De meeste hersenscans laten zien hoe het brein eruitziet: de bouw, of waar schadelijke eiwitten zich hebben opgestapeld. Maar geheugen, aandacht en denken zitten niet in een foto. Ze ontstaan in activiteit die van moment tot moment verandert. Daarom bestuderen we de dynamiek van het brein: zijn ritmes en samenwerking in de tijd.",
+    "pro": "Structural and molecular markers (atrophy, amyloid, tau) describe the substrate, but cognition is a dynamical phenomenon: it lives in the temporal organisation of activity across large-scale networks. Pathology alone cannot explain cognitive decline, because the brain is not a linear system."
+  },
+  "card_1": {
+    "title": {
+      "en": "A scan is a photo. The brain is a film.",
+      "nl": "Een scan is een foto. Het brein is een film.",
+      "pro": "Function lives in dynamics"
+    },
+    "text": {
+      "en": "A photo shows where things are, not how they move. To understand how the brain works, and how it fails, we need to watch it in action, in fractions of a second.",
+      "nl": "Een foto laat zien waar dingen zijn, niet hoe ze bewegen. Om te begrijpen hoe het brein werkt en hoe het ontspoort, moeten we het in actie zien, in fracties van een seconde.",
+      "pro": "Oscillations, synchronisation and network reconfiguration on millisecond-to-second timescales are the level at which cognition is implemented, and the level that EEG and MEG measure directly."
+    }
+  },
+  "card_2": {
+    "title": {
+      "en": "Symptoms follow the network",
+      "nl": "Klachten volgen het netwerk",
+      "pro": "Symptoms track network function"
+    },
+    "text": {
+      "en": "How well someone remembers and thinks is more directly tied to how well their brain networks work together than to the amount of protein build-up. Treatments that act on brain function have so far often worked better than medicines aimed at the proteins.",
+      "nl": "Hoe goed iemand onthoudt en denkt, hangt directer samen met hoe goed de hersennetwerken samenwerken dan met de hoeveelheid opgestapeld eiwit. Behandelingen die ingrijpen op het functioneren van het brein werken tot nu toe vaak beter dan medicijnen die op de eiwitten mikken.",
+      "pro": "In neurodegeneration, symptomatic interventions acting on network function (levodopa, cholinesterase inhibitors, neuromodulation) have so far outperformed disease-modifying approaches, consistent with symptoms being more proximally linked to network dysfunction than to protein accumulation."
+    }
+  },
+  "card_3": {
+    "title": {
+      "en": "Activity shapes the disease",
+      "nl": "Activiteit stuurt de ziekte",
+      "pro": "Dynamics feed back on pathology"
+    },
+    "text": {
+      "en": "The brain is not a simple chain of cause and effect. Disturbed activity can speed up damage to the brain, and restoring healthier activity might slow it down. That makes brain activity both something to measure and something to treat.",
+      "nl": "Het brein is geen simpele keten van oorzaak en gevolg. Verstoorde activiteit kan de schade aan het brein versnellen, en gezondere activiteit herstellen zou die misschien kunnen afremmen. Hersenactiviteit is dus zowel iets om te meten als iets om te behandelen.",
+      "pro": "Neural activity is not merely a readout: dysfunctional activity patterns can accelerate neurodegeneration (activity-dependent degeneration explains hub vulnerability), and early hyperactivity precedes oscillatory slowing in multiscale models. Restoring healthier dynamics may therefore slow degeneration: a hypothesis we test with model-guided stimulation."
+    }
+  }
+}

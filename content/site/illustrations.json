@@ -1,0 +1,90 @@
+{
+  "illustration_1": {
+    "label": {
+      "en": "Measure",
+      "nl": "Meet",
+      "pro": "Measure"
+    },
+    "title": {
+      "en": "Listening to brain rhythms",
+      "nl": "Luisteren naar hersenritmes",
+      "pro": "EEG and MEG acquisition"
+    },
+    "text": {
+      "en": "Brain cells communicate with tiny electrical signals. Together, millions of them produce rhythms (<b>brain waves</b>) that we can pick up from outside the head. <b>EEG</b> uses sensors on the scalp; <b>MEG</b> measures the magnetic fields that those currents create, with sensors in a helmet. Each sensor picks up its own signal. Both methods are safe and painless.",
+      "nl": "Hersencellen communiceren met kleine elektrische signaaltjes. Samen maken miljoenen cellen ritmes (<b>hersengolven</b>) die we van buitenaf kunnen oppikken. <b>EEG</b> gebruikt sensoren op de hoofdhuid; <b>MEG</b> meet met sensoren in een helm de magnetische velden die deze stroompjes opwekken. Elke sensor vangt zijn eigen signaal op. Beide methoden zijn veilig en pijnloos.",
+      "pro": "Scalp EEG (electrodes) versus MEG (sensor array in a helmet; with OPM sensors the array can sit directly on the scalp). Each channel records a mixture of underlying source activity; the traces shown are synthetic."
+    }
+  },
+  "illustration_2": {
+    "label": {
+      "en": "Analyse",
+      "nl": "Analyseer",
+      "pro": "Analyse"
+    },
+    "title": {
+      "en": "Finding the patterns",
+      "nl": "Patronen ontdekken",
+      "pro": "Functional networks and hub vulnerability"
+    },
+    "text": {
+      "en": "From the recordings we work out which brain areas keep pace with each other. Each dot is a brain area, each line a working connection: <b>the thicker the line, the stronger the teamwork</b>. The large dots are busy junctions, called <b>hubs</b>. Switch to Alzheimer's: connections weaken, and the hubs are hit hardest.",
+      "nl": "Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen. Elke stip is een hersengebied, elke lijn een werkende verbinding: <b>hoe dikker de lijn, hoe sterker de samenwerking</b>. De grote stippen zijn drukke knooppunten, <b>hubs</b> genoemd. Schakel naar alzheimer: de verbindingen worden zwakker, en vooral de hubs worden geraakt.",
+      "pro": "Nodes are cortical regions, edge width encodes functional connectivity strength, node size encodes strength (weighted degree). The AD state illustrates preferential loss of hub connectivity, in line with activity-dependent degeneration models. Schematic topology, not data."
+    }
+  },
+  "illustration_3": {
+    "label": {
+      "en": "Simulate",
+      "nl": "Simuleer",
+      "pro": "Simulate"
+    },
+    "title": {
+      "en": "A brain in the computer",
+      "nl": "Een brein in de computer",
+      "pro": "Coupled oscillators and emergent synchrony"
+    },
+    "slider": {
+      "en": "Interaction between areas",
+      "nl": "Samenwerking tussen gebieden",
+      "pro": "Global coupling K"
+    },
+    "text": {
+      "en": "In our computer model, every brain area is a rhythm (a dot that lights up and fades) that influences the others. <b>Move the slider.</b> With little interaction, every area keeps its own beat and the total signal stays small and messy. With more interaction the areas fall into step, and a clear shared rhythm appears, just like in real recordings. In the model we can test what goes wrong in disease, and what might help.",
+      "nl": "In ons computermodel is elk hersengebied een ritme (een stip die oplicht en dooft) dat de andere beïnvloedt. <b>Verschuif de schuifbalk.</b> Bij weinig samenwerking houdt elk gebied zijn eigen tempo en blijft het totaalsignaal klein en rommelig. Bij meer samenwerking gaan de gebieden in de maat lopen en ontstaat een duidelijk gezamenlijk ritme, net als in echte metingen. In het model testen we wat er bij ziekte misgaat, en wat zou kunnen helpen.",
+      "pro": "Kuramoto network of N = 22 phase oscillators with Gaussian-distributed natural frequencies and all-to-all coupling K. Above a critical coupling the population synchronises; the arrow shows the complex order parameter r·e<sup>iψ</sup>, the trace the resulting mean-field signal. Our neural mass models are far richer, but the same principle underlies them: macroscopic rhythms emerging from interacting local dynamics."
+    }
+  },
+  "illustration_4": {
+    "label": {
+      "en": "Stimulate",
+      "nl": "Stimuleer",
+      "pro": "Stimulate"
+    },
+    "title": {
+      "en": "Gently nudging the brain",
+      "nl": "Het brein een zetje geven",
+      "pro": "Entrainment by periodic stimulation"
+    },
+    "text": {
+      "en": "In some diseases the brain's rhythm becomes slower and less regular. With a gentle, rhythmic stimulus from outside the head, such as weak currents (tACS) or magnetic pulses (TMS), we try to nudge it toward a healthier beat. <b>Press start</b> and watch the brain rhythm gradually follow along; stop, and it slowly drifts back. Whether, and how well, this helps patients is exactly what we are studying.",
+      "nl": "Bij sommige ziektes wordt het ritme van de hersenen trager en onregelmatiger. Met een zachte, ritmische prikkel van buitenaf, zoals zwakke stroompjes (tACS) of magnetische pulsjes (TMS), proberen we het een zetje te geven richting een gezonder ritme. <b>Druk op start</b> en zie hoe het hersenritme langzaam meegaat; stop, en het zakt weer terug. Of, en hoe goed, dit patiënten helpt, is precies wat we onderzoeken.",
+      "pro": "Schematic entrainment: a periodic drive pulls a slowed, irregular endogenous rhythm toward the drive frequency once the effective coupling exceeds the frequency mismatch (phase locking inside the Arnold tongue), and the effect decays after the drive stops. Illustrative only, not a model of a specific tACS or rTMS protocol."
+    }
+  },
+  "bottom_bar": {
+    "button_1": {
+      "en": "← Previous",
+      "nl": "← Vorige"
+    },
+    "note": {
+      "en": "Simplified illustration, not real measurement data.",
+      "nl": "Vereenvoudigde illustratie, geen echte meetgegevens.",
+      "pro": "Schematic illustration with synthetic signals."
+    },
+    "button_2": {
+      "en": "Next →",
+      "nl": "Volgende →"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "patients": {
+    "label": {
+      "en": "Take part in research",
+      "nl": "Meedoen aan onderzoek"
+    },
+    "heading": "Deelnemen aan onderzoek",
+    "text": {
+      "en": "Our studies depend on the people who take part. Information for participants is in Dutch, as our studies run at Amsterdam UMC.",
+      "nl": "Ons onderzoek kan niet zonder de mensen die meedoen. Hieronder vindt u de studie waarvoor we nu deelnemers zoeken."
+    },
+    "study": {
+      "status": {
+        "en": "Recruiting",
+        "nl": "Werving loopt"
+      },
+      "title": "TMSLA: kan magnetische hersenstimulatie de ziekte van Alzheimer afremmen?",
+      "text": "In deze studie onderzoeken we of herhaalde transcraniële magnetische stimulatie (TMS) achteruitgang van het geheugen en denken kan vertragen bij mensen in een vroege fase van de ziekte van Alzheimer. TMS is een niet-invasieve behandeling: een spoel tegen het hoofd geeft korte magnetische pulsjes af. De helft van de deelnemers krijgt een nepbehandeling (placebo), zodat we het effect eerlijk kunnen vergelijken.",
+      "column_1": {
+        "subheading": "Wie kan meedoen?",
+        "point_1": "Vroege fase van de ziekte van Alzheimer",
+        "point_2": "Tussen 50 en 85 jaar oud",
+        "point_3": "Met een mantelzorger die betrokken is",
+        "point_4": "Geen actieve epilepsie",
+        "point_5": "Geen andere redenen waarom TMS of de metingen niet mogelijk zijn"
+      },
+      "column_2": {
+        "subheading": "Wat houdt het in?",
+        "point_1": "24 weken behandeling: 2 weken dagelijks (ma–vr), daarna 22 weken één keer per week",
+        "point_2": "Ongeveer 45 minuten per sessie",
+        "point_3": "Bij het Alzheimercentrum Amsterdam, Amsterdam UMC",
+        "point_4": "Behandeling en extra onderzoeken zijn kosteloos; reis- en parkeerkosten worden vergoed"
+      }
+    },
+    "signup": {
+      "subheading": "Interesse?",
+      "text": "Op de studiewebsite vindt u alle informatie en kunt u zich aanmelden. Twijfelt u of u in aanmerking komt? Neem gerust contact op.",
+      "button_1": {
+        "en": "Sign up (in Dutch) →",
+        "nl": "Aanmelden →"
+      },
+      "button_2": {
+        "en": "About the study (in Dutch)",
+        "nl": "Meer over de studie"
+      },
+      "email": "E-mail: <a href=\"mailto:tmsla@amsterdamumc.nl\">tmsla@amsterdamumc.nl</a>"
+    },
+    "note": "Deelname is altijd vrijwillig en u kunt op elk moment stoppen, zonder opgave van reden. Voor vragen over andere studies of over ons onderzoek kunt u <a href=\"#contact\" style=\"color:var(--tide)\">contact met ons opnemen</a>."
+  },
+  "clinicians": {
+    "label": "For clinicians",
+    "heading": "Refer a patient to TMSLA",
+    "text": "We are recruiting patients with early Alzheimer's disease for TMSLA, a randomised, sham-controlled trial of repetitive TMS at Amsterdam UMC. If you see a patient who may be eligible, we welcome your referral.",
+    "study": {
+      "title": "TMSLA: repetitive TMS in early Alzheimer's disease",
+      "text": "Single-centre, randomised, sham-controlled trial testing whether rTMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Primary outcome: change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures.",
+      "column_1": {
+        "subheading": "Eligibility (summary)",
+        "point_1": "Early-stage Alzheimer's disease",
+        "point_2": "Aged 50–85",
+        "point_3": "An involved study partner or caregiver",
+        "point_4": "No active epilepsy",
+        "point_5": "No contraindications for TMS or the study measurements"
+      },
+      "column_2": {
+        "subheading": "What it involves for the patient",
+        "point_1": "24 weeks of treatment: daily (Mon–Fri) for 2 weeks, then weekly for 22 weeks",
+        "point_2": "About 45 minutes per session",
+        "point_3": "At the Alzheimer Center Amsterdam, Amsterdam UMC",
+        "point_4": "Treatment and additional assessments free of charge; travel and parking costs reimbursed"
+      }
+    },
+    "signup": {
+      "subheading": "Refer or ask about eligibility",
+      "text": "Email the study team to discuss a potential participant. Patients can also register themselves via the study website (in Dutch).",
+      "button_1": "Email the study team →",
+      "button_2": "Patient information (Dutch)",
+      "email": "E-mail: <a href=\"mailto:tmsla@amsterdamumc.nl\">tmsla@amsterdamumc.nl</a>"
+    },
+    "note": "The criteria above are a summary; the study team assesses full eligibility. Please do not include identifiable patient information in a first email."
+  }
+}

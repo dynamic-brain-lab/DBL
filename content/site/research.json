@@ -1,0 +1,104 @@
+{
+  "label": {
+    "en": "What we work on",
+    "nl": "Waar we aan werken"
+  },
+  "heading": {
+    "en": "How does a dynamic brain network go wrong, and can we help it?",
+    "nl": "Hoe raakt een dynamisch hersennetwerk ontregeld, en kunnen we helpen?",
+    "pro": "From measured brain dynamics to mechanistic models"
+  },
+  "text": {
+    "en": "Your brain works because billions of nerve cells keep up a shared rhythm. In diseases like Alzheimer's, that teamwork slowly breaks down. Our research follows four steps: measure, analyse, simulate and stimulate. Click a step for a short visual explanation.",
+    "nl": "Je hersenen werken doordat miljarden zenuwcellen samen een gedeeld ritme aanhouden. Bij ziektes als alzheimer raakt dat samenspel langzaam verstoord. Ons onderzoek volgt vier stappen: meten, analyseren, simuleren en stimuleren. Klik op een stap voor een korte uitleg in beeld.",
+    "pro": "Four intertwined threads, all circling the same question: what does a failing brain network look like, and where can we intervene? Each card opens a schematic illustration."
+  },
+  "step_1": {
+    "tag": {
+      "en": "Measure",
+      "nl": "Meet",
+      "pro": "EEG · MEG · OPM"
+    },
+    "title": {
+      "en": "Listening to brain rhythms",
+      "nl": "Luisteren naar hersenritmes",
+      "pro": "Measure"
+    },
+    "text": {
+      "en": "With EEG (sensors on the scalp) and MEG (a scanner that picks up tiny magnetic fields) we record the brain's electrical activity: safely, painlessly and from outside the head.",
+      "nl": "Met EEG (sensoren op de hoofdhuid) en MEG (een scanner die minuscule magnetische velden oppikt) meten we de elektrische activiteit van de hersenen: veilig, pijnloos en van buitenaf.",
+      "pro": "High-density EEG and MEG across cohorts and multicentre trials, from conventional cryogenic MEG to wearable OPM-MEG, with atlas-based beamformer source reconstruction."
+    },
+    "link": {
+      "en": "See how it works",
+      "nl": "Bekijk hoe het werkt",
+      "pro": "Open illustration"
+    }
+  },
+  "step_2": {
+    "tag": {
+      "en": "Analyse",
+      "nl": "Analyseer",
+      "pro": "Connectivity · Biomarkers"
+    },
+    "title": {
+      "en": "Finding the patterns",
+      "nl": "Patronen ontdekken",
+      "pro": "Analyse"
+    },
+    "text": {
+      "en": "From the recordings we work out which brain areas keep pace with each other, and how that network changes with disease and age. Reliable patterns can help recognise disease and show whether a treatment works.",
+      "nl": "Uit de metingen halen we welke hersengebieden met elkaar in de maat lopen, en hoe dat netwerk verandert bij ziekte en ouder worden. Betrouwbare patronen kunnen helpen ziekte te herkennen en te laten zien of een behandeling werkt.",
+      "pro": "Functional connectivity and graph-theoretic analysis of large-scale networks across disease and lifespan, and the development and validation of robust EEG/MEG biomarkers for diagnosis, monitoring and trial endpoints."
+    },
+    "link": {
+      "en": "See how it works",
+      "nl": "Bekijk hoe het werkt",
+      "pro": "Open illustration"
+    }
+  },
+  "step_3": {
+    "tag": {
+      "en": "Simulate",
+      "nl": "Simuleer",
+      "pro": "Neural mass · E/I · Virtual brain"
+    },
+    "title": {
+      "en": "A brain in the computer",
+      "nl": "Een brein in de computer",
+      "pro": "Simulate"
+    },
+    "text": {
+      "en": "We build computer models in which brain areas behave like rhythms that influence each other. In the model we can test what goes wrong in a disease, and try out treatments virtually first.",
+      "nl": "We bouwen computermodellen waarin hersengebieden zich gedragen als ritmes die elkaar beïnvloeden. In het model testen we wat er bij een ziekte misgaat, en proberen we behandelingen eerst virtueel uit.",
+      "pro": "Whole-brain neural mass and coupled-oscillator models with excitation–inhibition balance as a core axis, simulating how pathology and activity spread over the connectome, up to virtual epilepsy surgery."
+    },
+    "link": {
+      "en": "See how it works",
+      "nl": "Bekijk hoe het werkt",
+      "pro": "Open illustration"
+    }
+  },
+  "step_4": {
+    "tag": {
+      "en": "Stimulate",
+      "nl": "Stimuleer",
+      "pro": "tACS · TMS"
+    },
+    "title": {
+      "en": "Gently nudging the brain",
+      "nl": "Het brein een zetje geven",
+      "pro": "Stimulate"
+    },
+    "text": {
+      "en": "With weak electrical currents (tACS) or magnetic pulses (TMS), applied from outside the head, we try to steer disrupted brain activity back towards a healthier rhythm.",
+      "nl": "Met zwakke stroompjes (tACS) of magnetische pulsjes (TMS) van buitenaf proberen we verstoorde hersenactiviteit terug te sturen naar een gezonder ritme.",
+      "pro": "Personalised, increasingly closed-loop tACS and TMS protocols that test model predictions and aim to nudge disrupted network activity back toward healthier regimes."
+    },
+    "link": {
+      "en": "See how it works",
+      "nl": "Bekijk hoe het werkt",
+      "pro": "Open illustration"
+    }
+  }
+}

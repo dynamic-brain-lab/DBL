@@ -1,0 +1,652 @@
+{
+  "intro": {
+    "label": {
+      "en": "Meet the team",
+      "nl": "Maak kennis met het team"
+    },
+    "heading": {
+      "en": "People",
+      "nl": "Mensen"
+    },
+    "text": {
+      "en": "We are a team of physicists, doctors and data scientists at Amsterdam UMC, working closely with the Alzheimer Center Amsterdam.",
+      "nl": "Wij zijn een team van natuurkundigen, artsen en datawetenschappers bij Amsterdam UMC, in nauwe samenwerking met het Alzheimercentrum Amsterdam.",
+      "pro": "Based at the Clinical Neurophysiology & MEG Center of Amsterdam UMC, location VUmc, working closely with the Alzheimer Center Amsterdam. Physicists, clinicians and data scientists, moving between the recorded brain and the simulated one."
+    },
+    "hint": {
+      "en": "Select a researcher to explore their profile.",
+      "nl": "Klik op een onderzoeker om het profiel te bekijken."
+    },
+    "join_button": {
+      "en": "Join us →",
+      "nl": "Kom bij ons werken →"
+    }
+  },
+  "groups": [
+    {
+      "title": {
+        "en": "Principal Investigators",
+        "nl": "Hoofdonderzoekers"
+      },
+      "members": [
+        {
+          "name": "Arjan Hillebrand",
+          "publication_name": "Arjan Hillebrand",
+          "photo": "/img/people/arjan-hillebrand.webp",
+          "role": {
+            "en": "Principal Investigator · Professor of Magnetoencephalography",
+            "nl": "Hoofdonderzoeker · Hoogleraar Magneto-encefalografie"
+          },
+          "about": {
+            "en": "Physicist and professor. Specialist in MEG, a technique that measures the brain's magnetic fields. He developed methods to map brain networks with MEG, and works on a new, wearable MEG system.",
+            "nl": "Natuurkundige en hoogleraar. Specialist in MEG, een techniek die de magnetische velden van de hersenen meet. Hij ontwikkelde methoden om hersennetwerken met MEG in kaart te brengen, en werkt aan een nieuw, draagbaar MEG-systeem.",
+            "pro": "Physicist and Professor of Magnetoencephalography at Amsterdam UMC. Developed the atlas-based beamforming approach to MEG network analysis, and works on OPM-based MEG, phase lag index connectivity and individualised network models across neurological disease."
+          },
+          "interests": [
+            {
+              "en": "MEG source reconstruction",
+              "nl": "MEG-bronreconstructie"
+            },
+            {
+              "en": "OPM-MEG",
+              "nl": "OPM-MEG"
+            },
+            {
+              "en": "Functional connectivity",
+              "nl": "Functionele connectiviteit"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://www.linkedin.com/in/arjan-hillebrand-b6015170?originalSubdomain=nl"
+            },
+            {
+              "label": {
+                "en": "Google Scholar",
+                "nl": ""
+              },
+              "url": "https://scholar.google.com/citations?user=jJWcYSoAAAAJ"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/arjan-hillebrand/"
+            }
+          ]
+        },
+        {
+          "name": "Alida A. Gouw",
+          "publication_name": "Alida A. Gouw",
+          "photo": "/img/people/alida-gouw.webp",
+          "role": {
+            "en": "Principal Investigator",
+            "nl": "Hoofdonderzoeker"
+          },
+          "about": {
+            "en": "Clinical neurophysiologist. She works on making brain measurements reliable enough to use in clinical studies, for example to see whether a new treatment has an effect.",
+            "nl": "Klinisch neurofysioloog. Zij werkt eraan om hersenmetingen zo betrouwbaar te maken dat ze in klinische studies gebruikt kunnen worden, bijvoorbeeld om te zien of een nieuwe behandeling effect heeft.",
+            "pro": "Clinical neurophysiologist. Works on EEG and MEG biomarkers, their reproducibility, and their use as outcome measures in clinical trials, alongside earlier work on the pathological substrates of cerebral small vessel disease."
+          },
+          "interests": [
+            {
+              "en": "EEG and MEG biomarkers",
+              "nl": "EEG- en MEG-biomarkers"
+            },
+            {
+              "en": "Clinical trials",
+              "nl": "Klinische studies"
+            },
+            {
+              "en": "Cerebral small vessel disease",
+              "nl": "Ziekte van de kleine hersenvaten"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar",
+                "nl": ""
+              },
+              "url": "https://scholar.google.com/citations?user=oDE7SzUAAAAJ"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/alida-gouw/"
+            }
+          ]
+        },
+        {
+          "name": "Willem de Haan",
+          "publication_name": "Willem de Haan",
+          "photo": "/img/people/willem-de-haan.webp",
+          "role": {
+            "en": "Principal Investigator",
+            "nl": "Hoofdonderzoeker"
+          },
+          "about": {
+            "en": "Neurologist. One of the first to describe how brain networks get damaged in diseases such as dementia. He builds computer models of the brain to work out how stimulation could help.",
+            "nl": "Neuroloog. Een van de eersten die beschreef hoe hersennetwerken beschadigd raken bij ziektes zoals dementie. Hij bouwt computermodellen van het brein om uit te zoeken hoe stimulatie zou kunnen helpen.",
+            "pro": "Neurologist and clinical neurophysiologist. Among the first to describe specific patterns of brain network damage in neurodegenerative disease; develops computational brain network models to guide stimulation-based treatment."
+          },
+          "interests": [
+            {
+              "en": "Brain network modelling",
+              "nl": "Modellering van hersennetwerken"
+            },
+            {
+              "en": "Neurodegeneration",
+              "nl": "Neurodegeneratie"
+            },
+            {
+              "en": "Non-invasive brain stimulation",
+              "nl": "Niet-invasieve hersenstimulatie"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Email",
+                "nl": "E-mail"
+              },
+              "url": "mailto:w.dehaan@amsterdamumc.nl"
+            },
+            {
+              "label": {
+                "en": "Google Scholar",
+                "nl": ""
+              },
+              "url": "https://scholar.google.com/citations?user=qUEBZWQAAAAJ"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/willem-de-haan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Postdoctoral Researchers",
+        "nl": "Postdoctorale onderzoekers"
+      },
+      "members": [
+        {
+          "name": "Anne M. van Nifterick",
+          "publication_name": "Anne M. van Nifterick",
+          "photo": "/img/people/anne-van-nifterick.webp",
+          "role": {
+            "en": "Postdoctoral Researcher",
+            "nl": "Postdoctoraal onderzoeker"
+          },
+          "about": {
+            "en": "Uses computer models and MEG to study why brain cells can become overactive in Alzheimer's disease, and how that slows down the brain's rhythms.",
+            "nl": "Gebruikt computermodellen en MEG om te onderzoeken waarom hersencellen bij alzheimer overactief kunnen worden, en hoe dat de ritmes van de hersenen vertraagt.",
+            "pro": "Multiscale modeling of neuronal hyperexcitability and oscillatory slowing, and the excitation–inhibition ratio as read out from resting-state MEG."
+          },
+          "interests": [
+            {
+              "en": "Excitation–inhibition balance",
+              "nl": "Balans tussen excitatie en inhibitie"
+            },
+            {
+              "en": "Neuronal hyperexcitability",
+              "nl": "Neuronale overprikkelbaarheid"
+            },
+            {
+              "en": "Multiscale modelling",
+              "nl": "Multischaalmodellering"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar",
+                "nl": ""
+              },
+              "url": "https://scholar.google.com/citations?user=nhqGhRQAAAAJ"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/anne-van-nifterick/"
+            }
+          ]
+        },
+        {
+          "name": "Elliz P. Scheijbeler",
+          "publication_name": "Elliz P. Scheijbeler",
+          "photo": "/img/people/elliz-scheijbeler.webp",
+          "role": {
+            "en": "Postdoctoral Researcher",
+            "nl": "Postdoctoraal onderzoeker"
+          },
+          "about": {
+            "en": "Develops brain measurements that help doctors at the memory clinic make a diagnosis (partly with artificial intelligence) and finds out which measurements can track change over time in clinical studies.",
+            "nl": "Ontwikkelt hersenmetingen die artsen op de geheugenpoli helpen bij het stellen van een diagnose (deels met kunstmatige intelligentie) en zoekt uit welke metingen veranderingen in de tijd kunnen volgen in klinische studies.",
+            "pro": "EEG and MEG biomarkers from diagnosis to intervention: machine-learning support for memory-clinic diagnosis, the link between biomarkers, amyloid pathology and E/I balance, and which measures track change over time in trials."
+          },
+          "interests": [
+            {
+              "en": "Neurophysiological biomarkers",
+              "nl": "Neurofysiologische biomarkers"
+            },
+            {
+              "en": "Machine learning",
+              "nl": "Machine learning"
+            },
+            {
+              "en": "Clinical trials",
+              "nl": "Klinische studies"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar",
+                "nl": ""
+              },
+              "url": "https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Elliz+Scheijbeler"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/elliz-scheijbeler/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "PhD Candidates",
+        "nl": "Promovendi"
+      },
+      "members": [
+        {
+          "name": "Hidde Woerdman",
+          "publication_name": "Hidde Woerdman",
+          "photo": "/img/people/hidde-woerdman.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "Investigates magnetic brain stimulation (TMS) in Alzheimer's disease: how to choose the right dose for each person, and how well the placebo ('sham') treatment really works as a placebo. He works on the <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA trial</a>.",
+            "nl": "Onderzoekt magnetische hersenstimulatie (TMS) bij alzheimer: hoe je per persoon de juiste dosis kiest, en hoe goed de nepbehandeling ('sham') echt als placebo werkt. Hij werkt aan de <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA-studie</a>.",
+            "pro": "Investigates magnetic brain stimulation in Alzheimer’s disease, including personalised dosing and sham coil characterisation. He works on the <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA trial</a>."
+          },
+          "interests": [
+            {
+              "en": "rTMS",
+              "nl": "rTMS"
+            },
+            {
+              "en": "Electric-field modelling",
+              "nl": "Modellering van het elektrisch veld"
+            },
+            {
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://nl.linkedin.com/in/hjwoerdman/nl"
+            },
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Hidde+Woerdman%22"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/hidde-woerdman/"
+            }
+          ]
+        },
+        {
+          "name": "Senne Lageman",
+          "publication_name": "Senne Lageman",
+          "photo": "/img/people/senne-lageman.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "Studies brain scans and proteins in the spinal fluid, to understand how the structure of the brain relates to thinking and memory in neurological diseases such as Alzheimer's and multiple sclerosis.",
+            "nl": "Bestudeert hersenscans en eiwitten in het hersenvocht, om te begrijpen hoe de bouw van de hersenen samenhangt met denken en geheugen bij neurologische ziektes zoals alzheimer en multiple sclerose.",
+            "pro": "Research publications examine neuroimaging, brain tissue integrity and proteomic markers of neurological disease."
+          },
+          "interests": [
+            {
+              "en": "Brain imaging",
+              "nl": "Hersenbeeldvorming"
+            },
+            {
+              "en": "CSF proteomics",
+              "nl": "Eiwitonderzoek in hersenvocht"
+            },
+            {
+              "en": "Brain structure and cognition",
+              "nl": "Hersenstructuur en cognitie"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Senne+Lageman%22"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/senne-lageman/"
+            }
+          ]
+        },
+        {
+          "name": "Annel Koomen",
+          "publication_name": "Annel Koomen",
+          "photo": "/img/people/annel-koomen.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "Works on personalised brain stimulation: using a computer model of someone's brain network to choose the stimulation that suits them best, and studying how stimulation affects brain networks.",
+            "nl": "Werkt aan persoonlijke hersenstimulatie: met een computermodel van iemands hersennetwerk de stimulatie kiezen die het best bij die persoon past, en onderzoeken wat stimulatie met hersennetwerken doet.",
+            "pro": "Research includes personalised brain stimulation and the effects of stimulation on brain networks."
+          },
+          "interests": [
+            {
+              "en": "Non-invasive brain stimulation",
+              "nl": "Niet-invasieve hersenstimulatie"
+            },
+            {
+              "en": "Brain network modelling",
+              "nl": "Modellering van hersennetwerken"
+            },
+            {
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Annel+Koomen%22"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/annel-koomen/"
+            }
+          ]
+        },
+        {
+          "name": "Nadia van der Krogt",
+          "publication_name": "Nadia van der Krogt",
+          "photo": "/img/people/nadia-van-der-krogt.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "I studied Neurosciences (MSc) at Vrije Universiteit Amsterdam, where I did research internships in brain imaging and computer models of the brain. After that I worked as an rTMS technician, applying magnetic brain stimulation. I now investigate gentle, non-invasive brain stimulation in Alzheimer’s disease, and I will be working on the <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA trial</a>, which tests a personal stimulation treatment with weak electrical currents that people with early Alzheimer’s disease can use at home.",
+            "nl": "Ik heb Neurosciences (MSc) gestudeerd aan de Vrije Universiteit Amsterdam, waar ik onderzoeksstages deed met hersenbeeldvorming en computermodellen van het brein. Daarna werkte ik als rTMS-technicus en paste ik magnetische hersenstimulatie toe. Nu onderzoek ik milde, niet-invasieve hersenstimulatie bij de ziekte van Alzheimer. Ik ga werken aan de <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA-studie</a>, die een persoonlijke behandeling met zwakke elektrische stroompjes test die mensen met beginnende alzheimer thuis kunnen gebruiken.",
+            "pro": "I studied Neurosciences (MSc) at Vrije Universiteit Amsterdam, with research internships in neuroimaging and computational modelling, and then worked as an rTMS technician. I now investigate non-invasive brain stimulation in Alzheimer’s disease and will be working on the <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA trial</a>: personalised, adaptive, home-based transcranial alternating current stimulation (tACS) in patients with early Alzheimer’s disease."
+          },
+          "interests": [
+            {
+              "en": "Non-invasive brain stimulation",
+              "nl": "Niet-invasieve hersenstimulatie"
+            },
+            {
+              "en": "OPM-MEG",
+              "nl": "OPM-MEG"
+            },
+            {
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
+            },
+            {
+              "en": "Electric-field modelling",
+              "nl": "Modellering van het elektrisch veld"
+            }
+          ],
+          "email": "n.l.vanderkrogt@amsterdamumc.nl",
+          "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://www.linkedin.com/in/nadia-van-der-krogt-48b4a0192/"
+            },
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Nadia+van+der+Krogt%22"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/nadia-van-der-krogt/"
+            }
+          ]
+        },
+        {
+          "name": "Janne J. Luppi",
+          "publication_name": "Janne J. Luppi",
+          "photo": "/img/people/janne-luppi.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "Uses computer models of the brain to work out where weak electrical currents (tDCS) should be applied to help brain networks in Alzheimer's disease, first in a general model, then personalised for each patient. Earlier studied the activity of the hippocampus, the brain's memory hub, with MEG.",
+            "nl": "Gebruikt computermodellen van het brein om uit te zoeken waar je zwakke stroompjes (tDCS) het best kunt toedienen om hersennetwerken bij alzheimer te helpen, eerst in een algemeen model, daarna gepersonaliseerd per patiënt. Onderzocht eerder met MEG de activiteit van de hippocampus, het geheugencentrum van het brein.",
+            "pro": "Model-guided optimisation of tDCS in Alzheimer's disease: virtual neural mass network models with activity-dependent degeneration and current-flow modelling to select electrode montages, personalised with individual MRI and MEG connectomes. Previous work on source-space MEG of hippocampal oscillations in prodromal AD."
+          },
+          "interests": [
+            {
+              "en": "Computational modelling",
+              "nl": "Computermodellen"
+            },
+            {
+              "en": "tDCS",
+              "nl": "tDCS"
+            },
+            {
+              "en": "MEG",
+              "nl": "MEG"
+            },
+            {
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
+            }
+          ],
+          "email": "j.j.luppi@amsterdamumc.nl",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Janne+J+Luppi%22"
+            }
+          ]
+        },
+        {
+          "name": "Saar van der Wurff",
+          "publication_name": "Saar van der Wurff",
+          "photo": "/img/people/saar-van-der-wurff.webp",
+          "role": {
+            "en": "PhD Candidate",
+            "nl": "Promovendus"
+          },
+          "about": {
+            "en": "",
+            "nl": "",
+            "pro": ""
+          },
+          "interests": [],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Saar+van+der+Wurff%22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Research Assistants",
+        "nl": "Onderzoeksassistenten"
+      },
+      "members": [
+        {
+          "name": "Theodoros (Theo) Pilitsidis",
+          "publication_name": "Theodoros Pilitsidis",
+          "photo": "/img/people/theodoros-pilitsidis.webp",
+          "role": {
+            "en": "Research Assistant",
+            "nl": "Onderzoeksassistent"
+          },
+          "about": {
+            "en": "I’m a licensed Psychologist with a background in Neuropsychology. My research interest is at the intersection of cognitive neuroscience, clinical neuropsychology and neurophysiology, with a particular interest in neurodevelopment. My current research at Amsterdam UMC focuses on the application of optically pumped magnetometers (OPM) to investigate motor related brain activity in very preterm born children. I’m also participating in the ELEKTRA project contributing to the OPM methodological and technical aspects of the study.",
+            "nl": "Ik ben GZ-geregistreerd psycholoog met een achtergrond in de neuropsychologie. Mijn onderzoeksinteresse ligt op het snijvlak van cognitieve neurowetenschap, klinische neuropsychologie en neurofysiologie, met bijzondere aandacht voor de ontwikkeling van het brein. In mijn huidige onderzoek bij Amsterdam UMC gebruik ik optisch gepompte magnetometers (OPM) om hersenactiviteit tijdens bewegen te onderzoeken bij kinderen die zeer vroeg te vroeg geboren zijn. Daarnaast werk ik mee aan het ELEKTRA-project, waarin ik bijdraag aan de methodologische en technische kant van de OPM-metingen.",
+            "pro": "I’m a licensed Psychologist with a background in Neuropsychology. My research interest is at the intersection of cognitive neuroscience, clinical neuropsychology and neurophysiology, with a particular interest in neurodevelopment. My current research at Amsterdam UMC focuses on the application of optically pumped magnetometers (OPM) to investigate motor related brain activity in very preterm born children. I’m also participating in the ELEKTRA project contributing to the OPM methodological and technical aspects of the study."
+          },
+          "interests": [],
+          "email": "t.pilitsidis@amsterdamumc.nl",
+          "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://www.linkedin.com/in/theodoros-pilitsidis/"
+            },
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Theodoros+Pilitsidis%22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Alumni",
+        "nl": "Alumni"
+      },
+      "members": [
+        {
+          "name": "Cees J. Stam",
+          "publication_name": "Cees J. Stam",
+          "photo": "/img/people/cees-stam.webp",
+          "role": {
+            "en": "Emeritus Professor of Clinical Neurophysiology",
+            "nl": "Emeritus hoogleraar Klinische Neurofysiologie"
+          },
+          "about": {
+            "en": "Emeritus professor. His research focuses on how brain networks are organised and how their activity changes, in health and in neurological disease.",
+            "nl": "Emeritus hoogleraar. Zijn onderzoek richt zich op hoe hersennetwerken georganiseerd zijn en hoe hun activiteit verandert, bij gezonde mensen en bij neurologische ziekten.",
+            "pro": "Emeritus professor whose research focuses on the organisation and dynamics of brain networks in health and neurological disease."
+          },
+          "interests": [
+            {
+              "en": "Brain network dynamics",
+              "nl": "Dynamiek van hersennetwerken"
+            },
+            {
+              "en": "Graph theory and complex networks",
+              "nl": "Grafentheorie en complexe netwerken"
+            },
+            {
+              "en": "MEG and EEG functional connectivity",
+              "nl": "Functionele connectiviteit in MEG en EEG"
+            },
+            {
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
+            }
+          ],
+          "email": "",
+          "links": [
+            {
+              "label": {
+                "en": "Google Scholar search",
+                "nl": "Google Scholar (zoeken)"
+              },
+              "url": "https://scholar.google.com/scholar?q=%22Cees+J.+Stam%22"
+            },
+            {
+              "label": {
+                "en": "Pure profile",
+                "nl": "Pure-profiel"
+              },
+              "url": "https://pure.amsterdamumc.nl/en/persons/cornelis-stam/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "audience_switch": {
+    "everyone_button": {
+      "long": {
+        "en": "For everyone",
+        "nl": "Voor geïnteresseerden"
+      },
+      "short": {
+        "en": "Everyone",
+        "nl": "Geïnteresseerden"
+      }
+    },
+    "researchers_button": {
+      "long": {
+        "en": "For researchers",
+        "nl": "Voor vakgenoten"
+      },
+      "short": {
+        "en": "Researchers",
+        "nl": "Vakgenoten"
+      }
+    }
+  },
+  "menu": {
+    "item_1": {
+      "en": "Why",
+      "nl": "Waarom"
+    },
+    "item_2": {
+      "en": "Mission",
+      "nl": "Missie"
+    },
+    "item_3": {
+      "en": "Research",
+      "nl": "Onderzoek"
+    },
+    "item_4": {
+      "en": "Story",
+      "nl": "Verhaal"
+    },
+    "item_5": {
+      "en": "Projects",
+      "nl": "Projecten"
+    },
+    "item_6": {
+      "en": "People",
+      "nl": "Team"
+    },
+    "item_7": {
+      "en": "Publications",
+      "nl": "Publicaties"
+    },
+    "item_8": {
+      "en": "Participate",
+      "nl": "Meedoen",
+      "pro": "Refer a patient"
+    },
+    "item_9": "Contact"
+  }
+}
