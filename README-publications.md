@@ -47,6 +47,14 @@ leaves a work out; under `keep` it brings back something removed by mistake.
   person's shared papers grouped by collaborator, or a line for the papers of that pair. A period
   filter (all years / last 5 / last 2) is above the graph.
 - It updates automatically whenever `publications.json` changes. No other maintenance is needed.
+- Signals run along the links, like the hero network (left out for visitors who prefer reduced motion).
+
+## The keyword network
+- Below the co-author network: one circle per keyword, sized by its number of papers; a line joins keywords that
+  often appear on the same papers (each keyword is linked to its 3 strongest partners, at least 2 shared papers).
+- Keywords are the `keywords` field in `publications.json`, set by `sync_openalex.py` (the `KEYWORDS` list there)
+  from each paper's title and the keywords OpenAlex gives it. To add or rename a keyword, edit `KEYWORDS` and add its
+  Dutch name and group (method, condition or theme) to `KW` in `network.js`.
 
 ## Safety
 If OpenAlex is unreachable or returns nothing, the script stops with an error and leaves

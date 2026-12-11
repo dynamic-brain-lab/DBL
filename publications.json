@@ -12,6 +12,12 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
+    ],
     "openalex": "W7242523826",
     "synced": true,
     "summary": "Researchers built a Dutch biobank of blood and cheek samples from 830 people in 403 families affected by memory-related diseases, and found that having a relative with dementia was linked to a higher chance of developing it, with blood markers of brain damage higher in affected people.",
@@ -31,6 +37,12 @@
       "Brain networks",
       "Brain stimulation"
     ],
+    "keywords": [
+      "MEG",
+      "Network topology",
+      "Brain stimulation",
+      "Machine learning"
+    ],
     "openalex": "W7242125178",
     "synced": true
   },
@@ -49,6 +61,11 @@
       "Computational modelling",
       "Electric-field modelling"
     ],
+    "keywords": [
+      "Computational modelling",
+      "Brain stimulation",
+      "Psychiatry & addiction"
+    ],
     "openalex": "W7241620975",
     "synced": true,
     "summary": "Researchers used computer models of the electric field from magnetic brain stimulation in people with obsessive-compulsive disorder and found that the standard dosing method delivered uneven amounts of stimulation, especially to the area in front of the motor cortex, which may help explain inconsistent treatment results.",
@@ -65,6 +82,13 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "MEG",
+      "OPM-MEG",
+      "Dementia",
+      "Epilepsy",
+      "Psychiatry & addiction"
     ],
     "openalex": "W7225774380",
     "synced": true,
@@ -83,6 +107,12 @@
     ],
     "topics": [
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "EEG",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W7225140762",
     "synced": true,
@@ -103,6 +133,13 @@
       "OPM-MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "OPM-MEG",
+      "Epilepsy",
+      "Neurosurgery",
+      "Children"
+    ],
     "openalex": "W7223475376",
     "synced": true,
     "summary": "Researchers tested a newer, wearable-style brain scanning method on 17 children, finding it was well tolerated and could detect abnormal brain electrical bursts linked to seizures in most of them.",
@@ -120,6 +157,13 @@
     "topics": [
       "MEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W7214055845",
     "synced": true,
@@ -140,6 +184,9 @@
     "topics": [
       "TMS"
     ],
+    "keywords": [
+      "Brain stimulation"
+    ],
     "openalex": "W7213939124",
     "synced": true,
     "summary": "Researchers examined a widely used fake coil for magnetic brain stimulation and found it is not as inert as assumed.",
@@ -157,6 +204,11 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Cerebral palsy & spasticity",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W7213613211",
     "synced": true
   },
@@ -172,6 +224,11 @@
     "topics": [
       "tACS",
       "Brain stimulation"
+    ],
+    "keywords": [
+      "Brain stimulation",
+      "Delirium & consciousness",
+      "Ageing"
     ],
     "openalex": "W7172350778",
     "synced": true,
@@ -193,6 +250,14 @@
     "topics": [
       "EEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "EEG",
+      "Computational modelling",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Prognosis"
     ],
     "openalex": "W7172260438",
     "synced": true,
@@ -216,6 +281,14 @@
       "tDCS",
       "Computational modelling"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Computational modelling",
+      "Brain stimulation",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W7171619627",
     "synced": true,
     "summary": "Researchers used computer models of each patient's brain wiring and connections to find personalized brain stimulation targets for Alzheimer's patients, and found that most personalized models favored stimulating the front of the brain rather than the back.",
@@ -232,6 +305,9 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Computational modelling"
     ],
     "openalex": "W4410325642",
     "synced": true,
@@ -250,6 +326,12 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Ageing"
+    ],
     "openalex": "W7133194625",
     "synced": true,
     "summary": "Researchers measured proteins in spinal fluid of healthy older adults and linked them to the health of the brain's wiring, finding different protein patterns tied to white matter damage, with some differing in people with amyloid build-up.",
@@ -267,6 +349,12 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state"
     ],
     "openalex": "W7133208668",
     "synced": true,
@@ -292,6 +380,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
     "openalex": "W7118391939",
     "synced": true,
     "summary": "Researchers tested two new brain-wave connectivity measures on resting brain recordings from two separate groups of Alzheimer's patients and healthy people, and found they reliably distinguished the two groups as well as or better than established methods.",
@@ -307,6 +403,9 @@
       "Arjan Hillebrand"
     ],
     "topics": [
+      "OPM-MEG"
+    ],
+    "keywords": [
       "OPM-MEG"
     ],
     "openalex": "W7116726522",
@@ -328,6 +427,13 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state"
+    ],
     "openalex": "W4415841664",
     "synced": true,
     "summary": "Researchers checked how steady brain-wave measures from EEG caps are over time and across mental states, finding that some measures, especially those from the theta and alpha frequency bands, held up well enough to be useful as biomarkers.",
@@ -346,6 +452,12 @@
       "Epilepsy",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Network topology",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W4415750075",
     "synced": true,
     "summary": "Researchers studied brain connection maps from 91 epilepsy-surgery patients and found that highly connected brain hubs sometimes sit in the removed tissue and sometimes in nearby areas, varying from person to person and not predicting surgical success.",
@@ -361,6 +473,10 @@
       "Senne Lageman"
     ],
     "topics": [
+      "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "Blood & CSF biomarkers",
       "Alzheimer’s disease"
     ],
     "openalex": "W4415152692",
@@ -383,6 +499,17 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Dementia",
+      "Cognitive decline",
+      "ALS",
+      "Prognosis"
+    ],
     "openalex": "W4408214932",
     "synced": true,
     "summary": "Researchers tracked brain activity signals over five months in ALS patients with thinking or behaviour problems and found their brain networks shifted over time from resembling those of ALS patients with only movement problems toward those of frontotemporal dementia.",
@@ -401,6 +528,12 @@
       "Alzheimer’s disease",
       "Biomarkers"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W4411501151",
     "synced": true,
     "summary": "Researchers measured proteins in spinal fluid from people with Alzheimer's disease taking an experimental pill, CT1812, and found changes suggesting the drug reaches its target in the brain and is linked to better brain-wave connectivity.",
@@ -417,6 +550,12 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Delirium & consciousness"
     ],
     "openalex": "W4408318540",
     "synced": true,
@@ -436,6 +575,13 @@
     "topics": [
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W4408205668",
     "synced": true,
     "summary": "Researchers compared people with Alzheimer's disease who carry rare TREM2 gene changes to those without them, finding no difference at the first visit but faster memory and thinking decline in carriers, mainly in certain variants.",
@@ -453,6 +599,13 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Source localisation",
+      "Resting state",
+      "Psychiatry & addiction",
+      "Prognosis"
     ],
     "openalex": "W4407082048",
     "synced": true,
@@ -472,6 +625,12 @@
       "Brain networks",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Cognitive decline",
+      "Multiple sclerosis",
+      "Cognition"
+    ],
     "openalex": "W4406383690",
     "synced": true,
     "summary": "Researchers combined brain grey matter and white matter scans from people with multiple sclerosis and found that this combined approach explained thinking abilities better than looking at each tissue alone, though only for some cognitive skills.",
@@ -489,6 +648,13 @@
     "topics": [
       "Alzheimer’s disease",
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Excitation–inhibition"
     ],
     "openalex": "W4406123509",
     "synced": true,
@@ -508,6 +674,14 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Brain tumours",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W7117355036",
     "synced": true,
     "summary": "This study examined whether brain activity patterns measured before surgery can predict how glioma patients recover in thinking ability and movement or speech after removing a brain tumor.",
@@ -526,6 +700,13 @@
       "MEG",
       "EEG"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Source localisation",
+      "ALS",
+      "Prognosis"
+    ],
     "openalex": "W4412436900",
     "synced": true,
     "summary": "This review explains how brain-activity recordings from the scalp and head (EEG and MEG) can track broader brain network changes in motor neurone disease, and it discusses their promise for diagnosis and prognosis.",
@@ -542,6 +723,12 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Delirium & consciousness"
     ],
     "openalex": "W4413274654",
     "synced": true,
@@ -560,6 +747,11 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Cerebral palsy & spasticity",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W7115180161",
     "synced": true,
     "summary": "This protocol describes a planned review of published studies on how people with muscle stiffness are chosen for a nerve-cutting surgery called selective dorsal rhizotomy, and whether those choices are linked to how well they move afterward.",
@@ -576,6 +768,14 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "MEG",
+      "Resting state",
+      "Cognitive decline",
+      "Brain tumours",
+      "Cognition",
+      "Prognosis"
     ],
     "openalex": "W4412883802",
     "synced": true,
@@ -599,6 +799,15 @@
       "Brain networks",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Prognosis"
+    ],
     "openalex": "W4406627574",
     "synced": true,
     "summary": "Over four years, researchers tracked brain activity recordings and amyloid deposits in 110 healthy older adults and found that more amyloid was linked to slower brain rhythms and weaker communication between brain regions.",
@@ -616,6 +825,9 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Psychiatry & addiction"
+    ],
     "openalex": "W4405215136",
     "synced": true,
     "summary": "Researchers tested a three-day program that helps smokers weaken memories linked to smoking, using eye-movement-style tasks, and found it reduced cravings and cigarette use, though adding a distraction task made no extra difference.",
@@ -632,6 +844,16 @@
     ],
     "topics": [
       "Brain stimulation"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Brain stimulation",
+      "Resting state",
+      "Delirium & consciousness",
+      "Cognition",
+      "Ageing"
     ],
     "openalex": "W4404001148",
     "synced": true,
@@ -656,6 +878,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4404689985",
     "synced": true,
     "summary": "Researchers used brain-wave recordings to compare 11 people with a gene mutation causing early-onset Alzheimer's, who had no memory or thinking problems yet, with matched healthy people, and found slower brain rhythms and weaker communication between brain regions.",
@@ -672,6 +902,9 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Network topology"
     ],
     "openalex": "W4402836466",
     "synced": true,
@@ -690,6 +923,10 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG",
+      "Computational modelling"
+    ],
     "openalex": "W4402157769",
     "synced": true,
     "summary": "Researchers combined brain scans that show where in the brain neurons respond to visual input with recordings of brain activity over time, and found that these location maps could predict the timing of responses to brief shapes down to milliseconds.",
@@ -706,6 +943,13 @@
       "Arjan Hillebrand"
     ],
     "topics": [
+      "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Network topology",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
       "Alzheimer’s disease"
     ],
     "openalex": "W4401974951",
@@ -727,6 +971,13 @@
       "EEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W4401218694",
     "synced": true,
     "summary": "In a small trial of 15 people with mild to moderate Alzheimer's disease, a 4-week course of the drug CT1812 was tested against a dummy pill, and brain-wave measurements suggested some improvement in brain cell communication, though the main result was not statistically significant.",
@@ -745,6 +996,12 @@
     "topics": [
       "Epilepsy"
     ],
+    "keywords": [
+      "Computational modelling",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W4391310380",
     "synced": true,
     "summary": "Researchers built computer models of how seizures spread through each patient's brain, and these models predicted whether epilepsy surgery would stop seizures in most of the 34 patients tested.",
@@ -761,6 +1018,10 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Delirium & consciousness"
     ],
     "openalex": "W4399028820",
     "synced": true,
@@ -782,6 +1043,11 @@
       "Brain networks",
       "Biomarkers"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4397000083",
     "synced": true,
     "summary": "Researchers used a computer model of Alzheimer's disease to test which brain-activity measures best detect early overactivity in brain networks, and found that two newer measures spotted early changes more reliably than two well-known ones.",
@@ -799,6 +1065,10 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Neurosurgery",
+      "Children"
+    ],
     "openalex": "W4393990413",
     "synced": true,
     "summary": "Researchers checked spinal surgery patients with scoliosis for nerve signal problems caused by a traction device, finding these occurred in 13% of cases, mostly in children with neuromuscular conditions, and that shorter patients were more at risk.",
@@ -815,6 +1085,15 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Network topology",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Epilepsy",
+      "Multiple sclerosis",
+      "Excitation–inhibition"
     ],
     "openalex": "W4387398442",
     "synced": true,
@@ -834,6 +1113,11 @@
     "topics": [
       "Brain stimulation"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain stimulation"
+    ],
     "openalex": "W4391541373",
     "synced": true,
     "summary": "Researchers stimulated a deep brain area called the central thalamus in one brain-injured patient, which woke him up and temporarily improved his speech, walking and eating, while brain activity became less overly synchronized.",
@@ -850,6 +1134,11 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognition"
     ],
     "openalex": "W4391545845",
     "synced": true,
@@ -869,6 +1158,11 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms"
+    ],
     "openalex": "W4391613928",
     "synced": true,
     "summary": "Researchers used brain scans to compare how the brains of people with skin-stroke-triggered hives and healthy people responded to histamine and skin stroking, finding that the brain activity patterns differed, suggesting the nervous system may play a role in this condition.",
@@ -887,6 +1181,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain tumours",
+      "Prognosis"
+    ],
     "openalex": "W4391512402",
     "synced": true,
     "summary": "Researchers measured brain activity and wiring in 84 glioma patients and 61 healthy people, finding that brain areas with unusually high activity had weaker local connections, suggesting tumors and nearby brain networks are closely linked.",
@@ -904,6 +1205,12 @@
     ],
     "topics": [
       "Multiple sclerosis"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Multiple sclerosis",
+      "Prognosis"
     ],
     "openalex": "W4391263499",
     "synced": true,
@@ -926,6 +1233,14 @@
       "Brain networks",
       "Brain stimulation"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms",
+      "Computational modelling",
+      "Brain stimulation",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W4390938755",
     "synced": true,
     "summary": "Researchers used a computer model of the Alzheimer's brain to test 20 ways of placing electrodes for weak electrical brain stimulation, and found that stimulating a right-side parietal area with a reference electrode above the eye worked best.",
@@ -943,6 +1258,11 @@
     ],
     "topics": [
       "Epilepsy"
+    ],
+    "keywords": [
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W4391495498",
     "synced": true,
@@ -965,6 +1285,17 @@
       "EEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Prognosis"
+    ],
     "openalex": "W4387779790",
     "synced": true,
     "summary": "Researchers tracked brain electrical activity over time in people with early Alzheimer's disease and found it slowed down, especially in temporal areas, suggesting these recordings could help test future treatments.",
@@ -981,6 +1312,12 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Cerebral palsy & spasticity",
+      "Prognosis",
+      "Neurosurgery",
+      "Children"
     ],
     "openalex": "W4387244273",
     "synced": true,
@@ -1000,6 +1337,11 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Computational modelling"
+    ],
     "openalex": "W4316022660",
     "synced": true,
     "summary": "Researchers used a computer model of brain activity, built from each person's brain wiring, to predict their brain signal connections, and found that using individual wiring predicted each person's patterns better than averaged group wiring did.",
@@ -1016,6 +1358,14 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Psychiatry & addiction"
     ],
     "openalex": "W4386836873",
     "synced": true,
@@ -1039,6 +1389,13 @@
       "Brain networks",
       "Excitation–inhibition"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Computational modelling",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4386388322",
     "synced": true,
     "summary": "Using computer simulations of brain activity, researchers found that changes in the balance between excitatory and inhibitory signals altered brain signal patterns and connectivity in ways that may help detect Alzheimer's disease.",
@@ -1058,6 +1415,12 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W4386047906",
     "synced": true,
     "summary": "Researchers compared brain electrical activity in genetically modified mice and in people carrying Alzheimer's-linked gene mutations, finding abnormalities in both but several differences that did not carry over between species.",
@@ -1076,6 +1439,14 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Cognition",
+      "Prognosis",
+      "Children"
+    ],
     "openalex": "W4385250191",
     "synced": true,
     "summary": "Researchers used brain-wave recordings taken at age 13 to compare how brain regions communicate in very preterm-born teenagers and term-born peers, finding stronger and less varied connections in the beta band, which were linked to poorer long-term functioning.",
@@ -1093,6 +1464,13 @@
     ],
     "topics": [
       "Epilepsy"
+    ],
+    "keywords": [
+      "EEG",
+      "Computational modelling",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W4316022744",
     "synced": true,
@@ -1114,6 +1492,19 @@
     "topics": [
       "MEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Brain rhythms",
+      "Source localisation",
+      "Computational modelling",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Prognosis"
     ],
     "openalex": "W4379600994",
     "synced": true,
@@ -1137,6 +1528,15 @@
       "Brain networks",
       "Biomarkers"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4376273323",
     "synced": true,
     "summary": "Researchers used a computer model of brain activity and brain recordings from people with memory complaints to show that measures of how brain regions work together change with overactive nerve activity, suggesting they could serve as markers of this early Alzheimer's change.",
@@ -1155,6 +1555,13 @@
     "topics": [
       "MEG",
       "Parkinson’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Parkinson’s disease",
+      "Prognosis"
     ],
     "openalex": "W4375955281",
     "synced": true,
@@ -1178,6 +1585,17 @@
       "Excitation–inhibition",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Excitation–inhibition",
+      "Cognition"
+    ],
     "openalex": "W4372782057",
     "synced": true,
     "summary": "Using brain-activity recordings taken while people rested, researchers found that patients with dementia from Alzheimer's disease showed a shift toward excess brain excitation, while people with earlier stages did not.",
@@ -1195,6 +1613,17 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Epilepsy",
+      "Brain tumours",
+      "Cognition",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W4366084164",
     "synced": true,
@@ -1215,6 +1644,15 @@
       "MEG",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Multiple sclerosis",
+      "Cognition"
+    ],
     "openalex": "W4360942120",
     "synced": true,
     "summary": "Researchers used brain magnetic activity recordings to compare people with multiple sclerosis who had memory and thinking problems, and found that those with impairments showed slower brain activity and weaker connections between brain regions.",
@@ -1234,6 +1672,12 @@
       "OPM-MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "OPM-MEG",
+      "Epilepsy",
+      "Neurosurgery",
+      "Children"
+    ],
     "openalex": "W4328125659",
     "synced": true,
     "summary": "Researchers tested wearable brain-activity sensors placed directly on the scalp in seven epilepsy patients and found their recordings of seizures and spikes closely matched those from a conventional large helmet-style system.",
@@ -1250,6 +1694,14 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Psychiatry & addiction",
+      "Prognosis"
     ],
     "openalex": "W4317749959",
     "synced": true,
@@ -1269,6 +1721,13 @@
       "Alzheimer’s disease",
       "Neural oscillations"
     ],
+    "keywords": [
+      "Brain rhythms",
+      "Computational modelling",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Prognosis"
+    ],
     "openalex": "W4313453320",
     "synced": true,
     "summary": "Researchers built a computer model of how harmful amyloid and tau proteins spread through the brain's connections, and found it reproduces the early overactivity and later slowing of brain waves seen in Alzheimer's, mainly because of damage within local brain regions.",
@@ -1286,6 +1745,10 @@
     "topics": [
       "Excitation–inhibition"
     ],
+    "keywords": [
+      "Psychiatry & addiction",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4390223253",
     "synced": true
   },
@@ -1301,6 +1764,13 @@
     ],
     "topics": [
       "MEG",
+      "Brain stimulation",
+      "Parkinson’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
       "Brain stimulation",
       "Parkinson’s disease"
     ],
@@ -1322,6 +1792,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Structural connectivity",
+      "Network topology",
+      "Resting state",
+      "Cognition"
+    ],
     "openalex": "W4304956815",
     "synced": true,
     "summary": "Researchers combined brain scans and brain-activity recordings from 33 healthy adults into one network model and found that better thinking-control skills were linked to how well a key brain network connects with the rest of the brain.",
@@ -1338,6 +1815,10 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Resting state"
     ],
     "openalex": "W4303984605",
     "synced": true,
@@ -1357,6 +1838,11 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "MEG",
+      "Resting state",
+      "Brain tumours"
+    ],
     "openalex": "W4296703279",
     "synced": true,
     "summary": "Researchers found that brain tumours called gliomas tend to appear in brain areas that are naturally more electrically active in healthy people, and that activity patterns at tumour sites relate to tumour type and patient condition.",
@@ -1373,6 +1859,10 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Delirium & consciousness"
     ],
     "openalex": "W4289638758",
     "synced": true,
@@ -1391,6 +1881,14 @@
     ],
     "topics": [
       "Brain stimulation"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Brain stimulation",
+      "Delirium & consciousness",
+      "Cerebral palsy & spasticity"
     ],
     "openalex": "W4288095998",
     "synced": true,
@@ -1414,6 +1912,13 @@
       "Brain networks",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Computational modelling",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
     "openalex": "W4287218998",
     "synced": true,
     "summary": "Researchers used a computer model of the whole brain to show that overactive nerve cells in early Alzheimer's disease can slow the brain's electrical rhythms, which matched brain recordings from patients.",
@@ -1432,6 +1937,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state"
+    ],
     "openalex": "W4282837871",
     "synced": true,
     "summary": "Researchers checked brain recordings taken while people rested with eyes closed and found that drowsiness was common, strongly affecting measured brain rhythms but having little effect on how brain regions connected.",
@@ -1449,6 +1961,13 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Network topology",
+      "Brain rhythms",
+      "Epilepsy",
+      "Psychiatry & addiction",
+      "Cognition"
     ],
     "openalex": "W4220720216",
     "synced": true,
@@ -1475,6 +1994,13 @@
       "Brain networks",
       "Biomarkers"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W4200462659",
     "synced": true,
     "summary": "Researchers recorded brain magnetic activity at rest in people with memory complaints or mild cognitive impairment and found that a measure of how brain regions communicate in the slow theta and alpha rhythms was reduced in the impaired group, suggesting a possible early warning sign for Alzheimer's disease.",
@@ -1493,6 +2019,14 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Resting state",
+      "Cognition",
+      "Prognosis"
+    ],
     "openalex": "W4282036606",
     "synced": true,
     "summary": "Researchers used brain scans of people at rest to show that moment-to-moment changes in how brain regions communicate can partly be explained by basic patterns of the brain's wiring, and that these patterns relate to thinking ability.",
@@ -1510,6 +2044,15 @@
     ],
     "topics": [
       "Biomarkers",
+      "Multiple sclerosis"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
       "Multiple sclerosis"
     ],
     "openalex": "W4206429080",
@@ -1536,6 +2079,11 @@
       "Alzheimer’s disease",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W4220705771",
     "synced": true,
     "summary": "Researchers used a brain-wave scanning method called MEG on people with early memory problems and found that brain activity deep in the hippocampus, a memory centre, differed in those with early Alzheimer's, and could help identify them better than measures from the outer brain.",
@@ -1557,6 +2105,14 @@
       "Epilepsy",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Structural connectivity",
+      "Computational modelling",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W4220786847",
     "synced": true,
     "summary": "Researchers built computer models of how seizures spread through each patient's brain network, using brain scans taken before surgery, and used them to test virtual surgical removals that could possibly work better than the standard operation.",
@@ -1573,6 +2129,10 @@
     ],
     "topics": [
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "Alzheimer’s disease",
+      "Prognosis"
     ],
     "openalex": "W4214901860",
     "synced": true,
@@ -1591,6 +2151,12 @@
     "topics": [
       "EEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W4214883254",
     "synced": true,
@@ -1613,6 +2179,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W4214562206",
     "synced": true,
     "summary": "Researchers used brain magnetic recordings taken at rest from two groups of people to find measures of brain connectivity that reliably separated Alzheimer's patients from healthy older adults.",
@@ -1629,6 +2203,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Psychiatry & addiction",
+      "Prognosis"
     ],
     "openalex": "W4210479538",
     "synced": true,
@@ -1648,6 +2228,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Dementia",
+      "ALS"
+    ],
     "openalex": "W4211265486",
     "synced": true,
     "summary": "Researchers used brain-wave scans taken while patients rested to compare early-stage ALS and frontotemporal dementia, and found that ALS patients showed brain activity changes in front, limbic and deep brain areas that overlap considerably with those seen in frontotemporal dementia.",
@@ -1665,6 +2252,12 @@
     "topics": [
       "EEG"
     ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Prognosis",
+      "Children"
+    ],
     "openalex": "W4200382783",
     "synced": true,
     "summary": "This review looked at brain-wave recordings taken in newborn babies and found that certain measures from them were linked to better later development in thinking and movement, suggesting they could help identify babies who may need early support.",
@@ -1681,6 +2274,10 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Cognition",
+      "Children"
     ],
     "openalex": "W3215598008",
     "synced": true,
@@ -1700,6 +2297,15 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Dementia",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W3215737119",
     "synced": true,
     "summary": "Researchers used brain-activity recordings taken at rest from very elderly people to find that those with cognitive impairment had slower brain rhythms, and that higher lifelong mental engagement linked to a different rhythm pattern.",
@@ -1717,6 +2323,13 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state"
     ],
     "openalex": "W3214060876",
     "synced": true,
@@ -1738,6 +2351,16 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Source localisation",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W3211751537",
     "synced": true,
     "summary": "Researchers used brain magnetic recordings from people with memory problems or dementia to build a computer tool that estimates which of six conditions a person most likely has, correctly identifying about four in ten cases.",
@@ -1756,6 +2379,15 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Cognition"
     ],
     "openalex": "W3207274129",
     "synced": true,
@@ -1776,6 +2408,13 @@
       "Epilepsy",
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Epilepsy",
+      "Cognition"
+    ],
     "openalex": "W3203192901",
     "synced": true,
     "summary": "In people with hard-to-treat temporal lobe epilepsy, brain regions that are better connected to the wider brain network showed stronger memory performance and their nerve cells were more structurally and electrically integrative, linking brain-wide network function to cell-level properties.",
@@ -1795,6 +2434,13 @@
       "Epilepsy",
       "Brain networks"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Network topology",
+      "Computational modelling",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W3138612498",
     "synced": true,
     "summary": "Researchers used computer models of each patient's brain wiring to test which connections to remove during epilepsy surgery, finding that a smaller, carefully chosen removal could nearly match the effect of the full planned surgery while sparing about a quarter of the connections.",
@@ -1812,6 +2458,11 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain tumours",
+      "Prognosis"
     ],
     "openalex": "W3199380789",
     "synced": true,
@@ -1831,6 +2482,12 @@
     "topics": [
       "MEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Prognosis"
     ],
     "openalex": "W3192588028",
     "synced": true,
@@ -1852,6 +2509,15 @@
       "Epilepsy",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Brain rhythms",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery",
+      "Children"
+    ],
     "openalex": "W3173322846",
     "synced": true
   },
@@ -1868,6 +2534,11 @@
     "topics": [
       "Brain networks",
       "Neural oscillations"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Resting state"
     ],
     "openalex": "W3168789068",
     "synced": true,
@@ -1887,6 +2558,13 @@
       "EEG",
       "Neuroimaging"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Prognosis",
+      "Children"
+    ],
     "openalex": "W3165041949",
     "synced": true
   },
@@ -1902,6 +2580,7 @@
     "topics": [
       "Other"
     ],
+    "keywords": [],
     "openalex": "W3161775984",
     "synced": true,
     "summary": "Researchers found that dynamin proteins help organize where brain cells release neuropeptide messengers, and that without them this release drops sharply while the release of classic brain signals continues normally.",
@@ -1918,6 +2597,11 @@
     ],
     "topics": [
       "Alzheimer’s disease",
+      "Excitation–inhibition"
+    ],
+    "keywords": [
+      "Alzheimer’s disease",
+      "Cognitive decline",
       "Excitation–inhibition"
     ],
     "openalex": "W3165858085",
@@ -1938,6 +2622,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Cognitive decline",
+      "Epilepsy",
+      "Brain tumours"
+    ],
     "openalex": "W3157040113",
     "synced": true,
     "summary": "Researchers measured how brain regions connect in 71 glioma patients and 53 healthy people using magnetoencephalography, and found that patients have widespread network changes that are not confined to the tumor area.",
@@ -1955,6 +2646,14 @@
     ],
     "topics": [
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "EEG",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Cognition",
+      "Prognosis"
     ],
     "openalex": "W3140215268",
     "synced": true,
@@ -1974,6 +2673,13 @@
       "EEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Epilepsy",
+      "Prognosis",
+      "Children"
+    ],
     "openalex": "W3150006650",
     "synced": true
   },
@@ -1988,6 +2694,11 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Dementia",
+      "Parkinson’s disease",
+      "Psychiatry & addiction"
     ],
     "openalex": "W3132121723",
     "synced": true,
@@ -2007,6 +2718,15 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
+    ],
     "openalex": "W3130240379",
     "synced": true,
     "summary": "Researchers used resting-state brain recordings from people with memory impairment, Alzheimer's dementia, and healthy adults to find repeating patterns of brain network activity, and found that these patterns switch less structurally and less dynamically in those with Alzheimer's.",
@@ -2022,6 +2742,9 @@
       "Arjan Hillebrand"
     ],
     "topics": [
+      "Parkinson’s disease"
+    ],
+    "keywords": [
       "Parkinson’s disease"
     ],
     "openalex": "W3133384732",
@@ -2042,6 +2765,11 @@
     "topics": [
       "Other"
     ],
+    "keywords": [
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W3127574616",
     "synced": true,
     "summary": "Using brain scans and brain-activity recordings in seven people with Alzheimer's disease, researchers found that areas with more tau protein tangles had fewer synapses, the connections between nerve cells, and slower brain rhythms.",
@@ -2059,6 +2787,12 @@
     ],
     "topics": [
       "Brain networks",
+      "Multiple sclerosis"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms",
+      "Cognitive decline",
       "Multiple sclerosis"
     ],
     "openalex": "W3202060796",
@@ -2080,6 +2814,16 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Source localisation",
+      "Machine learning",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W3200891322",
     "synced": true,
     "summary": "Researchers routinely used a brain-activity scanning method called magnetoencephalography on memory clinic patients and found that its measurements could help tell apart people with Alzheimer's dementia from those with subjective memory complaints.",
@@ -2099,6 +2843,11 @@
       "Brain stimulation",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain stimulation",
+      "Parkinson’s disease"
+    ],
     "openalex": "W3114249752",
     "synced": true,
     "summary": "Researchers found that apathy, a loss of motivation, increased in most Parkinson's patients after deep brain stimulation surgery, and this rise seemed linked to the stimulation itself rather than to reduced medication.",
@@ -2115,6 +2864,15 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Psychiatry & addiction",
+      "Cognition",
+      "Ageing"
     ],
     "openalex": "W3112170867",
     "synced": true,
@@ -2136,6 +2894,17 @@
       "Brain networks",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Multiple sclerosis",
+      "Cognition",
+      "Prognosis"
+    ],
     "openalex": "W3113260795",
     "synced": true,
     "summary": "Researchers measured brain activity patterns in 146 people with multiple sclerosis and found that how well brain regions communicate in a resting brain helped predict thinking decline five years later, beyond the visible brain damage.",
@@ -2154,6 +2923,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Functional connectivity",
+      "Cognitive decline",
+      "Delirium & consciousness"
+    ],
     "openalex": "W3081392018",
     "synced": true,
     "summary": "Researchers used brain-activity recordings on a patient with severe brain injury who regained speech and walking after taking a sleeping pill, and found that the recovery coincided with a return to normal communication patterns between brain regions, specifically in beta-frequency signals.",
@@ -2170,6 +2946,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Psychiatry & addiction"
     ],
     "openalex": "W3082765177",
     "synced": true,
@@ -2190,6 +2972,12 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Network topology",
+      "Brain rhythms",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W3047841826",
     "synced": true
   },
@@ -2205,6 +2993,14 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Prognosis"
     ],
     "openalex": "W3041993762",
     "synced": true,
@@ -2223,6 +3019,12 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Prognosis",
+      "Children"
     ],
     "openalex": "W3033909015",
     "synced": true,
@@ -2244,6 +3046,13 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W3030404085",
     "synced": true,
     "summary": "Researchers tested several brain-signal connectivity measures from EEG recordings in two large groups of people with Alzheimer's disease and with memory complaints only, finding that some measures, especially in the alpha and beta bands, gave consistent differences that were repeatable across both groups.",
@@ -2263,6 +3072,13 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Epilepsy"
+    ],
     "openalex": "W3024911455",
     "synced": true,
     "summary": "Researchers used brain-activity recordings to show that people with migraine, even between attacks, have a differently organized brain communication network than people without migraine, with some differences appearing mainly in those who have had the condition for a long time.",
@@ -2279,6 +3095,11 @@
     ],
     "topics": [
       "MEG",
+      "Epilepsy"
+    ],
+    "keywords": [
+      "MEG",
+      "EEG",
       "Epilepsy"
     ],
     "openalex": "W3036065272",
@@ -2300,6 +3121,15 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W3028680406",
     "synced": true,
     "summary": "Researchers used brain-wave recordings taken at rest to map how brain regions communicate in people with myotonic dystrophy type 1 and healthy people, finding altered communication patterns that were linked to weaker attention, movement, thinking and visual memory skills.",
@@ -2316,6 +3146,9 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Network topology"
     ],
     "openalex": "W3021674356",
     "synced": true,
@@ -2335,6 +3168,10 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Structural connectivity"
+    ],
     "openalex": "W3017557395",
     "synced": true,
     "summary": "This study showed that two competing mathematical ways of predicting brain activity networks from the brain's wiring map are linked, and that the eigenmode approach fits measured data at least as well as the alternative.",
@@ -2352,6 +3189,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Alzheimer’s disease",
+      "Epilepsy",
+      "Parkinson’s disease",
+      "ALS",
+      "Psychiatry & addiction"
+    ],
     "openalex": "W3020268474",
     "synced": true
   },
@@ -2367,6 +3211,12 @@
     "topics": [
       "Alzheimer’s disease",
       "Biomarkers"
+    ],
+    "keywords": [
+      "EEG",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W3011252852",
     "synced": true,
@@ -2385,6 +3235,16 @@
     "topics": [
       "EEG"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Delirium & consciousness",
+      "Ageing"
+    ],
     "openalex": "W3008934075",
     "synced": true,
     "summary": "Researchers checked brain wave recordings in older people who had not become confused, to see whether risk factors for delirium showed the same brain patterns seen during delirium; only poor daily functioning was linked to weaker brain connections.",
@@ -2401,6 +3261,13 @@
     ],
     "topics": [
       "Neural oscillations"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Resting state",
+      "Brain tumours",
+      "Prognosis"
     ],
     "openalex": "W2998874533",
     "synced": true,
@@ -2420,6 +3287,14 @@
       "MEG",
       "Epilepsy",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Epilepsy",
+      "Neurosurgery",
+      "Children"
     ],
     "openalex": "W3023471755",
     "synced": true,
@@ -2442,6 +3317,14 @@
       "Brain stimulation",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Brain stimulation",
+      "Resting state",
+      "Parkinson’s disease"
+    ],
     "openalex": "W3008045547",
     "synced": true,
     "summary": "Researchers used brain-activity scans of Parkinson's patients with implanted stimulators and found that switching the stimulation on was linked to better movement stiffness and slowness, through increased communication between brain regions, but not tremor.",
@@ -2462,6 +3345,13 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Prognosis"
+    ],
     "openalex": "W2989200605",
     "synced": true
   },
@@ -2476,6 +3366,10 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology"
     ],
     "openalex": "W2978669281",
     "synced": true,
@@ -2495,6 +3389,12 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W2974165126",
     "synced": true
   },
@@ -2510,6 +3410,15 @@
     "topics": [
       "Alzheimer’s disease",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
     ],
     "openalex": "W2946343356",
     "synced": true,
@@ -2529,6 +3438,12 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Computational modelling",
+      "Resting state"
+    ],
     "openalex": "W2958152515",
     "synced": true,
     "summary": "Researchers used computer simulations with known ground truths to test how well common brain connectivity measures, computed over fixed time windows, can detect real changes over time, and found they work only when changes are moderately slow.",
@@ -2547,6 +3462,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Children"
+    ],
     "openalex": "W2953406849",
     "synced": true
   },
@@ -2564,6 +3486,12 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Computational modelling",
+      "Resting state"
+    ],
     "openalex": "W2951848056",
     "synced": true
   },
@@ -2579,6 +3507,7 @@
     "topics": [
       "Other"
     ],
+    "keywords": [],
     "openalex": "W2948665175",
     "synced": true
   },
@@ -2593,6 +3522,14 @@
     ],
     "topics": [
       "EEG"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Ageing"
     ],
     "openalex": "W2946603155",
     "synced": true,
@@ -2609,6 +3546,9 @@
       "Cees J. Stam"
     ],
     "topics": [
+      "Epilepsy"
+    ],
+    "keywords": [
       "Epilepsy"
     ],
     "openalex": "W2949246791",
@@ -2630,6 +3570,14 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain tumours",
+      "Parkinson’s disease",
+      "Multiple sclerosis"
+    ],
     "openalex": "W3042843006",
     "synced": true
   },
@@ -2646,6 +3594,14 @@
     "topics": [
       "MEG",
       "Parkinson’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Cognitive decline",
+      "Parkinson’s disease",
+      "Prognosis"
     ],
     "openalex": "W2920980233",
     "synced": true,
@@ -2664,6 +3620,15 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Cognitive decline",
+      "Epilepsy",
+      "Brain tumours",
+      "Cognition"
     ],
     "openalex": "W2915663776",
     "synced": true,
@@ -2684,6 +3649,12 @@
       "EEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Brain rhythms",
+      "Epilepsy"
+    ],
     "openalex": "W2915489099",
     "synced": true
   },
@@ -2702,6 +3673,12 @@
       "Neural oscillations",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Resting state",
+      "Parkinson’s disease"
+    ],
     "openalex": "W2921332207",
     "synced": true,
     "summary": "Researchers used brain-wave recordings from the resting brain to compare Parkinson's patients with and without visual hallucinations, finding that those with only visual hallucinations showed slower brain activity, which was absent in patients with multiple types of hallucinations.",
@@ -2718,6 +3695,13 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Delirium & consciousness",
+      "Ageing"
     ],
     "openalex": "W2929359491",
     "synced": true,
@@ -2739,6 +3723,10 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Network topology"
+    ],
     "openalex": "W2969375669",
     "synced": true,
     "summary": "This opinion paper, written by Dutch brain network researchers, lists ten open questions that could move the study of brain connection patterns in brain and mind diseases forward, meant to spark discussion rather than review the field.",
@@ -2756,6 +3744,14 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Cognition"
+    ],
     "openalex": "W2904081748",
     "synced": true,
     "summary": "Researchers used brain-activity recordings from 16 people with early memory problems and 16 healthy people, finding altered brain network roles in the temporal poles, areas near the temples, mainly in a slow-wave frequency band linked to memory.",
@@ -2772,6 +3768,13 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Ageing"
     ],
     "openalex": "W2902480995",
     "synced": true,
@@ -2792,6 +3795,13 @@
       "MEG",
       "Biomarkers"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Multiple sclerosis"
+    ],
     "openalex": "W2901559245",
     "synced": true,
     "summary": "Researchers recorded brain activity at rest in people with multiple sclerosis and healthy people, and found that slower brain rhythms in certain brain regions were linked to poorer thinking abilities.",
@@ -2808,6 +3818,14 @@
     ],
     "topics": [
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
     ],
     "openalex": "W2895816045",
     "synced": true,
@@ -2828,6 +3846,14 @@
       "EEG",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Cognitive decline",
+      "Parkinson’s disease",
+      "Prognosis"
+    ],
     "openalex": "W2895561940",
     "synced": true,
     "summary": "This review of 36 studies found that brain-wave measurements showing a slowing of brain activity were linked to thinking problems in Parkinson disease and could help predict future cognitive decline.",
@@ -2845,6 +3871,16 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Brain tumours",
+      "Cognition",
+      "Neurosurgery"
     ],
     "openalex": "W2891717414",
     "synced": true,
@@ -2864,6 +3900,13 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state"
+    ],
     "openalex": "W2888986025",
     "synced": true,
     "summary": "Researchers recorded brain electrical activity at rest in adults with and without dyslexia and found that brain connection patterns differed mainly in the alpha frequency range, with dyslexic adults showing more interconnected brain regions.",
@@ -2882,6 +3925,12 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Source localisation"
+    ],
     "openalex": "W2952105217",
     "synced": true,
     "summary": "Researchers compared brain connectivity maps built from EEG recordings taken at the scalp with maps built from estimated brain-source signals, and found that scalp maps often distort how the network is organised.",
@@ -2898,6 +3947,12 @@
     ],
     "topics": [
       "Neural oscillations"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Brain tumours",
+      "Prognosis"
     ],
     "openalex": "W2887092549",
     "synced": true,
@@ -2918,6 +3973,15 @@
       "MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Machine learning",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W2885962237",
     "synced": true,
     "summary": "Researchers recorded brain magnetic activity in 94 people with hard-to-treat epilepsy and used computer learning to find the brain area causing seizures, but the method could not predict which patients would become seizure-free after surgery.",
@@ -2934,6 +3998,15 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "MEG",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Ageing"
     ],
     "openalex": "W2886692233",
     "synced": true,
@@ -2954,6 +4027,11 @@
       "EEG",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Children"
+    ],
     "openalex": "W2883941759",
     "synced": true,
     "summary": "Researchers examined brain-wave recordings from 131 newborns and found that how strongly brain regions synchronize decreases as babies grow older after birth, suggesting a possible way to track brain maturation.",
@@ -2970,6 +4048,9 @@
     ],
     "topics": [
       "Neural oscillations"
+    ],
+    "keywords": [
+      "Brain rhythms"
     ],
     "openalex": "W2881907413",
     "synced": true,
@@ -2990,6 +4071,12 @@
       "EEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Dementia"
+    ],
     "openalex": "W2810418980",
     "synced": true,
     "summary": "Researchers compared brain-wave recordings (EEG) of people with Lewy body dementia, with or without Alzheimer's changes, and people with Alzheimer's disease, finding that Lewy body dementia showed more pronounced abnormalities regardless of Alzheimer's co-pathology.",
@@ -3009,6 +4096,11 @@
       "Neuroimaging",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Structural connectivity",
+      "Multiple sclerosis"
+    ],
     "openalex": "W2808600652",
     "synced": true
   },
@@ -3026,6 +4118,9 @@
     "topics": [
       "MEG"
     ],
+    "keywords": [
+      "MEG"
+    ],
     "openalex": "W2806346165",
     "synced": true
   },
@@ -3040,6 +4135,10 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Cognition",
+      "Ageing"
     ],
     "openalex": "W2805348608",
     "synced": true,
@@ -3057,6 +4156,13 @@
     ],
     "topics": [
       "Neural oscillations"
+    ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Brain rhythms",
+      "Epilepsy",
+      "Neurosurgery"
     ],
     "openalex": "W3216247142",
     "synced": true,
@@ -3077,6 +4183,13 @@
       "EEG",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Cognitive decline",
+      "Parkinson’s disease"
+    ],
     "openalex": "W2806381868",
     "synced": true
   },
@@ -3094,6 +4207,10 @@
       "Epilepsy",
       "Neuroimaging"
     ],
+    "keywords": [
+      "MEG",
+      "Epilepsy"
+    ],
     "openalex": "W2804263292",
     "synced": true
   },
@@ -3110,6 +4227,13 @@
       "EEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Dementia"
+    ],
     "openalex": "W2792438475",
     "synced": true
   },
@@ -3125,6 +4249,13 @@
     "topics": [
       "MEG",
       "Epilepsy"
+    ],
+    "keywords": [
+      "MEG",
+      "Source localisation",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W2790125319",
     "synced": true,
@@ -3143,6 +4274,11 @@
     "topics": [
       "Alzheimer’s disease",
       "Excitation–inhibition"
+    ],
+    "keywords": [
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognition"
     ],
     "openalex": "W2793237966",
     "synced": true,
@@ -3163,6 +4299,12 @@
       "Computational modelling",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Structural connectivity",
+      "Computational modelling",
+      "Multiple sclerosis"
+    ],
     "openalex": "W2792510705",
     "synced": true,
     "summary": "Using a computer model of brain circuits, researchers found that damage to grey matter and to white matter in multiple sclerosis affects brain activity connections in different ways, which may explain conflicting earlier study results.",
@@ -3179,6 +4321,11 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Structural connectivity",
+      "Network topology",
+      "Ageing"
     ],
     "openalex": "W2790780660",
     "synced": true,
@@ -3200,6 +4347,15 @@
       "EEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Source localisation",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W2805042218",
     "synced": true,
     "summary": "Researchers compared brain activity measured non-invasively from outside the head with activity recorded by electrodes placed inside the brain in people with hard-to-treat epilepsy, and found they matched well, suggesting the outside measurements could help plan safer electrode placement.",
@@ -3218,6 +4374,10 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Network topology"
+    ],
     "openalex": "W2767714060",
     "synced": true
   },
@@ -3233,6 +4393,12 @@
     "topics": [
       "EEG"
     ],
+    "keywords": [
+      "EEG",
+      "Source localisation",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W2767428262",
     "synced": true
   },
@@ -3247,6 +4413,13 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Network topology",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Cognition",
+      "Prognosis"
     ],
     "openalex": "W2763638189",
     "synced": true
@@ -3264,6 +4437,13 @@
     "topics": [
       "MEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Source localisation",
+      "Resting state"
     ],
     "openalex": "W2763902125",
     "synced": true,
@@ -3283,6 +4463,14 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Source localisation",
+      "Cognition",
+      "Children"
+    ],
     "openalex": "W2759745873",
     "synced": true
   },
@@ -3300,6 +4488,13 @@
     "topics": [
       "Alzheimer’s disease",
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Computational modelling",
+      "Alzheimer’s disease",
+      "Excitation–inhibition"
     ],
     "openalex": "W2759472391",
     "synced": true,
@@ -3319,6 +4514,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline",
+      "Prognosis"
+    ],
     "openalex": "W2754180902",
     "synced": true
   },
@@ -3337,6 +4540,12 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W2745451165",
     "synced": true,
     "summary": "Researchers recorded brain activity at rest in 32 pairs of identical twins and found that a person's pattern of brain connections could be used to pick out their twin from a larger group about three-quarters of the time, suggesting genes strongly shape these patterns.",
@@ -3353,6 +4562,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms"
     ],
     "openalex": "W2742650929",
     "synced": true,
@@ -3373,6 +4588,12 @@
       "MEG",
       "Multiple sclerosis"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Multiple sclerosis"
+    ],
     "openalex": "W2739150733",
     "synced": true,
     "summary": "In 102 people with multiple sclerosis, researchers compared eye scans of the retina with brain wave recordings of the visual part of the brain, and found that links between them were stronger in those who had previously had optic nerve inflammation.",
@@ -3389,6 +4610,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms"
     ],
     "openalex": "W2628452836",
     "synced": true
@@ -3407,6 +4634,15 @@
       "EEG",
       "Biomarkers"
     ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Prognosis"
+    ],
     "openalex": "W2621288092",
     "synced": true
   },
@@ -3423,6 +4659,13 @@
     "topics": [
       "MEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W2618784334",
     "synced": true
@@ -3441,6 +4684,10 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms"
+    ],
     "openalex": "W2614379542",
     "synced": true
   },
@@ -3457,6 +4704,13 @@
     "topics": [
       "MEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Alzheimer’s disease"
     ],
     "openalex": "W2616690320",
     "synced": true,
@@ -3477,6 +4731,16 @@
       "Brain networks",
       "Parkinson’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Dementia",
+      "Cognitive decline",
+      "Parkinson’s disease",
+      "Cognition"
+    ],
     "openalex": "W2613366580",
     "synced": true
   },
@@ -3492,6 +4756,13 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Children"
     ],
     "openalex": "W2612332867",
     "synced": true,
@@ -3509,6 +4780,12 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Cognitive decline",
+      "Prognosis"
     ],
     "openalex": "W2598117906",
     "synced": true,
@@ -3528,6 +4805,16 @@
     "topics": [
       "MEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Source localisation",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W2608456900",
     "synced": true,
@@ -3550,6 +4837,15 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W2597055301",
     "synced": true,
     "summary": "Researchers used brain-wave recordings from 27 people with Alzheimer's disease and 26 healthy controls to combine brain networks across several frequency bands, finding that key hub regions, especially in the left hippocampus and back of the brain, were disrupted in patients.",
@@ -3566,6 +4862,9 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Dementia"
     ],
     "openalex": "W2592476491",
     "synced": true,
@@ -3584,6 +4883,14 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Delirium & consciousness",
+      "Neurosurgery"
+    ],
     "openalex": "W2592387577",
     "synced": true
   },
@@ -3598,6 +4905,10 @@
     ],
     "topics": [
       "Neural oscillations"
+    ],
+    "keywords": [
+      "Brain rhythms",
+      "Source localisation"
     ],
     "openalex": "W2590649927",
     "synced": true
@@ -3614,6 +4925,16 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "MEG",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Cognitive decline",
+      "Cognition",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W2586940689",
     "synced": true,
@@ -3633,6 +4954,13 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Structural connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Computational modelling"
+    ],
     "openalex": "W2583159834",
     "synced": true
   },
@@ -3649,6 +4977,14 @@
       "MEG",
       "Epilepsy",
       "Neural oscillations"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Source localisation",
+      "Epilepsy",
+      "Prognosis",
+      "Neurosurgery"
     ],
     "openalex": "W2663530779",
     "synced": true,
@@ -3670,6 +5006,15 @@
       "MEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Network topology",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
+    ],
     "openalex": "W2641279378",
     "synced": true,
     "summary": "Researchers recorded brain magnetic activity at rest in people with early-onset Alzheimer's disease and healthy controls, and found that signals sent from back regions of the brain to other areas were weaker in the patients.",
@@ -3687,6 +5032,15 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "ALS",
+      "Prognosis"
     ],
     "openalex": "W2950423309",
     "synced": true,
@@ -3706,6 +5060,12 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Resting state",
+      "Cognition"
+    ],
     "openalex": "W2567223657",
     "synced": true,
     "summary": "In about 230 healthy 41-44-year-olds, stiffer carotid arteries were linked to stronger brain signal connectivity in some frequency bands and, in men, to better thinking test scores, suggesting early brain network changes before vascular disease appears.",
@@ -3722,6 +5082,10 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity"
     ],
     "openalex": "W2558452187",
     "synced": true
@@ -3740,6 +5104,14 @@
       "MEG",
       "Epilepsy",
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Epilepsy",
+      "Neurosurgery"
     ],
     "openalex": "W2551722370",
     "synced": true,
@@ -3760,6 +5132,12 @@
       "MEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W2531841142",
     "synced": true,
     "summary": "Researchers tested whether brain scans measuring magnetic brain activity could detect effects of a special nutrient drink in people with mild Alzheimer's, but found no clear effects.",
@@ -3775,6 +5153,10 @@
       "Arjan Hillebrand"
     ],
     "topics": [
+      "Brain stimulation"
+    ],
+    "keywords": [
+      "Source localisation",
       "Brain stimulation"
     ],
     "openalex": "W2514924894",
@@ -3796,6 +5178,12 @@
       "MEG",
       "Brain networks"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state"
+    ],
     "openalex": "W2505822514",
     "synced": true
   },
@@ -3810,6 +5198,14 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Structural connectivity",
+      "Dementia",
+      "Cognitive decline",
+      "Cognition",
+      "Prognosis",
+      "Ageing"
     ],
     "openalex": "W2473143713",
     "synced": true,
@@ -3828,6 +5224,13 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state"
     ],
     "openalex": "W2468478141",
     "synced": true,
@@ -3848,6 +5251,11 @@
       "MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "Source localisation",
+      "Epilepsy"
+    ],
     "openalex": "W2396004277",
     "synced": true
   },
@@ -3864,6 +5272,14 @@
     "topics": [
       "MEG",
       "Alzheimer’s disease"
+    ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Source localisation",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Cognitive decline"
     ],
     "openalex": "W2404819667",
     "synced": true,
@@ -3884,6 +5300,13 @@
       "MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "Epilepsy",
+      "Brain tumours",
+      "Prognosis",
+      "Neurosurgery"
+    ],
     "openalex": "W2353433850",
     "synced": true
   },
@@ -3900,6 +5323,12 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state"
     ],
     "openalex": "W2345475267",
     "synced": true,
@@ -3918,6 +5347,12 @@
     "topics": [
       "Brain networks",
       "Computational modelling"
+    ],
+    "keywords": [
+      "Structural connectivity",
+      "Network topology",
+      "Computational modelling",
+      "Ageing"
     ],
     "openalex": "W2342757705",
     "synced": true
@@ -3938,6 +5373,15 @@
       "Brain networks",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Source localisation",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W2336718483",
     "synced": true
   },
@@ -3954,6 +5398,14 @@
       "EEG",
       "Epilepsy",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Epilepsy",
+      "Children"
     ],
     "openalex": "W2311968038",
     "synced": true
@@ -3974,6 +5426,15 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
+    ],
     "openalex": "W2308307880",
     "synced": true
   },
@@ -3991,6 +5452,11 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state"
+    ],
     "openalex": "W2311303842",
     "synced": true,
     "summary": "Using magnetoencephalography, researchers found that information flows in the resting brain change direction with brain-wave speed: higher-frequency waves carry signals from the back of the brain toward the front, while slower theta waves flow the other way.",
@@ -4006,6 +5472,9 @@
       "Alida A. Gouw"
     ],
     "topics": [
+      "Alzheimer’s disease"
+    ],
+    "keywords": [
       "Alzheimer’s disease"
     ],
     "openalex": "W2309442902",
@@ -4028,6 +5497,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease",
+      "Dementia"
+    ],
     "openalex": "W2282730683",
     "synced": true
   },
@@ -4042,6 +5519,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Ageing"
     ],
     "openalex": "W2371711577",
     "synced": true,
@@ -4059,6 +5542,12 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Structural connectivity",
+      "Resting state"
     ],
     "openalex": "W2257375677",
     "synced": true,
@@ -4079,6 +5568,12 @@
       "MEG",
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "MEG",
+      "Functional connectivity",
+      "Alzheimer’s disease",
+      "Cognition"
+    ],
     "openalex": "W2486718326",
     "synced": true
   },
@@ -4095,6 +5590,13 @@
       "Epilepsy",
       "Brain networks",
       "Neural oscillations"
+    ],
+    "keywords": [
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Epilepsy",
+      "Neurosurgery"
     ],
     "openalex": "W2547334805",
     "synced": true,
@@ -4113,6 +5615,11 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Brain rhythms",
+      "Resting state",
+      "Prognosis"
+    ],
     "openalex": "W2292853453",
     "synced": true,
     "summary": "Researchers built a mathematical model that uses brain activity recorded with magnetic signals to predict the brain's resting-state networks seen in blood-flow scans, and found that including complex and cross-frequency interactions made these predictions noticeably more accurate.",
@@ -4130,6 +5637,14 @@
     "topics": [
       "Alzheimer’s disease"
     ],
+    "keywords": [
+      "EEG",
+      "Brain rhythms",
+      "Blood & CSF biomarkers",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognition"
+    ],
     "openalex": "W2513920758",
     "synced": true,
     "summary": "Researchers built a computer model combining brain-wave recordings with other test results, and it told apart two types of dementia, Lewy body dementia and Alzheimer's disease, correctly about 87% of the time, with brain-wave measures being most helpful.",
@@ -4146,6 +5661,10 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Structural connectivity",
+      "Psychiatry & addiction"
     ],
     "openalex": "W2216897486",
     "synced": true,
@@ -4166,6 +5685,13 @@
       "MEG",
       "Epilepsy"
     ],
+    "keywords": [
+      "MEG",
+      "Brain stimulation",
+      "Epilepsy",
+      "Brain tumours",
+      "Neurosurgery"
+    ],
     "openalex": "W2127641670",
     "synced": true,
     "summary": "Researchers used a brain-scanning method on 325 patients with epilepsy, stroke, brain injury or tumors to map hand and foot movement and sensation areas, finding foot areas were harder to locate and sometimes showed activity on the wrong side of the brain.",
@@ -4185,6 +5711,14 @@
       "Alzheimer’s disease",
       "Brain networks"
     ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Resting state",
+      "Alzheimer’s disease"
+    ],
     "openalex": "W1914540552",
     "synced": true,
     "summary": "Researchers used routine brain-wave recordings from people with Alzheimer's disease and healthy older adults to show that brain connections weaken, and key hub areas shift forward, as the disease worsens.",
@@ -4201,6 +5735,9 @@
     ],
     "topics": [
       "Brain networks"
+    ],
+    "keywords": [
+      "Functional connectivity"
     ],
     "openalex": "W1812981270",
     "synced": true,
@@ -4219,6 +5756,15 @@
     "topics": [
       "EEG",
       "Brain networks"
+    ],
+    "keywords": [
+      "EEG",
+      "Functional connectivity",
+      "Network topology",
+      "Brain rhythms",
+      "Alzheimer’s disease",
+      "Dementia",
+      "Cognitive decline"
     ],
     "openalex": "W1949464660",
     "synced": true,
@@ -4239,6 +5785,13 @@
       "Epilepsy",
       "Neural oscillations"
     ],
+    "keywords": [
+      "MEG",
+      "Brain rhythms",
+      "Source localisation",
+      "Epilepsy",
+      "Neurosurgery"
+    ],
     "openalex": "W1493773489",
     "synced": true
   },
@@ -4255,6 +5808,11 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Functional connectivity",
+      "Structural connectivity",
+      "Ageing"
+    ],
     "openalex": "W2061972221",
     "synced": true
   },
@@ -4270,6 +5828,9 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Network topology"
     ],
     "openalex": "W1979312837",
     "synced": true,
@@ -4288,6 +5849,11 @@
     "topics": [
       "Brain networks"
     ],
+    "keywords": [
+      "Structural connectivity",
+      "Network topology",
+      "Ageing"
+    ],
     "openalex": "W1972428529",
     "synced": true
   },
@@ -4302,6 +5868,9 @@
     ],
     "topics": [
       "Other"
+    ],
+    "keywords": [
+      "Blood & CSF biomarkers"
     ],
     "openalex": "W2410651242",
     "synced": true,
