@@ -1,7 +1,7 @@
 /* Collaboration network for the Dynamic Brain Lab site.
    Draws who publishes with whom inside the lab, built from publications.json (the same catalogue
    as the Publications section) and the member list in pure-members.json.
-   - Each circle is a researcher; its size grows with their number of papers.
+   - Each circle is a researcher with at least one paper in the chosen period; its size grows with their number of papers.
    - Each line is a pair who co-authored papers; thicker = more shared papers.
    - Click (or Enter on) a circle to list that person's shared papers, grouped by collaborator.
    - Click a line to list the papers of that pair. Circles can be dragged.
@@ -126,7 +126,7 @@
       }
     }
     const old = new Map(nodes.map(n => [n.name, n]));
-    nodes = [...byName.values()];
+    nodes = [...byName.values()].filter(n => n.papers.length); // only people with papers in this period
     nodes.forEach((n, i) => {
       n.r = 15 + 3.2 * Math.sqrt(n.papers.length);
       const o = old.get(n.name);

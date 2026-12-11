@@ -20,7 +20,18 @@
    Amsterdam affiliation; this works well for distinctive names, but check the result.
    To see which OpenAlex profiles the script would pick, run locally:
    `pip install requests && OPENALEX_API_KEY=... python sync_openalex.py --lookup`
-3. Run the workflow once by hand and check the counts it prints per member in the Actions log.
+3. **Summaries (optional key).** Every paper gets a one-sentence summary from its abstract, stored in
+   `summaries.json`. Without extra setup this is the conclusion sentence of the abstract. For a real
+   plain-language summary in English and Dutch, add a secret `ANTHROPIC_API_KEY` (from console.anthropic.com);
+   each paper is summarised only once, so this costs very little. To correct a summary, edit it in
+   `summaries.json` and set its `"by"` to `"manual"`; the script will then leave it alone.
+4. Run the workflow once by hand and check the counts it prints per member in the Actions log.
+
+## Conference abstracts
+OpenAlex also lists conference abstracts. The script leaves them out automatically (supplement issues,
+abstract page numbers such as S20 or e86, poster codes such as "P3‐023:" in the title, titles in capitals,
+repository copies). Fine-tune in `publications-exclude.json`: a DOI, OpenAlex id or title under `remove`
+leaves a work out; under `keep` it brings back something removed by mistake.
 
 ## Settings in openalex-members.json
 - `since`: first year to include (default 2015).

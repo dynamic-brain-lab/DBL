@@ -50,21 +50,6 @@
     "synced": true
   },
   {
-    "title": "Structural network embedding governs tumoral and distant pathological brain activity in glioblastoma",
-    "year": 2026,
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.1093/neuonc/noag189.159",
-    "source": "Zimmermann MLM, van Lingen MR, Koderman E, Breedt LC, Maas D, Verburg N, …, Douw L · Neuro-Oncology 28(Supplement_4):noag189.159",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W7225992693",
-    "synced": true
-  },
-  {
     "title": "Optically-pumped magnetometer-MEG (OPM-MEG) can detect and map epileptiform activity in diagnostic and presurgical paediatric cohorts",
     "year": 2026,
     "date": "2026-10-24",
@@ -111,77 +96,6 @@
       "Other"
     ],
     "openalex": "W7213613211",
-    "synced": true
-  },
-  {
-    "title": "Electric field modeling reveals inter-target and inter-individual variability in induced rTMS dose in OCD",
-    "year": 2026,
-    "date": "2026-09-04",
-    "url": "https://doi.org/10.1016/j.clinph.2026.2112017",
-    "source": "Woerdman HJ, Fitzsimmons S, de Haan W, van der Werf YD, van den Heuvel OA · Clinical Neurophysiology 191:2112017",
-    "members": [
-      "Hidde Woerdman",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "TMS",
-      "Computational modelling",
-      "Electric-field modelling"
-    ],
-    "openalex": "W7207724112",
-    "synced": true
-  },
-  {
-    "title": "Is sham TMS truly inert? Quantifying residual magnetic fields and sensory thresholds",
-    "year": 2026,
-    "date": "2026-09-04",
-    "url": "https://doi.org/10.1016/j.clinph.2026.2112018",
-    "source": "Woerdman HJ, Steenkamp S, van der Werf YD, de Haan W · Clinical Neurophysiology 191:2112018",
-    "members": [
-      "Hidde Woerdman",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "TMS"
-    ],
-    "openalex": "W7207795029",
-    "synced": true
-  },
-  {
-    "title": "State-dependent effects of non-invasive photic stimulation on phase- and amplitude-based information flow in brain networks",
-    "year": 2026,
-    "date": "2026-09-04",
-    "url": "https://doi.org/10.1016/j.clinph.2026.2112025",
-    "source": "Koomen AP, Stam CJ, Pijnenburg YAL, de Haan W · Clinical Neurophysiology 191:2112025",
-    "members": [
-      "Annel Koomen",
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Brain networks",
-      "Brain stimulation"
-    ],
-    "openalex": "W7207729415",
-    "synced": true
-  },
-  {
-    "title": "The risk of underdosing TMS in Alzheimer’s disease: insights from E-field modeling of cortical atrophy",
-    "year": 2026,
-    "date": "2026-09-04",
-    "url": "https://doi.org/10.1016/j.clinph.2026.2112016",
-    "source": "Woerdman HJ, van der Krogt N, de Haan W · Clinical Neurophysiology 191:2112016",
-    "members": [
-      "Hidde Woerdman",
-      "Nadia van der Krogt",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "TMS",
-      "Alzheimer’s disease",
-      "Computational modelling"
-    ],
-    "openalex": "W7207747749",
     "synced": true
   },
   {
@@ -255,96 +169,6 @@
     "synced": true
   },
   {
-    "title": "Electroconvulsive Therapy Reorganizes Neural Network Hub Dominance in Depression – a Minimum Spanning Tree Analysis Using High-Density EEG Data",
-    "year": 2026,
-    "date": "2026-04-25",
-    "url": "https://doi.org/10.1016/j.biopsych.2026.03.383",
-    "source": "Ulrich S, Hillebrand A, Deuring G, Schneider E, Ridder MD, Stam CJ, Brühl AB · Biological Psychiatry 99(10):S163",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Brain networks"
-    ],
-    "openalex": "W7155647076",
-    "synced": true
-  },
-  {
-    "title": "PO 132 Does rest matter? Reliability and state-dependency of EEG connectivity, complexity, and network characteristics",
-    "year": 2026,
-    "date": "2026-03-13",
-    "url": "https://doi.org/10.1016/j.clinph.2025.2111145",
-    "source": "Lodema DY, Dominicus L, Zandstra MG, Oranje B, Otte WM, Hermans J, …, van Dellen E · Clinical Neurophysiology 185:2111145",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "EEG",
-      "Brain networks"
-    ],
-    "openalex": "W7135173628",
-    "synced": true
-  },
-  {
-    "title": "PO 248 Repetitive transcranial magnetic stimulation to slow down cognitive decline in Alzheimer’s disease",
-    "year": 2026,
-    "date": "2026-03-13",
-    "url": "https://doi.org/10.1016/j.clinph.2025.2111260",
-    "source": "Woerdman HJ, van den Heuvel OA, van der Werf YD, Stam CJ, de Haan W · Clinical Neurophysiology 185:2111260",
-    "members": [
-      "Hidde Woerdman",
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "TMS",
-      "Alzheimer’s disease",
-      "Brain stimulation"
-    ],
-    "openalex": "W7135207420",
-    "synced": true
-  },
-  {
-    "title": "PO 311 Clinical validation of virtual brain model-guided transcranial direct current stimulation in Alzheimer’s disease: the ExMachina study",
-    "year": 2026,
-    "date": "2026-03-13",
-    "url": "https://doi.org/10.1016/j.clinph.2025.2111320",
-    "source": "de Haan W · Clinical Neurophysiology 185:2111320",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "tDCS",
-      "Brain stimulation"
-    ],
-    "openalex": "W7135199799",
-    "synced": true
-  },
-  {
-    "title": "PO 97 Epileptiform activity across the Alzheimer’s disease continuum: findings from routine magnetoencephalography",
-    "year": 2026,
-    "date": "2026-03-13",
-    "url": "https://doi.org/10.1016/j.clinph.2025.2111110",
-    "source": "van Nifterick AM, Hillebrand A, de Haan W, Stam CJ, Pijnenburg YAL, Gouw AA · Clinical Neurophysiology 185:2111110",
-    "members": [
-      "Anne M. van Nifterick",
-      "Arjan Hillebrand",
-      "Willem de Haan",
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG",
-      "Alzheimer’s disease",
-      "Epilepsy"
-    ],
-    "openalex": "W7135226522",
-    "synced": true
-  },
-  {
     "title": "CSF Proteomic Profiles Associated With White Matter Integrity in Cognitively Normal Older Adults With and Without Amyloid Pathology",
     "year": 2026,
     "date": "2026-03-02",
@@ -413,37 +237,6 @@
     "synced": true
   },
   {
-    "title": "Network topological alterations tied to plasma pathology markers in unimpaired individuals",
-    "year": 2025,
-    "date": "2025-12-01",
-    "url": "https://doi.org/10.1002/alz70856_096512",
-    "source": "García‐Colomo A, López‐Sanz D, Carrasco-Gómez M, Stam CJ, Hillebrand A, Maestú F · Alzheimer s & Dementia 21(S2):e096512",
-    "members": [
-      "Cees J. Stam",
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W7117139384",
-    "synced": true
-  },
-  {
-    "title": "Proteins involved in amyloid metabolism and synaptic integrity are associated with neurophysiological changes in cognitively normal elderly individuals: an MEG study",
-    "year": 2025,
-    "date": "2025-12-01",
-    "url": "https://doi.org/10.1002/alz70856_104945",
-    "source": "Lageman SB · Alzheimer s & Dementia 21(S2):e104945",
-    "members": [
-      "Senne Lageman"
-    ],
-    "topics": [
-      "MEG"
-    ],
-    "openalex": "W7118961489",
-    "synced": true
-  },
-  {
     "title": "Reliability and state-dependency of EEG connectivity, complexity and network characteristics",
     "year": 2025,
     "date": "2025-11-04",
@@ -507,21 +300,6 @@
       "Brain networks"
     ],
     "openalex": "W4408214932",
-    "synced": true
-  },
-  {
-    "title": "Novel Non-Invasive Neuromodulation Interventions in Alzheimer’s Disease",
-    "year": 2025,
-    "date": "2025-07-15",
-    "url": "https://doi.org/10.1016/j.jagp.2025.04.195",
-    "source": "Van Den Bossche CM, Van Den Bossche SM, Lapid SM, De Haan SW · American Journal of Geriatric Psychiatry 33(10):S126",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W4412432859",
     "synced": true
   },
   {
@@ -701,57 +479,6 @@
     "synced": true
   },
   {
-    "title": "Combination of CSF synaptic biomarkers and qEEG leads to a better prediction of disease progression in Alzheimer’s disease",
-    "year": 2024,
-    "date": "2024-12-01",
-    "url": "https://doi.org/10.1002/alz.088895",
-    "source": "Kandiah V, Gouw AA, Nilsson J, Teunissen CE, Twisk JWR, Blennow K, …, Duits FH · Alzheimer s & Dementia 20(S2):e088895",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Biomarkers"
-    ],
-    "openalex": "W4406201421",
-    "synced": true
-  },
-  {
-    "title": "Modulating dynamic brain networks and episodic memory in amnestic mild cognitive impairment using 40 Hz precuneus transcranial alternating current stimulation",
-    "year": 2024,
-    "date": "2024-12-01",
-    "url": "https://doi.org/10.1002/alz.092338",
-    "source": "Koomen AP, Stam CJ, Pijnenburg YAL, de Haan W · Alzheimer s & Dementia 20(S3):e092338",
-    "members": [
-      "Annel Koomen",
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "tACS",
-      "Brain networks",
-      "Brain stimulation"
-    ],
-    "openalex": "W4406030143",
-    "synced": true
-  },
-  {
-    "title": "Unravelling excitation/inhibition imbalance in early and familial Alzheimer's Disease",
-    "year": 2024,
-    "date": "2024-12-01",
-    "url": "https://doi.org/10.1002/alz.084939",
-    "source": "van Nifterick AM · Alzheimer s & Dementia 20(S2):e084939",
-    "members": [
-      "Anne M. van Nifterick"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Excitation–inhibition"
-    ],
-    "openalex": "W4406201185",
-    "synced": true
-  },
-  {
     "title": "DELirium treatment with Transcranial Electrical Stimulation (DELTES): study protocol for a multicentre, randomised, double-blind, sham-controlled trial",
     "year": 2024,
     "date": "2024-11-01",
@@ -815,21 +542,6 @@
       "MEG"
     ],
     "openalex": "W4402157769",
-    "synced": true
-  },
-  {
-    "title": "Population receptive field models capture event-related MEG responses",
-    "year": 2024,
-    "date": "2024-09-15",
-    "url": "https://doi.org/10.1167/jov.24.10.647",
-    "source": "Eickhoff K, Hillebrand A, de Jong MC, Dumoulin SO · Journal of Vision 24(10):647",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG"
-    ],
-    "openalex": "W4402904507",
     "synced": true
   },
   {
@@ -1059,110 +771,6 @@
     "synced": true
   },
   {
-    "title": "Clinical appications of EEG/MEG in AD: diagnosis, prognosis and treatment monitoring",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.073238",
-    "source": "Gouw AA · Alzheimer s & Dementia 19(S12):e073238",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG",
-      "EEG"
-    ],
-    "openalex": "W4390199305",
-    "synced": true
-  },
-  {
-    "title": "Full complement activation is associated with capillary cerebral amyloid angiopathy in Alzheimer’s disease.",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.076151",
-    "source": "Hondius D, Veerhuis R, Li KW, van Nifterick AM, Kuiperij HB, Verbeek MM, …, Hoozemans JJM · Alzheimer s & Dementia 19(S12):e076151",
-    "members": [
-      "Anne M. van Nifterick"
-    ],
-    "topics": [
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W4390198848",
-    "synced": true
-  },
-  {
-    "title": "Hub vulnerability and short path length to entorhinal cortex are associated with tau binding in Alzheimer’s disease: a combined MEG/PET study",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.079756",
-    "source": "Schoonhoven DN, Millán AP, Coomans EM, Yaqub MM, van Nifterick AM, Visser D, …, Gouw AA · Alzheimer s & Dementia 19(S14):e079756",
-    "members": [
-      "Anne M. van Nifterick",
-      "Willem de Haan",
-      "Cees J. Stam",
-      "Arjan Hillebrand",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG",
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W4390199428",
-    "synced": true
-  },
-  {
-    "title": "Longitudinal resting‐state EEG along the Alzheimer’s disease continuum: Sample size considerations for clinical trials.",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.076169",
-    "source": "Scheijbeler EP, de Haan W, Stam CJ, Gouw AA · Alzheimer s & Dementia 19(S21):e076169",
-    "members": [
-      "Elliz P. Scheijbeler",
-      "Willem de Haan",
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W4390201408",
-    "synced": true
-  },
-  {
-    "title": "Virtual brain model‐guided optimization of transcranial direct current stimulation in Alzheimer’s disease",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.074151",
-    "source": "Luppi JJ, Stam CJ, Scheltens P, de Haan W · Alzheimer s & Dementia 19(S21):e074151",
-    "members": [
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "tDCS",
-      "Brain stimulation"
-    ],
-    "openalex": "W4390193003",
-    "synced": true
-  },
-  {
-    "title": "Virtual brain network modeling in AD: from pathophysiology towards treatment",
-    "year": 2023,
-    "date": "2023-12-01",
-    "url": "https://doi.org/10.1002/alz.073242",
-    "source": "de Haan W · Alzheimer s & Dementia 19(S12):e073242",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Brain networks",
-      "Computational modelling"
-    ],
-    "openalex": "W4390199764",
-    "synced": true
-  },
-  {
     "title": "Longitudinal resting-state EEG in amyloid-positive patients along the Alzheimer’s disease continuum: considerations for clinical trials",
     "year": 2023,
     "date": "2023-10-19",
@@ -1262,21 +870,6 @@
       "Other"
     ],
     "openalex": "W4386047906",
-    "synced": true
-  },
-  {
-    "title": "Population receptive field properties change dynamically within milliseconds",
-    "year": 2023,
-    "date": "2023-08-01",
-    "url": "https://doi.org/10.1167/jov.23.9.5088",
-    "source": "Eickhoff K, Hillebrand A, de Jong MC, Dumoulin SO · Journal of Vision 23(9):5088",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W4386242504",
     "synced": true
   },
   {
@@ -1404,21 +997,6 @@
     "synced": true
   },
   {
-    "title": "Associations Between Resting-State EEG, Psychiatric Diagnoses and Their Polygenic Liabilities",
-    "year": 2023,
-    "date": "2023-04-10",
-    "url": "https://doi.org/10.1016/j.biopsych.2023.02.416",
-    "source": "Zandstra MG, Meijs H, Bosma B, Lin BD, De Wilde B, Van Hecke J, …, Luykx JJ · Biological Psychiatry 93(9):S165",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG"
-    ],
-    "openalex": "W4362734250",
-    "synced": true
-  },
-  {
     "title": "Neurophysiological MEG markers of cognitive impairment and performance validity in multiple sclerosis",
     "year": 2023,
     "date": "2023-03-25",
@@ -1533,74 +1111,6 @@
     "synced": true
   },
   {
-    "title": "Tau protein spreads through functionally connected neurons in Alzheimer’s disease",
-    "year": 2022,
-    "date": "2022-12-01",
-    "url": "https://doi.org/10.1002/alz.066494",
-    "source": "Schoonhoven DN, Coomans EM, Millán AP, van Nifterick AM, Visser D, Ossenkoppele R, …, Gouw AA · Alzheimer s & Dementia 18(S6):e066494",
-    "members": [
-      "Anne M. van Nifterick",
-      "Arjan Hillebrand",
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W4312087812",
-    "synced": true
-  },
-  {
-    "title": "Translating network activity in an Alzheimer mouse model to human Alzheimer's disease mutation carriers",
-    "year": 2022,
-    "date": "2022-12-01",
-    "url": "https://doi.org/10.1002/alz.066475",
-    "source": "van Nifterick AM, van Heusden FC, Stam CJ, Scheltens P, van Kesteren RE, Gouw AA · Alzheimer s & Dementia 18(S6):e066475",
-    "members": [
-      "Anne M. van Nifterick",
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W4312087099",
-    "synced": true
-  },
-  {
-    "title": "THE COMPLEX RELATIONSHIP BETWEEN NEURONAL ACTIVITY AND FUNCTIONAL NETWORK PROPERTIES IN GLIOMA PATIENTS",
-    "year": 2022,
-    "date": "2022-11-01",
-    "url": "https://doi.org/10.1093/neuonc/noac209.091",
-    "source": "Zimmermann MLM, Breedt LC, Centeno EGZ, Kulik SD, Santos FAN, Stam CJ, …, Douw L · Neuro-Oncology 24(Supplement_7):vii23–vii24",
-    "members": [
-      "Cees J. Stam",
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4309017264",
-    "synced": true
-  },
-  {
-    "title": "THE CROSS-SECTIONAL AND LONGITUDINAL ASSOCIATION BETWEEN EXECUTIVE FUNCTIONING AND MULTILAYER CENTRALITY OF THE FRONTOPARIETAL NETWORK IN GLIOMA PATIENTS",
-    "year": 2022,
-    "date": "2022-11-01",
-    "url": "https://doi.org/10.1093/neuonc/noac209.770",
-    "source": "van Lingen MR, Breedt LC, Geurts JJG, Hillebrand A, Kouwenhoven MCM, Kulik SD, …, Douw L · Neuro-Oncology 24(Supplement_7):vii200–vii201",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4309015230",
-    "synced": true
-  },
-  {
     "title": "Differences in Olivo-Cerebellar Circuit and Cerebellar Network Connectivity in Essential Tremor: a Resting State fMRI Study",
     "year": 2022,
     "date": "2022-10-10",
@@ -1629,55 +1139,6 @@
       "Other"
     ],
     "openalex": "W4296703279",
-    "synced": true
-  },
-  {
-    "title": "A systematic model-based approach to parameter selection for a transcranial direct current stimulation intervention in Alzheimer’s disease",
-    "year": 2022,
-    "date": "2022-09-01",
-    "url": "https://doi.org/10.1016/j.clinph.2022.07.052",
-    "source": "Luppi JJ, de Haan W · Clinical Neurophysiology 141:S20",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "tDCS",
-      "Brain stimulation"
-    ],
-    "openalex": "W4294132462",
-    "synced": true
-  },
-  {
-    "title": "P01.10.B The relation between executive functioning and MEG multilayer network centrality in glioma patients",
-    "year": 2022,
-    "date": "2022-09-01",
-    "url": "https://doi.org/10.1093/neuonc/noac174.082",
-    "source": "van Lingen MR, Breedt LC, Hillebrand A, Klein M, Kouwenhoven MCM, Reijneveld JC, …, Douw L · Neuro-Oncology 24(Supplement_2):ii25–ii26",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks"
-    ],
-    "openalex": "W4294684378",
-    "synced": true
-  },
-  {
-    "title": "PL01.4.A The relationship between neuronal activity and functional network properties in glioma patients",
-    "year": 2022,
-    "date": "2022-09-01",
-    "url": "https://doi.org/10.1093/neuonc/noac174.001",
-    "source": "Zimmermann MLM, Breedt LC, Centeno EGZ, Kulik SD, Santos FAN, Stam CJ, …, Douw L · Neuro-Oncology 24(Supplement_2):ii1",
-    "members": [
-      "Cees J. Stam",
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4294685689",
     "synced": true
   },
   {
@@ -1745,23 +1206,6 @@
       "Brain networks"
     ],
     "openalex": "W4282837871",
-    "synced": true
-  },
-  {
-    "title": "EEG alpha band functional connectivity and network structure mark hub overload in Mild Cognitive Impairment during memory maintenance",
-    "year": 2022,
-    "date": "2022-06-01",
-    "url": "https://doi.org/10.1192/j.eurpsy.2022.845",
-    "source": "Fodor Z, Horváth A, Hidasi Z, Gouw AA, Stam CJ, Csukly G · European Psychiatry 65(S1):S332",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Brain networks"
-    ],
-    "openalex": "W4294189617",
     "synced": true
   },
   {
@@ -1897,24 +1341,6 @@
     "synced": true
   },
   {
-    "title": "Fusion of EEG and MEG for the localization of high frequency oscillations in focal epilepsy",
-    "year": 2022,
-    "date": "2022-02-14",
-    "url": "https://doi.org/10.1016/j.clinph.2021.11.023",
-    "source": "Knipscheer B, van Klink NEC, Huiskamp GJM, Hillebrand A, Zijlmans M · Clinical Neurophysiology 135:e6",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG",
-      "EEG",
-      "Epilepsy",
-      "Neural oscillations"
-    ],
-    "openalex": "W4212890797",
-    "synced": true
-  },
-  {
     "title": "Schizophrenia induces abnormal frequency-dependent patterns of dynamic brain network reconfiguration during an auditory oddball task",
     "year": 2022,
     "date": "2022-02-01",
@@ -1958,26 +1384,6 @@
       "EEG"
     ],
     "openalex": "W4200382783",
-    "synced": true
-  },
-  {
-    "title": "EEG slowing in predementia Alzheimer's disease is compatible with neuronal hyperactivity: A multiscale computational modeling study",
-    "year": 2021,
-    "date": "2021-12-01",
-    "url": "https://research.vumc.nl/en/publications/8f33d147-9a5f-468c-97ec-4503f7933c41",
-    "source": "van Nifterick AM, Gouw AA, de Haan W, Stam CJ, Scheltens P · Amsterdam UMC (VU Amsterdam) - Institutional Repository",
-    "members": [
-      "Anne M. van Nifterick",
-      "Alida A. Gouw",
-      "Willem de Haan",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Computational modelling"
-    ],
-    "openalex": "W4210660737",
     "synced": true
   },
   {
@@ -2228,21 +1634,6 @@
     "synced": true
   },
   {
-    "title": "Comparison of Patterns in Resting-State Brain Activity and Functional Connectivity between Amyotrophic Lateral Sclerosis and Behavioral Variant Frontotemporal Dementia (2244)",
-    "year": 2021,
-    "date": "2021-04-13",
-    "url": "https://doi.org/10.1212/wnl.96.15_supplement.2244",
-    "source": "Govaarts R, Beeldman E, Fraschini M, de Visser M, Raaphorst J, Hillebrand A · Neurology 96(15_supplement):2244",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4389449375",
-    "synced": true
-  },
-  {
     "title": "The predictive value of normal EEGs in dementia due to Alzheimer’s disease",
     "year": 2021,
     "date": "2021-04-09",
@@ -2433,135 +1824,6 @@
       "Other"
     ],
     "openalex": "W3111731063",
-    "synced": true
-  },
-  {
-    "title": "A loss of neuronal inhibition best explains EEG abnormalities in preclinical Alzheimer’s disease: A multiscale computational modeling study",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.043262",
-    "source": "van Nifterick AM, Gouw AA, Scheltens P, Stam CJ, de Haan W · Alzheimer s & Dementia 16(S2):e043262",
-    "members": [
-      "Anne M. van Nifterick",
-      "Alida A. Gouw",
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Computational modelling",
-      "Excitation–inhibition"
-    ],
-    "openalex": "W3112878406",
-    "synced": true
-  },
-  {
-    "title": "Increased 18F‐flortaucipir load correlates with changes in MEG functional connectivity and network topology, as well as oscillatory slowing: Neuroimaging / Multi‐modal comparisons",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.045911",
-    "source": "Schoonhoven DN, Coomans EM, van Nifterick AM, Ossenkoppele R, Scheltens P, Stam CJ, …, Gouw AA · Alzheimer s & Dementia 16(S4):e045911",
-    "members": [
-      "Anne M. van Nifterick",
-      "Cees J. Stam",
-      "Arjan Hillebrand",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks",
-      "Neural oscillations",
-      "Neuroimaging"
-    ],
-    "openalex": "W3111132139",
-    "synced": true
-  },
-  {
-    "title": "MEG detects abnormal hippocampal activity in amyloid‐positive MCI: Biomarkers (non‐neuroimaging) / Novel biomarkers",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.040796",
-    "source": "Luppi JJ, Schoonhoven DN, van Nifterick AM, Hillebrand A, Gouw AA, Scheltens P, Stam CJ, de Haan W · Alzheimer s & Dementia 16(S4):e040796",
-    "members": [
-      "Anne M. van Nifterick",
-      "Arjan Hillebrand",
-      "Alida A. Gouw",
-      "Cees J. Stam",
-      "Willem de Haan"
-    ],
-    "topics": [
-      "MEG",
-      "Biomarkers",
-      "Neuroimaging"
-    ],
-    "openalex": "W3111310056",
-    "synced": true
-  },
-  {
-    "title": "Neuronal network hyperactivity in computational models of AD: A multiscale perspective on abnormal neuronal activity in early AD",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.040407",
-    "source": "de Haan W, van Nifterick AM, Gouw AA, Stam CJ, Scheltens P · Alzheimer s & Dementia 16(S2):e040407",
-    "members": [
-      "Willem de Haan",
-      "Anne M. van Nifterick",
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W3112472629",
-    "synced": true
-  },
-  {
-    "title": "Pronounced regional spectral, connectivity and network changes reflect visual deficits in posterior cortical atrophy: An EEG study on PCA",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.042561",
-    "source": "Briels CT, Eertink JJ, Stam CJ, van der Flier WM, Scheltens P, Gouw AA · Alzheimer s & Dementia 16(S5):e042561",
-    "members": [
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "EEG",
-      "Brain networks"
-    ],
-    "openalex": "W3110959794",
-    "synced": true
-  },
-  {
-    "title": "Regional tau pathology is associated with loss of synapses and reduced synaptic activity: A combined [18F]flortaucipir, [11C]UCB‐J and magnetoencephalography study",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.045806",
-    "source": "Coomans EM, Schoonhoven DN, Tuncel H, Verfaillie SCJ, Wolters EE, Boellaard R, …, van Berckel BNM · Alzheimer s & Dementia 16(S5):e045806",
-    "members": [
-      "Arjan Hillebrand",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG"
-    ],
-    "openalex": "W3111457600",
-    "synced": true
-  },
-  {
-    "title": "Relationship between clinical symptomatology and disease burden in dementia with Lewy bodies: An overview of the DEvELOP baseline results",
-    "year": 2020,
-    "date": "2020-12-01",
-    "url": "https://doi.org/10.1002/alz.039306",
-    "source": "Van Beek MHCT, van Steenoven I, van der Zande JJ, Teunissen CE, Stam CJ, Raijmakers PGHM, …, Lemstra E · Alzheimer s & Dementia 16(S6):e039306",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W3113292351",
     "synced": true
   },
   {
@@ -2937,41 +2199,6 @@
     "synced": true
   },
   {
-    "title": "Deconstructing pathologically increased MEG network clustering in glioma patients",
-    "year": 2019,
-    "date": "2019-08-01",
-    "url": "https://doi.org/10.1093/neuonc/noz126.288",
-    "source": "Kulik SD, Derks J, Numan T, Hillebrand A, Hamer PCDW, Klein M, …, Douw L · Neuro-Oncology 21(Supplement_3):iii79",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks"
-    ],
-    "openalex": "W2971871184",
-    "synced": true
-  },
-  {
-    "title": "Functional imaging biomarkers of cognitive impairment in multiple sclerosis: a resting-state magnetoencephalography study",
-    "year": 2019,
-    "date": "2019-07-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/2c591a4d-6816-4b6a-a71c-0db0148bd6bf",
-    "source": "Kulik SD, Nauta IM, Lith BDWT, Strijbis EMM, Tewarie PKB, Douw L, …, Schoonheim MM · Pure Amsterdam UMC 25(8)",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "MEG",
-      "Biomarkers",
-      "Multiple sclerosis"
-    ],
-    "openalex": "W2972305220",
-    "synced": true
-  },
-  {
     "title": "Increased segregation of functional networks in developing brains",
     "year": 2019,
     "date": "2019-07-01",
@@ -2985,24 +2212,6 @@
       "Brain networks"
     ],
     "openalex": "W2953406849",
-    "synced": true
-  },
-  {
-    "title": "P3‐023: IN PURSUIT OF A SENSITIVE EEG FUNCTIONAL CONNECTIVITY OUTCOME MEASURE FOR CLINICAL TRIALS IN ALZHEIMER'S DISEASE",
-    "year": 2019,
-    "date": "2019-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2019.06.3049",
-    "source": "Briels CT, Stam CJ, Scheltens P, Bruins S, Lues I, Gouw AA · Alzheimer s & Dementia 15(7S_Part_18)",
-    "members": [
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W2980725547",
     "synced": true
   },
   {
@@ -3035,23 +2244,6 @@
       "Other"
     ],
     "openalex": "W2948665175",
-    "synced": true
-  },
-  {
-    "title": "P66-F Resting-state source-space MEG detects hippocampal hyperactivity in amyloid-positive amnestic MCI",
-    "year": 2019,
-    "date": "2019-05-29",
-    "url": "https://doi.org/10.1016/j.clinph.2019.04.515",
-    "source": "de Haan W, Hillebrand A, Gouw AA, Scheltens P, Stam KJ · Clinical Neurophysiology 130(7):e86",
-    "members": [
-      "Willem de Haan",
-      "Arjan Hillebrand",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "MEG"
-    ],
-    "openalex": "W2947182561",
     "synced": true
   },
   {
@@ -3200,24 +2392,6 @@
     "synced": true
   },
   {
-    "title": "Functional brain network organization predicts cognitive decline in multiple sclerosis: A longitudinal magnetoencephalography study",
-    "year": 2019,
-    "date": "2019-01-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/dbc6847b-4c43-4e04-b761-7c84a64c9760",
-    "source": "Nauta IM, Kulik SD, Breedt LC, Eijlers AJC, Strijbis EMM, Bertens D, …, Schoonheim MM · Pure Amsterdam UMC 25(8)",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks",
-      "Multiple sclerosis"
-    ],
-    "openalex": "W2973042157",
-    "synced": true
-  },
-  {
     "title": "The road ahead in clinical network neuroscience",
     "year": 2019,
     "date": "2019-01-01",
@@ -3315,57 +2489,6 @@
     "synced": true
   },
   {
-    "title": "Altered brain network modules in MS identified using magnetoencephalography: a less connected state",
-    "year": 2018,
-    "date": "2018-10-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/723d7626-0a5d-4981-98a9-e9d9864cb527",
-    "source": "Strijbis EMM, Boon LI, Kulik SD, Hepp DH, Fraschini M, Uitdehaag BMJ, …, Stam CJ · Pure Amsterdam UMC 24:640",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks"
-    ],
-    "openalex": "W2969647731",
-    "synced": true
-  },
-  {
-    "title": "Hub connectivity is related to cognitive impairment in multiple sclerosis: a magnetoencephalography study",
-    "year": 2018,
-    "date": "2018-10-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/d895bb3d-ed0e-4996-9aea-daecd42673e2",
-    "source": "Kulik SD, Nauta IM, Breedt LC, de Jong BA, Tewarie PKB, Hillebrand A, …, Schoonheim MM · Pure Amsterdam UMC :442",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks",
-      "Multiple sclerosis"
-    ],
-    "openalex": "W2974037372",
-    "synced": true
-  },
-  {
-    "title": "Loss of functional brain network hierarchy relates to cognitive impairment in multiple sclerosis: a magnetoencephalography study",
-    "year": 2018,
-    "date": "2018-10-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/478274eb-d586-4c94-b9cd-117db91ac277",
-    "source": "Nauta IM, Kulik SD, Breedt LC, Eijlers AJC, Strijbis EMM, Tewarie PKB, …, Schoonheim MM · Pure Amsterdam UMC :649",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG",
-      "Brain networks",
-      "Multiple sclerosis"
-    ],
-    "openalex": "W2969000915",
-    "synced": true
-  },
-  {
     "title": "Cognitive functioning and functional brain networks in postoperative WHO grade I meningioma patients",
     "year": 2018,
     "date": "2018-09-15",
@@ -3379,22 +2502,6 @@
       "Brain networks"
     ],
     "openalex": "W2891717414",
-    "synced": true
-  },
-  {
-    "title": "Understanding cognitive functioning in diffuse glioma patients: the relevance of IDH mutation status and functional connectivity",
-    "year": 2018,
-    "date": "2018-09-01",
-    "url": "https://doi.org/10.1093/neuonc/noy139.117",
-    "source": "Derks J, Kulik SD, Wesseling P, Numan T, Hillebrand A, Hamer PCDW, …, Douw L · Neuro-Oncology 20(suppl_3):iii247",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W2889793409",
     "synced": true
   },
   {
@@ -3523,74 +2630,6 @@
       "Alzheimer’s disease"
     ],
     "openalex": "W2810418980",
-    "synced": true
-  },
-  {
-    "title": "IC‐P‐032: INFLUENCE OF NETWORK CONSTRUCTION METHODS ON PATH LENGTH VALUES IN ALZHEIMER'S DISEASE: A MULTI‐STUDY ANALYSIS OF MRI CONNECTIVITY STUDIES",
-    "year": 2018,
-    "date": "2018-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2018.06.2096",
-    "source": "Dicks E, He Y, Beg MF, Biessels GJ, Carmeli C, Chen G, …, Tijms BM · Alzheimer s & Dementia 14(7S_Part_1)",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Brain networks",
-      "Neuroimaging"
-    ],
-    "openalex": "W2897113014",
-    "synced": true
-  },
-  {
-    "title": "O1‐10‐05: ELECTRO‐ENCEPHALOGRAPHY AS A PRODROMAL MARKER OF DEMENTIA WITH LEWY BODIES",
-    "year": 2018,
-    "date": "2018-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2018.06.2388",
-    "source": "van der Zande JJ, Gouw AA, van Steenoven I, Van Beek MHCT, Stam CJ, Scheltens P, Lemstra AW · Alzheimer s & Dementia 14(7S_Part_4)",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2897713996",
-    "synced": true
-  },
-  {
-    "title": "P3‐272: A COMPARISON OF EEG CONNECTIVITY OUTCOME MEASURES FOR ALZHEIMER'S DISEASE IN A DOUBLE‐BLINDED RANDOMIZED CLINICAL TRIAL OF PQ912",
-    "year": 2018,
-    "date": "2018-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2018.06.1632",
-    "source": "Briels CT, Stam CJ, Scheltens P, Gouw AA · Alzheimer s & Dementia 14(7S_Part_22)",
-    "members": [
-      "Cees J. Stam",
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W2897550114",
-    "synced": true
-  },
-  {
-    "title": "P3‐342: INFLUENCE OF NETWORK CONSTRUCTION METHODS ON PATH LENGTH VALUES IN ALZHEIMER'S DISEASE: A MULTI‐STUDY ANALYSIS OF MRI CONNECTIVITY STUDIES",
-    "year": 2018,
-    "date": "2018-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2018.06.1703",
-    "source": "Dicks E, He Y, Beg MF, Biessels GJ, Carmeli C, Chen G, …, Tijms BM · Alzheimer s & Dementia 14(7S_Part_23)",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Brain networks",
-      "Neuroimaging"
-    ],
-    "openalex": "W4242498246",
     "synced": true
   },
   {
@@ -3790,24 +2829,6 @@
     "synced": true
   },
   {
-    "title": "HIGH FREQUENCY OSCILLATIONS DETECTED BY AUTOMATIC KURTOSIS-BASED TIME-FREQUENCY ANALYSIS IN MEG AND INTRACRANIAL EEG IN PAEDIATRIC EPILEPSY",
-    "year": 2017,
-    "date": "2017-12-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/c22eef4f-a8ac-40b7-b1a3-a1b3beb77e6e",
-    "source": "Foley E, Quitadamo LR, Hillebrand A, Bill PR, Seri S · Pure Amsterdam UMC 58",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "MEG",
-      "EEG",
-      "Epilepsy",
-      "Neural oscillations"
-    ],
-    "openalex": "W2913928395",
-    "synced": true
-  },
-  {
     "title": "Comparing multilayer brain networks between groups: Introducing graph metrics and recommendations",
     "year": 2017,
     "date": "2017-11-12",
@@ -3939,23 +2960,6 @@
     "synced": true
   },
   {
-    "title": "Network intervention modelling in Alzheimer’s disease",
-    "year": 2017,
-    "date": "2017-08-16",
-    "url": "https://doi.org/10.1016/j.clinph.2017.07.044",
-    "source": "de Haan W · Clinical Neurophysiology 128(9):e190",
-    "members": [
-      "Willem de Haan"
-    ],
-    "topics": [
-      "Alzheimer’s disease",
-      "Brain networks",
-      "Computational modelling"
-    ],
-    "openalex": "W2750428630",
-    "synced": true
-  },
-  {
     "title": "Brain network clustering with information flow motifs",
     "year": 2017,
     "date": "2017-08-03",
@@ -3985,69 +2989,6 @@
       "Multiple sclerosis"
     ],
     "openalex": "W2739150733",
-    "synced": true
-  },
-  {
-    "title": "Cognitive decline relates to reversal of information flow in cortico-subcortical networks in the Parkinson's disease brain",
-    "year": 2017,
-    "date": "2017-07-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/abcef9d7-82cf-4865-99c1-50d1bd756727",
-    "source": "Boon LI, Hillebrand A, Dubbelink KTEO, Stam K, Berendse HW · Pure Amsterdam UMC 24:93–94",
-    "members": [
-      "Arjan Hillebrand"
-    ],
-    "topics": [
-      "Brain networks",
-      "Parkinson’s disease"
-    ],
-    "openalex": "W2941199768",
-    "synced": true
-  },
-  {
-    "title": "[IC‐P‐085]: GREY MATTER CONNECTIVITY IS ASSOCIATED WITH THE RATE OF COGNITIVE DECLINE IN MILD COGNITIVE IMPAIRMENT",
-    "year": 2017,
-    "date": "2017-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2017.06.2358",
-    "source": "Dicks E, Tijms BM, Gouw AA, Benedictus MR, Barkhof F, Scheltens P, van der Flier WM · Alzheimer s & Dementia 13(7S_Part_2)",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4230879940",
-    "synced": true
-  },
-  {
-    "title": "[P1–244]: DISCRIMINATION BETWEEN DEMENTIA WITH LEWY BODIES (DLB), ALZHEIMER's DISEASE (AD) AND MIXED PATHOLOGY USING ELECTRO‐ENCEPHALOGRAPHY (EEG)",
-    "year": 2017,
-    "date": "2017-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2017.06.064",
-    "source": "van der Zande JJ, Gouw AA, Scheltens P, Stam CJ, Lemstra AW · Alzheimer s & Dementia 13(7S_Part_7)",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W2766399424",
-    "synced": true
-  },
-  {
-    "title": "[P3–375]: GREY MATTER CONNECTIVITY IS ASSOCIATED WITH THE RATE OF COGNITIVE DECLINE IN MILD COGNITIVE IMPAIRMENT",
-    "year": 2017,
-    "date": "2017-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2017.06.1591",
-    "source": "Dicks E, Tijms BM, Gouw AA, Benedictus MR, Barkhof F, Scheltens P, van der Flier WM · Alzheimer s & Dementia 13(7S_Part_23)",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W2767131575",
     "synced": true
   },
   {
@@ -4410,23 +3351,6 @@
     "synced": true
   },
   {
-    "title": "19th biennial IPEG Meeting: Nijmegen, The Netherlands. 26-30 October 2016",
-    "year": 2016,
-    "date": "2016-11-01",
-    "url": "https://doi.org/10.1186/s40810-016-0021-4",
-    "source": "Timofeev I, Kenemans JL, Fabene PF, Ahnaou A, Olbrich S, Oostenveld R, …, Pawlowski MA · Neuropsychiatric Electrophysiology 2(S1):8",
-    "members": [
-      "Alida A. Gouw",
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2559149008",
-    "synced": true
-  },
-  {
     "title": "Magnetoencephalography for the Detection of Intervention Effects of a Specific Nutrient Combination in Patients with Mild Alzheimer’s Disease: Results from an Exploratory Double-Blind, Randomized, Controlled Study",
     "year": 2016,
     "date": "2016-10-17",
@@ -4504,136 +3428,6 @@
       "Brain networks"
     ],
     "openalex": "W2468478141",
-    "synced": true
-  },
-  {
-    "title": "IC‐03‐02: Grey Matter Connectivity is Associated with Clinical Progression in Non‐Demented, Amyloid Positive Patients",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.072",
-    "source": "Tijms BM, ten Kate M, Verfaillie SCJ, Gouw AA, Teunissen CE, Barkhof F, Scheltens P, van der Flier WM · Alzheimer s & Dementia 12(7S_Part_1)",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W2538655891",
-    "synced": true
-  },
-  {
-    "title": "IC‐03‐05: EEG Directed Connectivity from Posterior Brain Regions is Decreased in Dementia with Lewy Bodies: A Comparison with Alzheimer’s Disease And Controls",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.075",
-    "source": "Dauwan M, van Dellen E, van Boxtel L, van Straaten ECW, de Waal H, Lemstra AW, …, Stam CJ · Alzheimer s & Dementia 12(7S_Part_1)",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W2534818671",
-    "synced": true
-  },
-  {
-    "title": "O3‐08‐01: Grey Matter Connectivity is Associated with Time to Clinical Progression in Mild Cognitive Impairment, Independent of Amyloid Status",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.549",
-    "source": "Tijms BM, ten Kate M, Gouw AA, Teunissen CE, Barkhof F, Scheltens P, van der Flier WM · Alzheimer s & Dementia 12(7S_Part_6)",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W2538438064",
-    "synced": true
-  },
-  {
-    "title": "P1‐284: Grey Matter Connectivity is Associated With Clinical Progression in Non‐Demented, Amyloid Positive Patients",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.1034",
-    "source": "Tijms BM, ten Kate M, Verfaillie SCJ, Gouw AA, Teunissen CE, Barkhof F, Scheltens P, van der Flier WM · Alzheimer s & Dementia 12(7S_Part_10)",
-    "members": [
-      "Alida A. Gouw"
-    ],
-    "topics": [
-      "Brain networks"
-    ],
-    "openalex": "W4240545937",
-    "synced": true
-  },
-  {
-    "title": "P2‐131: Applying Random Forest Machine Learning to Diagnose Alzheimer's Disease and Dementia with Lewy Bodies: A Combination of Electroencephalography (EEG), Clinical Parameters and Biomarkers",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.1501",
-    "source": "van der Zande JJ, Dauwan M, van Dellen E, Scheltens P, Lemstra AW, Stam CJ · Alzheimer s & Dementia 12(7S_Part_13)",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Biomarkers"
-    ],
-    "openalex": "W2533989191",
-    "synced": true
-  },
-  {
-    "title": "P2‐282: EEG‐Directed Connectivity from Posterior Brain Regions is Decreased in Dementia with Lewy Bodies: A Comparison with Alzheimer's Disease and Controls",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.1542",
-    "source": "Dauwan M, van Dellen E, van Boxtel L, van Straaten ECW, de Waal H, Lemstra AW, …, Stam CJ · Alzheimer s & Dementia 12(7S_Part_15)",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W4253767481",
-    "synced": true
-  },
-  {
-    "title": "P4‐179: MEG Cross‐Frequency Analysis in Patients With Alzheimer’s Disease",
-    "year": 2016,
-    "date": "2016-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2016.06.2271",
-    "source": "Engels MMA, Yu M, Hillebrand A, Scheltens P, van der Flier WM, van Straaten ECW, Stam CJ · Alzheimer s & Dementia 12(7S_Part_22)",
-    "members": [
-      "Arjan Hillebrand",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "MEG",
-      "Alzheimer’s disease"
-    ],
-    "openalex": "W2532662046",
-    "synced": true
-  },
-  {
-    "title": "Cortical plasticity induced by brain-computer interface learning: A case study",
-    "year": 2016,
-    "date": "2016-06-01",
-    "url": "https://doi.org/10.1016/j.neucli.2016.06.009",
-    "source": "Calmels C, Chede-Shinde N, Stam CJ · Neurophysiologie Clinique 46(3):220–221",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2484089525",
     "synced": true
   },
   {
@@ -4737,21 +3531,6 @@
       "Neural oscillations"
     ],
     "openalex": "W2336718483",
-    "synced": true
-  },
-  {
-    "title": "Neural basis of errors when performing dual tasks",
-    "year": 2016,
-    "date": "2016-04-01",
-    "url": "https://doi.org/10.1016/j.neucli.2016.05.005",
-    "source": "Calmels C, Erblang M, Machtoune M, Stam CJ · Neurophysiologie Clinique 46(2):97",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "Other"
-    ],
-    "openalex": "W2472852688",
     "synced": true
   },
   {
@@ -4903,21 +3682,6 @@
     "synced": true
   },
   {
-    "title": "Electroencephalography in the differential diagnosis of dementia",
-    "year": 2016,
-    "date": "2016-01-01",
-    "url": "https://pure.amsterdamumc.nl/en/publications/e5793df5-a4db-4a5b-936d-662b8c622aea",
-    "source": "Gouw AA, Stam CJ · Pure Amsterdam UMC",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG"
-    ],
-    "openalex": "W2918109060",
-    "synced": true
-  },
-  {
     "title": "Random forest to differentiate dementia with Lewy bodies from Alzheimer's disease",
     "year": 2016,
     "date": "2016-01-01",
@@ -5010,39 +3774,6 @@
       "Brain networks"
     ],
     "openalex": "W1949464660",
-    "synced": true
-  },
-  {
-    "title": "O3‐09‐02: An eeg study into functional connectivity and hubs in Alzheimer's disease: What's going on in the posterior regions?",
-    "year": 2015,
-    "date": "2015-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2015.07.286",
-    "source": "Engels MMA, Stam CJ, van der Flier WM, Scheltens P, de Waal H, van Straaten ECW · Alzheimer s & Dementia 11(7S_Part_5)",
-    "members": [
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG",
-      "Alzheimer’s disease",
-      "Brain networks"
-    ],
-    "openalex": "W2341188926",
-    "synced": true
-  },
-  {
-    "title": "O3‐14‐04: The relation between eeg spectral analysis and clinical progression in non‐demented, amyloid‐positive subjects",
-    "year": 2015,
-    "date": "2015-07-01",
-    "url": "https://doi.org/10.1016/j.jalz.2015.07.318",
-    "source": "Gouw AA, Alsema AM, Tijms BM, Scheltens P, Stam CJ, van der Flier WM · Alzheimer s & Dementia 11(7S_Part_5)",
-    "members": [
-      "Alida A. Gouw",
-      "Cees J. Stam"
-    ],
-    "topics": [
-      "EEG"
-    ],
-    "openalex": "W2336061084",
     "synced": true
   },
   {

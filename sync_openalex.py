@@ -8,6 +8,11 @@ Replaces the Pure scraper (sync_pure.py). Run monthly by .github/workflows/publi
 Members are configured in openalex-members.json. The script fails without touching publications.json if
 OpenAlex cannot be reached or returns nothing, so a bad run never empties the website.
 Set the environment variable OPENALEX_API_KEY (free key from openalex.org/settings/api) for production use.
+
+Conference abstracts are left out (see is_abstract); anything else can be removed by hand in
+publications-exclude.json. Each paper gets a one-sentence summary, kept in summaries.json: written by Claude
+when ANTHROPIC_API_KEY is set, otherwise the conclusion sentence of the abstract. Summaries are made once
+per paper; edit one by hand in summaries.json and set its "by" to "manual" to keep it.
 """
 import json
 import os
@@ -35,7 +40,98 @@ TOPICS = {'tACS': r'\btacs\b|transcranial alternating current', 'TMS': r'\br?tms
           'Brain stimulation': r'stimulation', 'Neural oscillations': r'oscillat|gamma|theta',
           'Electric-field modelling': r'electric.field', 'Neuroimaging': r'neuroimaging|\bmri\b',
           'Parkinson’s disease': r'parkinson', 'Multiple sclerosis': r'multiple sclerosis'}
+ABSTRACT_CODE = re.compile(r'^\[?\s*([A-Z]{1,3})\s?[\-‐–]?\s?(\d+(?:[.\-‐–][\dA-Za-z]+)*)\s*\]?\s*(:?)\s')
+STRONG_CODES = {'PO', 'PL', 'IC', 'EP', 'FV', 'OP', 'OC', 'SY'}
 PARTICLES = {'van', 'der', 'de', 'den', 'het', 'ten', 'ter', 'te', 'von', 'la', 'le', 'du', 'da', 'di'}
+
+
+
+def is_abstract(title, venue, issue='', first='', last=''):
+    """Return why a work looks like a conference abstract (or a repository copy), or '' if it looks like a paper."""
+    issue, first, last = str(issue or ''), str(first or ''), str(last or '')
+    if re.search(r'repository|^pure\b', venue or '', re.I):
+        return 'repository copy'
+    if re.search(r'(^|[^a-z])s\d|suppl|_part', issue, re.I):
+        return 'supplement issue'
+    if re.match(r'^S\d', first):
+        return 'supplement page'
+    if re.match(r'^e\d{1,4}$', first) and (not last or last == first):
+        return 'meeting abstract page'
+    m = ABSTRACT_CODE.match(title)
+    if m and (m.group(3) or '[' in m.group(0) or m.group(1) in STRONG_CODES
+              or (m.group(1) in {'P', 'O', 'S'} and re.fullmatch(r'\d{1,3}(?:[.\-‐–][\dA-Z]{1,3})+', m.group(2)))):
+        return 'abstract code in title'
+    letters = re.sub(r'[^A-Za-z]', '', title)
+    if len(letters) > 20 and sum(c.isupper() for c in letters) / len(letters) > 0.8:
+        return 'title in capitals'
+    if re.match(r'journal of vision', venue or '', re.I) and first.isdigit() and int(first) >= 100:
+        return 'meeting abstract (VSS)'
+    return ''
+
+
+# ---------- Summaries ----------
+SUMMARY_FILE = ROOT / 'summaries.json'
+CONCLUSION = re.compile(r'\b(in conclusion|to conclude|we conclude|these (?:results|findings|data) (?:suggest|indicate|show|demonstrate)|'
+                        r'our (?:results|findings) (?:suggest|indicate|show|demonstrate)|this (?:study|work) (?:shows|demonstrates|suggests))', re.I)
+
+
+def abstract_text(inverted):
+    if not inverted:
+        return ''
+    words = sorted((p, w) for w, ps in inverted.items() for p in ps)
+    return ' '.join(w for _, w in words)
+
+
+def extract_summary(abstract):
+    """Pick the conclusion sentence of an abstract."""
+    head = re.search(r'\b(?:conclusions?|interpretation|significance)\s*[:.]?\s+(?=[A-Z])', abstract, re.I)
+    if head and head.end() < len(abstract) - 30:
+        abstract = abstract[head.end():]
+        sentences = re.split(r'(?<=[.!?])\s+(?=[A-Z])', abstract.strip())
+        return sentences[0].strip()
+    sentences = [x.strip() for x in re.split(r'(?<=[.!?])\s+(?=[A-Z])', abstract.strip()) if len(x.split()) > 6]
+    if not sentences:
+        return ''
+    return next((x for x in reversed(sentences) if CONCLUSION.search(x)), sentences[-1])
+
+
+def claude_summary(title, abstract):
+    key = os.environ.get('ANTHROPIC_API_KEY')
+    if not key:
+        return None
+    prompt = (f'Title: {title}\n\nAbstract: {abstract}\n\n'
+              'Write ONE sentence (at most 30 words) that tells an interested non-specialist what this study did '
+              'and found. Plain language, no jargon or abbreviations, no hype, nothing that is not in the abstract. '
+              'Also give the same sentence in Dutch. Reply with JSON only: {"en": "...", "nl": "..."}')
+    r = requests.post('https://api.anthropic.com/v1/messages', timeout=60, json={
+        'model': os.environ.get('ANTHROPIC_MODEL', 'claude-haiku-5-5'), 'max_tokens': 300,
+        'messages': [{'role': 'user', 'content': prompt}]},
+        headers={'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
+    r.raise_for_status()
+    text = ''.join(b.get('text', '') for b in r.json().get('content', []))
+    out = json.loads(re.search(r'\{.*\}', text, re.S).group(0))
+    return {'en': out['en'].strip(), 'nl': out.get('nl', '').strip(), 'by': 'claude'}
+
+
+def summarise(cache, wid, title, abstract):
+    """Return the cached summary for a work, making one if needed."""
+    have = cache.get(wid)
+    if have and (have.get('by') != 'extract' or not os.environ.get('ANTHROPIC_API_KEY')):
+        return have
+    if not abstract or len(abstract.split()) < 40:
+        return have
+    try:
+        made = claude_summary(title, abstract)
+    except Exception as e:  # a failed summary must never stop the update
+        print(f'  ! summary for {wid} failed: {e}')
+        made = None
+    if not made:
+        text = extract_summary(abstract)
+        made = {'en': text, 'by': 'extract'} if text else None
+    if made:
+        cache[wid] = made
+    return made
+
 
 session = requests.Session()
 session.headers['User-Agent'] = 'DynamicBrainLab-publication-sync/2.0 (+https://github.com/leeghart/DBL)'
@@ -190,15 +286,31 @@ def main(dry_run=False):
                 page = get('/works', filter=','.join(filters + [f'{field}:' + '|'.join(values[start:start + 50])]),
                            per_page=200, cursor=cursor,
                            select='id,doi,title,display_name,publication_year,publication_date,type,'
-                                  'primary_location,biblio,authorships')
+                                  'primary_location,biblio,authorships,abstract_inverted_index')
                 for w in page['results']:
                     works[w['id']] = w
                 cursor = page['meta'].get('next_cursor') if page['results'] else None
+
+    exclude_file = ROOT / 'publications-exclude.json'
+    exclude = json.loads(exclude_file.read_text(encoding='utf-8')) if exclude_file.exists() else {}
+    excluded = {norm(x) for x in exclude.get('remove', [])}
+    forced = {norm(x) for x in exclude.get('keep', [])}
+    summaries = json.loads(SUMMARY_FILE.read_text(encoding='utf-8')) if SUMMARY_FILE.exists() else {}
+    skipped = {}
 
     records = {}
     for w in works.values():
         title = re.sub(r'<[^>]+>', '', w.get('display_name') or w.get('title') or '').strip()
         if not title or not w.get('publication_year'):
+            continue
+        b = w.get('biblio') or {}
+        venue = ((w.get('primary_location') or {}).get('source') or {}).get('display_name') or ''
+        ids = {norm(w.get('doi') or ''), norm(short_id(w['id'])), norm(title)} - {''}
+        why = '' if ids & forced else is_abstract(title, venue, b.get('issue'), b.get('first_page'), b.get('last_page'))
+        if ids & excluded:
+            why = 'publications-exclude.json'
+        if why:
+            skipped[why] = skipped.get(why, 0) + 1
             continue
         members = []
         for a in w.get('authorships') or []:
@@ -216,6 +328,11 @@ def main(dry_run=False):
                    url=link(w), source=source_line(w), members=members,
                    topics=[t for t, p in TOPICS.items() if re.search(p, title, re.I)] or ['Other'],
                    openalex=short_id(w['id']), synced=True)
+        summary = summarise(summaries, short_id(w['id']), title, abstract_text(w.get('abstract_inverted_index')))
+        if summary and summary.get('en'):
+            row['summary'] = summary['en']
+            if summary.get('nl'):
+                row['summary_nl'] = summary['nl']
         same_title = next((k for k, r in records.items() if norm(r['title']) == norm(title)), None)
         if same_title:  # keep one version of a paper that OpenAlex lists twice
             old = records[same_title]
@@ -249,10 +366,13 @@ def main(dry_run=False):
     out = sorted(records.values(), key=lambda r: r['title'])
     out.sort(key=lambda r: (r['year'], r.get('date') or ''), reverse=True)
     print(f'{len(works)} works fetched, {len(out)} in catalogue ({kept} kept by hand), since {SINCE}')
+    print('  left out: ' + (', '.join(f'{n} {why}' for why, n in sorted(skipped.items())) or 'nothing'))
+    print(f'  with summary: {sum("summary" in r for r in out)}')
     for name in CONFIG['members']:
         print(f'  {name}: {sum(name in r["members"] for r in out)}')
     if not dry_run:
         path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        SUMMARY_FILE.write_text(json.dumps(summaries, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

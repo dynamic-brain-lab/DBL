@@ -1,0 +1,12 @@
+{
+  "_help": "Fine-tuning of the publication list. sync_openalex.py already leaves out conference abstracts automatically. Put a DOI (https://doi.org/...), an OpenAlex id (W...) or an exact title under 'remove' to leave a work out, or under 'keep' to bring back a work the automatic filter removed by mistake.",
+  "remove": [
+    "https://doi.org/10.1016/j.neucli.2016.06.009",
+    "https://doi.org/10.1016/j.neucli.2016.05.005",
+    "https://doi.org/10.1016/j.clinph.2026.2112016",
+    "https://doi.org/10.1016/j.clinph.2026.2112017",
+    "https://doi.org/10.1016/j.clinph.2026.2112018",
+    "https://doi.org/10.1016/j.clinph.2026.2112025"
+  ],
+  "keep": []
+}

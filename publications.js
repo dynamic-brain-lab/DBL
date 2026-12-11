@@ -10,7 +10,7 @@
 const PUB_I18N = window.DBL || {
   t: (key, vars) => ({
     'pubs.count': '{n} publications', 'pubs.none': 'No matching publications.', 'pubs.more': 'Load more',
-    'pubs.view': 'View →', 'pubs.synced': 'Source: OpenAlex, updated automatically every month · topic labels are automatic',
+    'pubs.view': 'View →',
     'pubs.allTopics': 'All topics', 'pubs.allMembers': 'All members', 'pubs.allYears': 'All years',
     'pubs.heading': 'Publications', 'pubs.filter': 'Filter by topic', 'pubs.pure': 'Full publication record on Pure ↗'
   }[key] || key).replace('{n}', vars && vars.n),
@@ -44,8 +44,6 @@ function pubSort(a, b) {
     for (const t of [...new Set(topics)].sort()) q('pub-topic').add(new Option(t, t));
     for (const a of [...new Set(data.flatMap(r => r.members))].sort()) q('pub-author').add(new Option(a, a));
     for (const y of [...new Set(data.map(r => r.year))].sort((a, b) => b - a)) q('pub-filter-year').add(new Option(y, y));
-    const synced = data.length && data.some(r => r.synced || r.pure);
-    if (synced) q('pub-status').dataset.i18n = 'pubs.synced';
 
     let limit = 50;
     function render() {
@@ -55,10 +53,9 @@ function pubSort(a, b) {
         (!yearFilter || String(r.year) === yearFilter) &&
         (!topic || r.topics.includes(topic)) &&
         (!author || r.members.includes(author)) &&
-        [r.title, r.source, ...r.members, ...r.topics].join(' ').toLowerCase().includes(term)
+        [r.title, r.source, r.summary || '', ...r.members, ...r.topics].join(' ').toLowerCase().includes(term)
       ).sort(pubSort);
 
-      q('pub-count').textContent = pubT('pubs.count', { n: rows.length });
       const out = q('pub-results');
       out.replaceChildren();
       let year;
@@ -66,7 +63,10 @@ function pubSort(a, b) {
         if (year !== r.year) { year = r.year; out.append(pubEl('h3', year, 'pub-year')); }
         const card = pubEl('div', '', 'pub'), meta = pubEl('div', '', 'meta');
         card.append(pubEl('span', r.year, 'yr'));
-        meta.append(pubEl('h3', r.title), pubEl('div', r.source || r.members.join(', '), 'src'),
+        const nl = document.documentElement.dataset.lang === 'nl' && r.summary_nl;
+        meta.append(pubEl('h3', r.title));
+        if (r.summary) meta.append(pubEl('p', nl ? r.summary_nl : r.summary, 'syn'));
+        meta.append(pubEl('div', r.source || r.members.join(', '), 'src'),
                     pubEl('div', [...new Set(r.topics)].map(pubTopic).join(' · '), 'pub-tags'));
         card.append(meta);
         if (r.url && /^https:\/\//.test(r.url)) {
