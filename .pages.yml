@@ -1,16 +1,1801 @@
+# Pages CMS configuration: what the visual editor at https://app.pagescms.org can change.
+# Saving in the editor commits to main; .github/workflows/content.yml then writes the
+# change into index.html / people.html. See EDITING.md.
+# The fields for the page texts are generated from the data-cms attributes in index.html.
+
+media:
+  - name: photos
+    label: Photos
+    input: img/people
+    output: /img/people
+    categories: [image]
+    rename: safe
+    maxsize: 10MB
+
+settings:
+  content:
+    merge: true
+
 content:
-  - name: publications
+  - name: people
+    label: "People"
     type: file
-    path: publications.json
-  - name: summaries
-    type: file
-    path: summaries.json
-  - name: publications-exclude
-    type: file
-    path: publications-exclude.json
-  - name: openalex-members
-    type: file
-    path: openalex-members.json
-  - name: pure-members
-    type: file
-    path: pure-members.json
+    path: content/people.json
+    fields:
+      - name: intro
+        label: "Section heading and introduction"
+        type: object
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - { name: en, label: "English", type: string }
+              - { name: nl, label: "Dutch", type: string }
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - { name: en, label: "English", type: string }
+              - { name: nl, label: "Dutch", type: string }
+          - name: text
+            label: "Introduction"
+            type: object
+            fields:
+              - { name: en, label: "English", type: text }
+              - { name: nl, label: "Dutch", type: text }
+              - { name: pro, label: "For researchers (English)", type: text }
+          - name: hint
+            label: "Hint above the profiles"
+            type: object
+            fields:
+              - { name: en, label: "English", type: string }
+              - { name: nl, label: "Dutch", type: string }
+          - name: join_button
+            label: "Button below the team"
+            type: object
+            fields:
+              - { name: en, label: "English", type: string }
+              - { name: nl, label: "Dutch", type: string }
+      - name: groups
+        label: "Groups"
+        description: "Each group is a heading with its people below it, in this order. Drag to reorder. A group with nobody in it is not shown."
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Group name"
+            type: object
+            fields:
+              - { name: en, label: "English", type: string }
+              - { name: nl, label: "Dutch", type: string }
+          - name: members
+            label: "People"
+            description: "Drag to change the order. To move someone to another group, remove them here and add them there."
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: "Name"
+                type: string
+                required: true
+              - name: photo
+                label: "Photo"
+                description: "Any photo works: after saving it is cropped to a square around the face area and made small for the web."
+                type: image
+                options:
+                  media: photos
+              - name: role
+                label: "Role"
+                type: object
+                fields:
+                  - { name: en, label: "English", type: string }
+                  - { name: nl, label: "Dutch", type: string }
+              - name: about
+                label: "About"
+                description: "Leave all three empty to hide the About block."
+                type: object
+                fields:
+                  - { name: en, label: "English", type: text }
+                  - { name: nl, label: "Dutch", type: text }
+                  - { name: pro, label: "For researchers (English)", type: text }
+              - name: interests
+                label: "Research interests"
+                type: object
+                list: true
+                fields:
+                  - { name: en, label: "English", type: string }
+                  - { name: nl, label: "Dutch", type: string }
+              - name: email
+                label: "E-mail address"
+                description: "Optional. Shown as the first contact link."
+                type: string
+              - name: links
+                label: "Profile links"
+                description: "For example LinkedIn, Google Scholar or Pure. Leave Dutch empty when the label is the same in both languages."
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    label: "Link text"
+                    type: object
+                    fields:
+                      - { name: en, label: "English", type: string }
+                      - { name: nl, label: "Dutch", type: string }
+                  - { name: url, label: "Web address", type: string }
+              - name: publication_name
+                label: "Name in the publications list"
+                description: "Links this person to their papers and to the co-author network. Leave as it is unless you know it must change; for a new person, type the name exactly as in **pure-members.json** (ask W to add new people there)."
+                type: string
+
+  - name: page
+    label: "Page texts"
+    type: group
+    items:
+      - name: menu
+        label: "Menu bar"
+        type: file
+        path: content/site/menu.json
+        fields:
+          - name: audience_switch
+            label: "Audience switch"
+            type: object
+            fields:
+              - name: everyone_button
+                label: "\"For everyone\" button"
+                type: object
+                fields:
+                  - name: long
+                    label: "Text"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: short
+                    label: "Short text (small screens)"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+              - name: researchers_button
+                label: "\"For researchers\" button"
+                type: object
+                fields:
+                  - name: long
+                    label: "Text"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: short
+                    label: "Short text (small screens)"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+          - name: menu
+            label: "Menu"
+            type: object
+            fields:
+              - name: item_1
+                label: "Item 1"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_2
+                label: "Item 2"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_3
+                label: "Item 3"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_4
+                label: "Item 4"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_5
+                label: "Item 5"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_6
+                label: "Item 6"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_7
+                label: "Item 7"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_8
+                label: "Item 8"
+                type: string
+      - name: top
+        label: "Top of the page"
+        type: file
+        path: content/site/top.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: line_1
+            label: "Line 1"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: line_2
+            label: "Line 2"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: buttons
+            label: "Buttons"
+            type: object
+            fields:
+              - name: button_1
+                label: "Button 1"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: button_2
+                label: "Button 2"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+      - name: why
+        label: "Why dynamics"
+        type: file
+        path: content/site/why.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: card_1
+            label: "Card 1"
+            type: object
+            fields:
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: card_2
+            label: "Card 2"
+            type: object
+            fields:
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: card_3
+            label: "Card 3"
+            type: object
+            fields:
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+      - name: mission
+        label: "Mission"
+        type: file
+        path: content/site/mission.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text_1
+            label: "Text 1"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: text_2
+            label: "Text 2"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: tribute
+            label: "Tribute to Kees Stam"
+            type: object
+            fields:
+              - name: label
+                label: "Small label above the heading"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+      - name: research
+        label: "Research (four steps)"
+        type: file
+        path: content/site/research.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: step_1
+            label: "Step 1"
+            type: object
+            fields:
+              - name: tag
+                label: "Tag"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: link
+                label: "Link text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+          - name: step_2
+            label: "Step 2"
+            type: object
+            fields:
+              - name: tag
+                label: "Tag"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: link
+                label: "Link text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+          - name: step_3
+            label: "Step 3"
+            type: object
+            fields:
+              - name: tag
+                label: "Tag"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: link
+                label: "Link text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+          - name: step_4
+            label: "Step 4"
+            type: object
+            fields:
+              - name: tag
+                label: "Tag"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: link
+                label: "Link text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+      - name: story
+        label: "Our story"
+        type: file
+        path: content/site/story.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: period_1
+            label: "Period 1"
+            type: object
+            fields:
+              - name: years
+                label: "Years"
+                type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: period_2
+            label: "Period 2"
+            type: object
+            fields:
+              - name: years
+                label: "Years"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: period_3
+            label: "Period 3"
+            type: object
+            fields:
+              - name: years
+                label: "Years"
+                type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: period_4
+            label: "Period 4"
+            type: object
+            fields:
+              - name: years
+                label: "Years"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: chart
+            label: "Chart"
+            type: object
+            fields:
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: legend
+                label: "Legend"
+                type: object
+                fields:
+                  - name: item_1
+                    label: "Item 1"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: item_2
+                    label: "Item 2"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: item_3
+                    label: "Item 3"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+              - name: caption
+                label: "Caption"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+      - name: projects
+        label: "Projects & trials"
+        type: file
+        path: content/site/projects.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: project_1
+            label: "Project 1"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: status
+                label: "Status"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+          - name: project_2
+            label: "Project 2"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: status
+                label: "Status"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+          - name: project_3
+            label: "Project 3"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: status
+                label: "Status"
+                type: string
+          - name: project_4
+            label: "Project 4"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+              - name: status
+                label: "Status"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+      - name: funding
+        label: "Funding & collaboration"
+        type: file
+        path: content/site/funding.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: title
+            label: "Title"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+          - name: funders
+            label: "Funders"
+            type: object
+            fields:
+              - name: item_1
+                label: "Item 1"
+                type: string
+              - name: item_2
+                label: "Item 2"
+                type: string
+              - name: item_3
+                label: "Item 3"
+                type: string
+              - name: text_1
+                label: "Text 1"
+                type: string
+              - name: item_4
+                label: "Item 4"
+                type: string
+              - name: item_5
+                label: "Item 5"
+                type: string
+              - name: text_2
+                label: "Text 2"
+                type: string
+              - name: item_6
+                label: "Item 6"
+                type: string
+      - name: contact
+        label: "Contact"
+        type: file
+        path: content/site/contact.json
+        fields:
+          - name: label
+            label: "Small label above the heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: heading
+            label: "Heading"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+              - name: pro
+                label: "For researchers (English)"
+                type: string
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: text
+              - name: nl
+                label: "Dutch"
+                type: text
+              - name: pro
+                label: "For researchers (English)"
+                type: text
+          - name: button
+            label: "Button"
+            type: object
+            fields:
+              - name: en
+                label: "English"
+                type: string
+              - name: nl
+                label: "Dutch"
+                type: string
+          - name: details
+            label: "Contact details"
+            type: object
+            fields:
+              - name: line_1
+                label: "Line 1"
+                type: object
+                fields:
+                  - name: label
+                    label: "Label"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: text
+                    label: "Text"
+                    type: string
+              - name: line_2
+                label: "Line 2"
+                type: object
+                fields:
+                  - name: label
+                    label: "Label"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: text
+                    label: "Text"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+              - name: line_3
+                label: "Line 3"
+                type: object
+                fields:
+                  - name: label
+                    label: "Label"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: text
+                    label: "Text"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+              - name: line_4
+                label: "Line 4"
+                type: object
+                fields:
+                  - name: label
+                    label: "Label"
+                    type: object
+                    fields:
+                      - name: en
+                        label: "English"
+                        type: string
+                      - name: nl
+                        label: "Dutch"
+                        type: string
+                  - name: text
+                    label: "Text"
+                    type: string
+              - name: line_5
+                label: "Line 5"
+                type: object
+                fields:
+                  - name: label
+                    label: "Label"
+                    type: string
+                  - name: button
+                    label: "E-mail address"
+                    type: string
+          - name: map
+            label: "Photo and map"
+            type: object
+            fields:
+              - name: caption
+                label: "Caption"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: name
+                label: "Name"
+                type: string
+              - name: button_1
+                label: "Address on the map"
+                type: string
+              - name: button_2
+                label: "Route link"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: credit
+                label: "Map credit"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+      - name: footer
+        label: "Footer"
+        type: file
+        path: content/site/footer.json
+        fields:
+          - name: menu
+            label: "Menu"
+            type: object
+            fields:
+              - name: item_1
+                label: "Item 1"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_2
+                label: "Item 2"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_3
+                label: "Item 3"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_4
+                label: "Item 4"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_5
+                label: "Item 5"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_6
+                label: "Item 6"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_7
+                label: "Item 7"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: item_8
+                label: "Item 8"
+                type: string
+      - name: illustrations
+        label: "Pop-up illustrations"
+        type: file
+        path: content/site/illustrations.json
+        fields:
+          - name: illustration_1
+            label: "Illustration 1"
+            type: object
+            fields:
+              - name: label
+                label: "Small label above the heading"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: illustration_2
+            label: "Illustration 2"
+            type: object
+            fields:
+              - name: label
+                label: "Small label above the heading"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: illustration_3
+            label: "Illustration 3"
+            type: object
+            fields:
+              - name: label
+                label: "Small label above the heading"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: slider
+                label: "Slider label"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: illustration_4
+            label: "Illustration 4"
+            type: object
+            fields:
+              - name: label
+                label: "Small label above the heading"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: title
+                label: "Title"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: text
+                label: "Text"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: text
+                  - name: nl
+                    label: "Dutch"
+                    type: text
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: text
+          - name: bottom_bar
+            label: "Bottom bar"
+            type: object
+            fields:
+              - name: button_1
+                label: "Button 1"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+              - name: note
+                label: "Small print"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+                  - name: pro
+                    label: "For researchers (English)"
+                    type: string
+              - name: button_2
+                label: "Button 2"
+                type: object
+                fields:
+                  - name: en
+                    label: "English"
+                    type: string
+                  - name: nl
+                    label: "Dutch"
+                    type: string
+
+  - name: advanced
+    label: "Advanced (W only)"
+    type: group
+    items:
+      - name: pure-members
+        label: "Members for publications (pure-members.json)"
+        type: file
+        path: pure-members.json
+      - name: openalex-members
+        label: "Members' ORCID / OpenAlex IDs"
+        type: file
+        path: openalex-members.json
+      - name: publications-exclude
+        label: "Publications to leave out"
+        type: file
+        path: publications-exclude.json

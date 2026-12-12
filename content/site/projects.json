@@ -1,0 +1,56 @@
+{
+  "label": {
+    "en": "Active work",
+    "nl": "Lopend werk"
+  },
+  "heading": {
+    "en": "Projects & trials",
+    "nl": "Projecten & studies"
+  },
+  "text": {
+    "en": "What we're working on right now: a new kind of brain scanner, studies with patients, and brain measurements for large medicine studies.",
+    "nl": "Waar we nu aan werken: een nieuw soort hersenscanner, studies met patiënten en hersenmetingen voor grote geneesmiddelenstudies.",
+    "pro": "New instrumentation, model-driven stimulation studies, and the central analyses we run for multicentre trials."
+  },
+  "project_1": {
+    "text": {
+      "en": "A new kind of brain scanner: a lightweight helmet instead of a large, fixed machine. It fits every head size, lets people move, and can pick up activity from deeper parts of the brain. Developed together with Cerca Magnetics, led by Arjan Hillebrand.",
+      "nl": "Een nieuw soort hersenscanner: een lichte helm in plaats van een groot, vast apparaat. Hij past op elk hoofd, je mag erin bewegen en hij kan activiteit uit diepere delen van de hersenen oppikken. Ontwikkeld samen met Cerca Magnetics, onder leiding van Arjan Hillebrand.",
+      "pro": "Bringing wearable, cryogen-free magnetoencephalography to the clinic, in collaboration with Cerca Magnetics. Optically pumped magnetometers sit in a lightweight helmet rather than a fixed cryogenic array, so recordings adapt to head size, tolerate movement, and can reach deeper structures that conventional MEG struggles with. Led by Arjan Hillebrand."
+    },
+    "status": {
+      "en": "Ongoing",
+      "nl": "Lopend"
+    }
+  },
+  "project_2": {
+    "text": {
+      "en": "Can magnetic brain stimulation slow down memory decline in early Alzheimer's disease? Over 24 weeks, half of the participants receive the real treatment and half a placebo. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Study website (in Dutch) →</a>",
+      "nl": "Kan magnetische hersenstimulatie achteruitgang van het geheugen vertragen bij beginnende alzheimer? Gedurende 24 weken krijgt de helft van de deelnemers de echte behandeling en de andere helft een placebo. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Naar de studiewebsite →</a>",
+      "pro": "A randomised, sham-controlled single-centre trial testing whether repetitive TMS can slow cognitive decline in early Alzheimer's disease, as an independent replication of the precuneus stimulation result. Treatment runs 24 weeks: daily for two weeks, then weekly for twenty-two. The primary outcome is change in CDR–Sum of Boxes; MEG and CSF biomarkers are secondary measures. <a href=\"https://www.tmsla.nl/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--tide)\">Study website (in Dutch) →</a>"
+    },
+    "status": {
+      "en": "Recruiting",
+      "nl": "Werving"
+    }
+  },
+  "project_3": {
+    "text": {
+      "en": "Brain stimulation at home for people with early Alzheimer’s disease: a personal treatment with weak electrical currents that adapts to the user's own brain activity, and that patients can apply themselves.",
+      "nl": "Hersenstimulatie thuis voor mensen met beginnende alzheimer: een persoonlijke behandeling met zwakke stroompjes die zich aanpast aan de eigen hersenactiviteit, en die patiënten zelf kunnen toepassen.",
+      "pro": "Personalised, adaptive, home-based transcranial alternating current stimulation (tACS) in patients with early Alzheimer’s disease."
+    },
+    "status": "2026 – 2029"
+  },
+  "project_4": {
+    "text": {
+      "en": "For medicine studies that run in several hospitals at once, we analyse the brain measurements (EEG) centrally, without knowing who received which treatment, so the results stay objective.",
+      "nl": "Voor geneesmiddelenstudies die in meerdere ziekenhuizen tegelijk lopen, analyseren we de hersenmetingen (EEG) centraal, zonder te weten wie welke behandeling kreeg, zodat de resultaten objectief blijven.",
+      "pro": "Central, blinded EEG analysis for multicentre pharmacological trials, providing neurophysiological endpoints for industry-sponsored drug studies."
+    },
+    "status": {
+      "en": "Ongoing",
+      "nl": "Lopend"
+    }
+  }
+}

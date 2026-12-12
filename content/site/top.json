@@ -1,0 +1,32 @@
+{
+  "label": {
+    "en": "Clinical Neurophysiology · Amsterdam UMC",
+    "nl": "Klinische neurofysiologie · Amsterdam UMC"
+  },
+  "line_1": {
+    "en": "The brain is a communication network.",
+    "nl": "Het brein is een communicatienetwerk.",
+    "pro": "The brain is a network of oscillators."
+  },
+  "line_2": {
+    "en": "We study how and when communication fails.",
+    "nl": "Wij onderzoeken hoe en wanneer die communicatie hapert.",
+    "pro": "We study how it falls out of tune."
+  },
+  "text": {
+    "en": "We measure the brain's electrical rhythms to see how its networks change in diseases like Alzheimer's and epilepsy, and test whether gentle, non-invasive stimulation can help them work better again.",
+    "nl": "We meten de elektrische ritmes van de hersenen om te zien hoe hersennetwerken veranderen bij ziektes als alzheimer en epilepsie, en onderzoeken of milde stimulatie van buitenaf kan helpen om ze weer beter te laten werken.",
+    "pro": "We use EEG and MEG to map how brain network activity relates to brain function and its failure, build computational models that explain the mechanisms, and test what those models predict with non-invasive stimulation, across dementia, epilepsy and other neurological disease."
+  },
+  "buttons": {
+    "button_1": {
+      "en": "Why brain dynamics? →",
+      "nl": "Waarom hersendynamiek? →",
+      "pro": "Why dynamics? →"
+    },
+    "button_2": {
+      "en": "Explore our research",
+      "nl": "Ontdek ons onderzoek"
+    }
+  }
+}

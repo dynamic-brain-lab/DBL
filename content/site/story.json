@@ -1,0 +1,101 @@
+{
+  "label": {
+    "en": "Our story",
+    "nl": "Ons verhaal",
+    "pro": "Research trajectory"
+  },
+  "heading": {
+    "en": "From seeing brain networks to steering them",
+    "nl": "Van hersennetwerken zien naar ze bijsturen",
+    "pro": "From mapping networks to modulating them"
+  },
+  "text": {
+    "en": "Our research has grown step by step. First we learned to see the brain’s networks, then to understand how they fail, and now we are testing whether we can help them recover.",
+    "nl": "Ons onderzoek is stap voor stap gegroeid. Eerst leerden we de netwerken van het brein te zien, daarna te begrijpen hoe ze ontsporen, en nu onderzoeken we of we ze kunnen helpen herstellen.",
+    "pro": "A trajectory from MEG methodology, via network phenotypes of neurological disease and mechanistic modelling, to model-guided intervention."
+  },
+  "period_1": {
+    "years": "2005 – 2012",
+    "title": {
+      "en": "Seeing the network",
+      "nl": "Het netwerk zichtbaar maken",
+      "pro": "Source-space network methods"
+    },
+    "text": {
+      "en": "We developed ways to turn MEG recordings into maps of brain activity, and of which brain areas communicate with each other.",
+      "nl": "We ontwikkelden manieren om MEG-metingen om te zetten in kaarten van hersenactiviteit, en van welke hersengebieden met elkaar communiceren.",
+      "pro": "Beamformer source reconstruction and atlas-based, leakage-insensitive connectivity (PLI) made frequency-specific whole-brain networks measurable."
+    }
+  },
+  "period_2": {
+    "years": {
+      "en": "2010s",
+      "nl": "jaren 2010"
+    },
+    "title": {
+      "en": "Networks in disease",
+      "nl": "Netwerken bij ziekte",
+      "pro": "Network phenotypes of disease"
+    },
+    "text": {
+      "en": "We mapped how brain networks change in Alzheimer's disease, epilepsy, MS and Parkinson's disease, and a computer model showed why the busiest hubs are hit hardest.",
+      "nl": "We brachten in kaart hoe hersennetwerken veranderen bij alzheimer, epilepsie, MS en parkinson, en een computermodel liet zien waarom juist de drukste knooppunten het hardst geraakt worden.",
+      "pro": "Graph-theoretic network analysis across neurological disease; a neural mass model showed that activity-dependent degeneration explains hub vulnerability in AD."
+    }
+  },
+  "period_3": {
+    "years": "2020 – 2023",
+    "title": {
+      "en": "From pattern to mechanism",
+      "nl": "Van patroon naar mechanisme",
+      "pro": "Mechanisms and markers"
+    },
+    "text": {
+      "en": "Computer models linked overactive brain cells to the slowing of brain rhythms, and new measures captured the balance between excitation and inhibition.",
+      "nl": "Computermodellen verbonden overactieve hersencellen met het trager worden van hersenritmes, en nieuwe maten legden de balans tussen prikkeling en remming vast.",
+      "pro": "Multiscale neural mass models link neuronal hyperactivity to oscillatory slowing; MEG markers of E/I balance and network complexity for early-stage AD."
+    }
+  },
+  "period_4": {
+    "years": {
+      "en": "2024 – now",
+      "nl": "2024 – nu"
+    },
+    "title": {
+      "en": "From mechanism to treatment",
+      "nl": "Van mechanisme naar behandeling",
+      "pro": "Towards intervention"
+    },
+    "text": {
+      "en": "Network changes turn out to start before symptoms, our measures hold up in new patient groups, and we now test model-guided brain stimulation in patients.",
+      "nl": "Netwerkveranderingen blijken al vóór de klachten te beginnen, onze maten houden stand in nieuwe patiëntgroepen, en we testen nu modelgestuurde hersenstimulatie bij patiënten.",
+      "pro": "Pre-symptomatic network changes in autosomal dominant AD, replicated connectivity markers, wearable OPM-MEG, and model-guided stimulation trials (TMSLA, ELEKTRA)."
+    }
+  },
+  "chart": {
+    "title": {
+      "en": "Where our work is heading",
+      "nl": "Waar ons werk naartoe gaat",
+      "pro": "Shift in output"
+    },
+    "legend": {
+      "item_1": {
+        "en": "EEG/MEG analysis",
+        "nl": "EEG/MEG-analyse"
+      },
+      "item_2": {
+        "en": "Computer models",
+        "nl": "Computermodellen"
+      },
+      "item_3": {
+        "en": "Brain stimulation",
+        "nl": "Hersenstimulatie"
+      }
+    },
+    "caption": {
+      "en": "Share of our publications about EEG/MEG analysis, computer models and brain stimulation, per 3-year window (2015–2017 up to now). Based on automatic topic labels, so read it as a trend rather than exact numbers.",
+      "nl": "Aandeel van onze publicaties over EEG/MEG-analyse, computermodellen en hersenstimulatie, per periode van 3 jaar (2015–2017 tot nu). Gebaseerd op automatische onderwerplabels: lees het als trend, niet als exacte getallen.",
+      "pro": "Proportion of lab publications labelled EEG/MEG (incl. OPM-MEG), computational modelling / excitation–inhibition, and brain stimulation (TMS, tACS, tDCS, e-field modelling), 3-year trailing windows from 2015–2017; automatic labels from the publication catalogue."
+    }
+  }
+}

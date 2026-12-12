@@ -1,0 +1,24 @@
+{
+  "label": {
+    "en": "Support",
+    "nl": "Steun"
+  },
+  "title": {
+    "en": "Funding & collaboration",
+    "nl": "Financiering & samenwerking"
+  },
+  "text": {
+    "en": "Our work is supported by public research funders, and the EEGlab performs central blinded EEG analysis for industry-sponsored clinical trials.",
+    "nl": "Ons werk wordt gesteund door publieke onderzoeksfinanciers. Daarnaast doet het EEGlab centrale, geblindeerde EEG-analyses voor klinische studies van bedrijven."
+  },
+  "funders": {
+    "item_1": "ZonMw",
+    "item_2": "NWO",
+    "item_3": "Alzheimer Nederland",
+    "text_1": "Stichting VUmc funds",
+    "item_4": "Hersenstichting",
+    "item_5": "Health~Holland",
+    "text_2": "Collectebussenfonds",
+    "item_6": "Amsterdam Neuroscience"
+  }
+}

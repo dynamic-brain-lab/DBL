@@ -1,0 +1,76 @@
+{
+  "label": {
+    "en": "Get in touch",
+    "nl": "Contact"
+  },
+  "heading": {
+    "en": "Questions about our research?",
+    "nl": "Vragen over ons onderzoek?",
+    "pro": "Interested in collaborating, or in joining the lab?"
+  },
+  "text": {
+    "en": "Whether you're a patient, a carer, a student or simply curious, we're happy to hear from you.",
+    "nl": "Of u nu patiënt, mantelzorger, student of gewoon nieuwsgierig bent, we horen graag van u.",
+    "pro": "We welcome collaborations across neurophysiology, computational modeling and trials, and are happy to hear from prospective students and postdocs."
+  },
+  "button": {
+    "en": "Email the lab →",
+    "nl": "Mail het lab →"
+  },
+  "details": {
+    "line_1": {
+      "label": {
+        "en": "Group",
+        "nl": "Groep"
+      },
+      "text": "Dynamic Brain Lab"
+    },
+    "line_2": {
+      "label": {
+        "en": "Dept.",
+        "nl": "Afdeling"
+      },
+      "text": {
+        "en": "Neurology · Clinical Neurophysiology & MEG Center",
+        "nl": "Neurologie · Klinische Neurofysiologie & MEG Centrum"
+      }
+    },
+    "line_3": {
+      "label": {
+        "en": "Institute",
+        "nl": "Instituut"
+      },
+      "text": {
+        "en": "Amsterdam UMC, location VUmc",
+        "nl": "Amsterdam UMC, locatie VUmc"
+      }
+    },
+    "line_4": {
+      "label": {
+        "en": "Address",
+        "nl": "Adres"
+      },
+      "text": "De Boelelaan 1118, 1081 HZ Amsterdam"
+    },
+    "line_5": {
+      "label": "E-mail",
+      "button": "w.dehaan@amsterdamumc.nl"
+    }
+  },
+  "map": {
+    "caption": {
+      "en": "Amsterdam UMC · location VUmc",
+      "nl": "Amsterdam UMC · locatie VUmc"
+    },
+    "name": "Dynamic Brain Lab",
+    "button_1": "De Boelelaan 1118, 1081 HZ Amsterdam",
+    "button_2": {
+      "en": "Plan your route ↗",
+      "nl": "Plan je route ↗"
+    },
+    "credit": {
+      "en": "Map data © Google",
+      "nl": "Kaartgegevens © Google"
+    }
+  }
+}
