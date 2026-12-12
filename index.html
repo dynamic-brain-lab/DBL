@@ -228,6 +228,18 @@ main.swap{animation:audfade .45s ease}
 .scrollcue .bar{width:1px;height:34px;background:linear-gradient(var(--tide),transparent);animation:drop 2s infinite}
 @keyframes drop{0%{opacity:0;transform:translateY(-8px)}40%{opacity:1}100%{opacity:0;transform:translateY(8px)}}
 
+/* Quiet animated backgrounds for the other sections (section-bg.js). The canvas sits
+   behind the content and fades out towards the text on the left and the section edges. */
+.has-sbg > .wrap{position:relative;z-index:1}
+canvas.sbg{position:absolute;left:0;top:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 35%,#000 70%),linear-gradient(180deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 35%,#000 70%),linear-gradient(180deg,transparent 0,#000 70px,#000 calc(100% - 70px),transparent 100%);
+  mask-composite:intersect}
+@media(max-width:760px){canvas.sbg{
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 26px,#000 calc(100% - 8px),transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 26px,#000 calc(100% - 8px),transparent 100%)}}
+
 /* ---------- SECTIONS ---------- */
 section{position:relative}
 .band{padding:120px 0}
@@ -1980,5 +1992,6 @@ VIZ.stimulate={
 </script>
 <script src="publications.js" defer></script>
 <script src="network.js" defer></script>
+<script src="section-bg.js" defer></script>
 </body>
 </html>
