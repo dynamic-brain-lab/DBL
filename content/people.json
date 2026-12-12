@@ -9,9 +9,9 @@
       "nl": "Mensen"
     },
     "text": {
-      "en": "We are a team of physicists, doctors and data scientists at Amsterdam UMC, working closely with the Alzheimer Center Amsterdam.",
-      "nl": "Wij zijn een team van natuurkundigen, artsen en datawetenschappers bij Amsterdam UMC, in nauwe samenwerking met het Alzheimercentrum Amsterdam.",
-      "pro": "Based at the Clinical Neurophysiology & MEG Center of Amsterdam UMC, location VUmc, working closely with the Alzheimer Center Amsterdam. Physicists, clinicians and data scientists, moving between the recorded brain and the simulated one."
+      "en": "We are a team of neuroscientists, doctors and engineers at Amsterdam UMC",
+      "nl": "Wij zijn een team van neurowetenschappers, artsen en technici bij Amsterdam UMC",
+      "pro": "Based at the Clinical Neurophysiology & MEG Center of Amsterdam UMC, location VUmc, working closely with the Alzheimer Center Amsterdam. Physicists, clinicians and neuroscientists, moving between the recorded brain and the simulated one."
     },
     "hint": {
       "en": "Select a researcher to explore their profile.",
@@ -31,7 +31,6 @@
       "members": [
         {
           "name": "Arjan Hillebrand",
-          "publication_name": "Arjan Hillebrand",
           "photo": "/img/people/arjan-hillebrand.webp",
           "role": {
             "en": "Principal Investigator · Professor of Magnetoencephalography",
@@ -79,11 +78,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/arjan-hillebrand/"
             }
-          ]
+          ],
+          "publication_name": "Arjan Hillebrand"
         },
         {
           "name": "Alida A. Gouw",
-          "publication_name": "Alida A. Gouw",
           "photo": "/img/people/alida-gouw.webp",
           "role": {
             "en": "Principal Investigator",
@@ -124,11 +123,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/alida-gouw/"
             }
-          ]
+          ],
+          "publication_name": "Alida A. Gouw"
         },
         {
           "name": "Willem de Haan",
-          "publication_name": "Willem de Haan",
           "photo": "/img/people/willem-de-haan.webp",
           "role": {
             "en": "Principal Investigator",
@@ -176,7 +175,8 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/willem-de-haan/"
             }
-          ]
+          ],
+          "publication_name": "Willem de Haan"
         }
       ]
     },
@@ -188,7 +188,6 @@
       "members": [
         {
           "name": "Anne M. van Nifterick",
-          "publication_name": "Anne M. van Nifterick",
           "photo": "/img/people/anne-van-nifterick.webp",
           "role": {
             "en": "Postdoctoral Researcher",
@@ -229,11 +228,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/anne-van-nifterick/"
             }
-          ]
+          ],
+          "publication_name": "Anne M. van Nifterick"
         },
         {
           "name": "Elliz P. Scheijbeler",
-          "publication_name": "Elliz P. Scheijbeler",
           "photo": "/img/people/elliz-scheijbeler.webp",
           "role": {
             "en": "Postdoctoral Researcher",
@@ -274,7 +273,8 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/elliz-scheijbeler/"
             }
-          ]
+          ],
+          "publication_name": "Elliz P. Scheijbeler"
         }
       ]
     },
@@ -286,7 +286,6 @@
       "members": [
         {
           "name": "Hidde Woerdman",
-          "publication_name": "Hidde Woerdman",
           "photo": "/img/people/hidde-woerdman.webp",
           "role": {
             "en": "PhD Candidate",
@@ -334,11 +333,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/hidde-woerdman/"
             }
-          ]
+          ],
+          "publication_name": "Hidde Woerdman"
         },
         {
           "name": "Senne Lageman",
-          "publication_name": "Senne Lageman",
           "photo": "/img/people/senne-lageman.webp",
           "role": {
             "en": "PhD Candidate",
@@ -379,11 +378,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/senne-lageman/"
             }
-          ]
+          ],
+          "publication_name": "Senne Lageman"
         },
         {
           "name": "Annel Koomen",
-          "publication_name": "Annel Koomen",
           "photo": "/img/people/annel-koomen.webp",
           "role": {
             "en": "PhD Candidate",
@@ -424,11 +423,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/annel-koomen/"
             }
-          ]
+          ],
+          "publication_name": "Annel Koomen"
         },
         {
           "name": "Nadia van der Krogt",
-          "publication_name": "Nadia van der Krogt",
           "photo": "/img/people/nadia-van-der-krogt.webp",
           "role": {
             "en": "PhD Candidate",
@@ -480,11 +479,11 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/nadia-van-der-krogt/"
             }
-          ]
+          ],
+          "publication_name": "Nadia van der Krogt"
         },
         {
           "name": "Janne J. Luppi",
-          "publication_name": "Janne J. Luppi",
           "photo": "/img/people/janne-luppi.webp",
           "role": {
             "en": "PhD Candidate",
@@ -522,11 +521,11 @@
               },
               "url": "https://scholar.google.com/scholar?q=%22Janne+J+Luppi%22"
             }
-          ]
+          ],
+          "publication_name": "Janne J. Luppi"
         },
         {
           "name": "Saar van der Wurff",
-          "publication_name": "Saar van der Wurff",
           "photo": "/img/people/saar-van-der-wurff.webp",
           "role": {
             "en": "PhD Candidate",
@@ -547,7 +546,8 @@
               },
               "url": "https://scholar.google.com/scholar?q=%22Saar+van+der+Wurff%22"
             }
-          ]
+          ],
+          "publication_name": "Saar van der Wurff"
         }
       ]
     },
@@ -559,7 +559,6 @@
       "members": [
         {
           "name": "Cees J. Stam",
-          "publication_name": "Cees J. Stam",
           "photo": "/img/people/cees-stam.webp",
           "role": {
             "en": "Emeritus Professor of Clinical Neurophysiology",
@@ -604,7 +603,8 @@
               },
               "url": "https://pure.amsterdamumc.nl/en/persons/cornelis-stam/"
             }
-          ]
+          ],
+          "publication_name": "Cees J. Stam"
         }
       ]
     }
