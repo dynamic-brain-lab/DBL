@@ -37,10 +37,6 @@
             "en": "Principal Investigator · Professor of Magnetoencephalography",
             "nl": "Hoofdonderzoeker · Hoogleraar Magneto-encefalografie"
           },
-          "job": {
-            "en": "Physicist · MEG specialist",
-            "nl": "Natuurkundige · MEG-specialist"
-          },
           "about": {
             "en": "Physicist and professor. Specialist in MEG, a technique that measures the brain's magnetic fields. He developed methods to map brain networks with MEG, and works on a new, wearable MEG system.",
             "nl": "Natuurkundige en hoogleraar. Specialist in MEG, een techniek die de magnetische velden van de hersenen meet. Hij ontwikkelde methoden om hersennetwerken met MEG in kaart te brengen, en werkt aan een nieuw, draagbaar MEG-systeem.",
@@ -93,10 +89,6 @@
             "en": "Principal Investigator",
             "nl": "Hoofdonderzoeker"
           },
-          "job": {
-            "en": "Clinical neurophysiologist",
-            "nl": "Klinisch neurofysioloog"
-          },
           "about": {
             "en": "Clinical neurophysiologist. She works on making brain measurements reliable enough to use in clinical studies, for example to see whether a new treatment has an effect.",
             "nl": "Klinisch neurofysioloog. Zij werkt eraan om hersenmetingen zo betrouwbaar te maken dat ze in klinische studies gebruikt kunnen worden, bijvoorbeeld om te zien of een nieuwe behandeling effect heeft.",
@@ -141,10 +133,6 @@
           "role": {
             "en": "Principal Investigator",
             "nl": "Hoofdonderzoeker"
-          },
-          "job": {
-            "en": "Neurologist · brain network models",
-            "nl": "Neuroloog · hersennetwerkmodellen"
           },
           "about": {
             "en": "Neurologist. One of the first to describe how brain networks get damaged in diseases such as dementia. He builds computer models of the brain to work out how stimulation could help.",
@@ -206,10 +194,6 @@
             "en": "Postdoctoral Researcher",
             "nl": "Postdoctoraal onderzoeker"
           },
-          "job": {
-            "en": "Computer models of brain overactivity in Alzheimer's",
-            "nl": "Computermodellen van overactiviteit in het brein bij alzheimer"
-          },
           "about": {
             "en": "Uses computer models and MEG to study why brain cells can become overactive in Alzheimer's disease, and how that slows down the brain's rhythms.",
             "nl": "Gebruikt computermodellen en MEG om te onderzoeken waarom hersencellen bij alzheimer overactief kunnen worden, en hoe dat de ritmes van de hersenen vertraagt.",
@@ -254,10 +238,6 @@
           "role": {
             "en": "Postdoctoral Researcher",
             "nl": "Postdoctoraal onderzoeker"
-          },
-          "job": {
-            "en": "Brain measurements for diagnosis and trials",
-            "nl": "Hersenmetingen voor diagnose en studies"
           },
           "about": {
             "en": "Develops brain measurements that help doctors at the memory clinic make a diagnosis (partly with artificial intelligence) and finds out which measurements can track change over time in clinical studies.",
@@ -312,10 +292,6 @@
             "en": "PhD Candidate",
             "nl": "Promovendus"
           },
-          "job": {
-            "en": "Magnetic brain stimulation (TMS) · TMSLA trial",
-            "nl": "Magnetische hersenstimulatie (TMS) · TMSLA-studie"
-          },
           "about": {
             "en": "Investigates magnetic brain stimulation (TMS) in Alzheimer's disease: how to choose the right dose for each person, and how well the placebo ('sham') treatment really works as a placebo. He works on the <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA trial</a>.",
             "nl": "Onderzoekt magnetische hersenstimulatie (TMS) bij alzheimer: hoe je per persoon de juiste dosis kiest, en hoe goed de nepbehandeling ('sham') echt als placebo werkt. Hij werkt aan de <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA-studie</a>.",
@@ -368,10 +344,6 @@
             "en": "PhD Candidate",
             "nl": "Promovendus"
           },
-          "job": {
-            "en": "Brain scans and spinal-fluid proteins",
-            "nl": "Hersenscans en eiwitten in hersenvocht"
-          },
           "about": {
             "en": "Studies brain scans and proteins in the spinal fluid, to understand how the structure of the brain relates to thinking and memory in neurological diseases such as Alzheimer's and multiple sclerosis.",
             "nl": "Bestudeert hersenscans en eiwitten in het hersenvocht, om te begrijpen hoe de bouw van de hersenen samenhangt met denken en geheugen bij neurologische ziektes zoals alzheimer en multiple sclerose.",
@@ -417,10 +389,6 @@
             "en": "PhD Candidate",
             "nl": "Promovendus"
           },
-          "job": {
-            "en": "Personalised brain stimulation",
-            "nl": "Persoonlijke hersenstimulatie"
-          },
           "about": {
             "en": "Works on personalised brain stimulation: using a computer model of someone's brain network to choose the stimulation that suits them best, and studying how stimulation affects brain networks.",
             "nl": "Werkt aan persoonlijke hersenstimulatie: met een computermodel van iemands hersennetwerk de stimulatie kiezen die het best bij die persoon past, en onderzoeken wat stimulatie met hersennetwerken doet.",
@@ -465,10 +433,6 @@
           "role": {
             "en": "PhD Candidate",
             "nl": "Promovendus"
-          },
-          "job": {
-            "en": "Brain stimulation at home · ELEKTRA trial",
-            "nl": "Hersenstimulatie thuis · ELEKTRA-studie"
           },
           "about": {
             "en": "I studied Neurosciences (MSc) at Vrije Universiteit Amsterdam, where I did research internships in brain imaging and computer models of the brain. After that I worked as an rTMS technician, applying magnetic brain stimulation. I now investigate gentle, non-invasive brain stimulation in Alzheimer’s disease, and I will be working on the <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA trial</a>, which tests a personal stimulation treatment with weak electrical currents that people with early Alzheimer’s disease can use at home.",
@@ -526,10 +490,6 @@
             "en": "PhD Candidate",
             "nl": "Promovendus"
           },
-          "job": {
-            "en": "Computer models to guide brain stimulation (tDCS)",
-            "nl": "Computermodellen voor hersenstimulatie (tDCS)"
-          },
           "about": {
             "en": "Uses computer models of the brain to work out where weak electrical currents (tDCS) should be applied to help brain networks in Alzheimer's disease, first in a general model, then personalised for each patient. Earlier studied the activity of the hippocampus, the brain's memory hub, with MEG.",
             "nl": "Gebruikt computermodellen van het brein om uit te zoeken waar je zwakke stroompjes (tDCS) het best kunt toedienen om hersennetwerken bij alzheimer te helpen, eerst in een algemeen model, daarna gepersonaliseerd per patiënt. Onderzocht eerder met MEG de activiteit van de hippocampus, het geheugencentrum van het brein.",
@@ -572,10 +532,6 @@
             "en": "PhD Candidate",
             "nl": "Promovendus"
           },
-          "job": {
-            "en": "",
-            "nl": ""
-          },
           "about": {
             "en": "",
             "nl": "",
@@ -608,10 +564,6 @@
           "role": {
             "en": "Emeritus Professor of Clinical Neurophysiology",
             "nl": "Emeritus hoogleraar Klinische Neurofysiologie"
-          },
-          "job": {
-            "en": "Brain networks in health and disease",
-            "nl": "Hersennetwerken bij gezondheid en ziekte"
           },
           "about": {
             "en": "Emeritus professor. His research focuses on how brain networks are organised and how their activity changes, in health and in neurological disease.",

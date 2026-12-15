@@ -176,11 +176,7 @@ def render_member(m, first):
         out += (f'<img alt="{alt}" class="avatar profile-photo" height="200"{lazy} '
                 f'src="{html.escape(photo_src(m["photo"]), quote=True)}" width="200"/>')
     role = m.get('role') or {}
-    job = m.get('job') or {}
-    out += f'<h3>{name}</h3><p class="role">{two(role.get("en", ""), role.get("nl", ""))}</p>'
-    if (job.get('en') or '').strip():
-        out += f'<p class="job">{two(job["en"], job.get("nl", ""))}</p>'
-    out += '</summary><div class="profile-body">'
+    out += f'<h3>{name}</h3><p class="role">{two(role.get("en", ""), role.get("nl", ""))}</p></summary><div class="profile-body">'
     about = {k: v for k, v in (m.get('about') or {}).items() if v and v.strip()}
     if about:
         out += '<h4>' + two('About', 'Over') + '</h4>' + three('p', about)
@@ -262,13 +258,11 @@ def extract_member(src, n):
     img = find(lambda d: d.tag == 'img')
     h3 = find(lambda d: d.tag == 'h3')
     role = find(lambda d: 'role' in d.classes)
-    job = find(lambda d: 'job' in d.classes)
     body = find(lambda d: 'profile-body' in d.classes)
     name = to_text(inner(src, h3))
     m = {'name': name, 'publication_name': n.attrs.get('data-member', name),
          'photo': '/' + img.attrs['src'].lstrip('/') if img is not None else '',
-         'role': lang_pair(src, role),
-         'job': lang_pair(src, job) if job is not None else {'en': '', 'nl': ''}, 'about': {'en': '', 'nl': '', 'pro': ''},
+         'role': lang_pair(src, role), 'about': {'en': '', 'nl': '', 'pro': ''},
          'interests': [], 'email': '', 'links': []}
     section = None
     for c in body.children:

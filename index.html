@@ -285,7 +285,6 @@ section{position:relative}
 .person.add .avatar{background:none;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:24px;opacity:1}
 .person h3{font-size:1.05rem;font-weight:600}
 .person .role{font-family:var(--mono);font-size:11.5px;color:var(--tide);margin:6px 0 0;letter-spacing:.03em}
-.person .job{font-size:13.5px;line-height:1.45;color:var(--tide);opacity:.85;margin:6px 0 0}
 .person p{color:var(--mute);font-size:13.5px;margin:12px 0 0;line-height:1.5}
 .person .gs{display:inline-block;margin-top:15px;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--tide);border-bottom:1px solid transparent;transition:border-color .2s}
 .person .gs:hover{border-color:var(--tide)}
@@ -1045,10 +1044,8 @@ dialog.viz[open]{animation:pop .3s ease}
 
 <script>
 /* ==================================================================
-   Hero: a brain with a dynamic network of glowing nodes on it.
-   The brain is a 19th-century engraving of the brain cut lengthwise (img/brain-engraving.webp,
-   cut out of its page, without its numbers and label lines, drawn as light lines on the dark).
-   The nodes sit inside it (BRAIN_PTS) and sway a little. Now and then a node fires; the signal
+   Hero: a dynamic network of glowing nodes in the dark.
+   Nodes float in a slowly turning 3D volume. Now and then a node fires; the signal
    runs along a link (which lights up for a moment) and may set off its neighbours,
    so activity spreads through the network in short cascades.
    Plain canvas 2D, no libraries; pauses when off screen or in a background tab.
@@ -1077,19 +1074,15 @@ dialog.viz[open]{animation:pop .3s ease}
 
   let W=0,H=0,D=1,mobile=false,nodes=[],edges=[],adj=[],signals=[];
 
-  /* the engraving, and spread-out spots inside its outline: pairs of two-digit x,y in 0..99 of the image */
-  const BRAIN_AR=1026/787, brain=new Image();
-  brain.src='img/brain-engraving.webp';
-  brain.onload=()=>{ if(REDUCE) draw(); };
-  const BRAIN_PTS='5261275566215953301492297350915607651346711077302242336184512469433523188311686514309223560457214876485240694042484571583414115298430366913627286975432607373336445638312921864417690058218576561823802562762875733715403985732510708819296465276501730334486232304141212059025050045827882717164505636957685546762016622709184536547849671132052986456368429049614626356831387880380957396055337217112433704001064707752151483216875167833254169449580932831877587364561581535421137444421216521929865936024613444744710555522618348321684886363130631362247708362077635840610091444480354250195273114140525959295047388058630766377269523952102546380895342580133514731080356608292325814472646363993634762375256263409441791314214783690669008713373733253155116203402870485855775815';
-
   function build(){
     mobile=W<700;
     const N=mobile?80:190;
     seed=7331; nodes=[]; edges=[]; signals=[];
-    for(let k=0;k<N;k++){
-      const u=+BRAIN_PTS.substr(k*4,2)/99, v=+BRAIN_PTS.substr(k*4+2,2)/99;
-      nodes.push({x:(u-.5)*BRAIN_AR,y:v-.5,z:R()*2-1,u,hue:0,act:0,ref:0,tw:R()*6.28,sw:R()*6.28});
+    /* an oblate cloud, denser toward its centre */
+    while(nodes.length<N){
+      const x=R()*2-1, y=R()*2-1, z=R()*2-1, r=x*x+y*y*1.6+z*z;
+      if(r>1 || R()<r*0.55) continue;
+      nodes.push({x:x*1.25,y:y*0.62,z:z*1.0,hue:0,act:0,ref:0,tw:R()*6.28});
     }
     /* links: each node to its 3 nearest neighbours */
     const key=new Set();
@@ -1137,21 +1130,20 @@ dialog.viz[open]{animation:pop .3s ease}
       .sort((a,b)=>a.d-b.d).slice(0,k).map(o=>o.i);
   }
   const P=[];
-  /* where the brain sits: right of the headline on wide screens, above it on phones */
-  const box={x:0,y:0,w:0,h:0};
   function project(){
-    const cx=mobile?W*0.5:W*0.67, cy=mobile?H*0.34:H*0.42;
-    const bh=mobile?Math.min(W*0.98/BRAIN_AR,H*0.42):Math.min(W*0.58/BRAIN_AR,H*0.72);
-    box.w=bh*BRAIN_AR; box.h=bh; box.x=cx-box.w/2-tiltY*14; box.y=cy-bh/2-tiltX*10;
+    const cx=mobile?W*0.5:W*0.68, cy=mobile?H*0.36:H*0.46;
+    const scale=mobile?Math.min(W*0.7,H*0.45):Math.min(W*0.38,H*0.7);
+    const ca=Math.cos(rot+tiltY), sa=Math.sin(rot+tiltY), cb=Math.cos(.32+tiltX), sb=Math.sin(.32+tiltX);
     nodes.forEach((n,i)=>{
-      /* nodes sway a little, and nearer ones move a bit more with the pointer (parallax) */
-      const sx=cx+n.x*bh+Math.sin(time*.5+n.sw)*3+tiltY*n.z*10;
-      const sy=cy+n.y*bh+Math.cos(time*.42+n.sw)*3+tiltX*n.z*8;
-      const f=1+n.z*.12, depth=(n.z+1)/2;
+      let x=n.x*ca-n.z*sa, z=n.x*sa+n.z*ca, y=n.y;
+      const y2=y*cb-z*sb, z2=y*sb+z*cb;
+      const f=2.6/(2.6+z2);                       /* perspective */
+      const sx=cx+x*scale*f, sy=cy+y2*scale*f;
+      const depth=(1-z2)/2;                        /* 0 far … 1 near */
       /* keep the area behind the headline calm */
       const calm=mobile?0.55:Math.min(1,Math.max(.18,(sx/W-.28)/.3));
       P[i]={x:sx,y:sy,f,depth,calm};
-      n.hue=Math.min(HUES-1,Math.max(0,Math.round(n.u*(HUES-1))));
+      n.hue=Math.min(HUES-1,Math.max(0,Math.round((n.x/1.25*.5+.5)*(HUES-1))));
     });
   }
 
@@ -1191,12 +1183,6 @@ dialog.viz[open]{animation:pop .3s ease}
   function draw(){
     ctx.clearRect(0,0,W,H);
     project();
-    /* the engraving, breathing very slowly */
-    if(brain.complete&&brain.naturalWidth){
-      ctx.globalAlpha=(mobile?.2:.34)*(.92+.08*Math.sin(time*.35));
-      ctx.drawImage(brain,box.x,box.y,box.w,box.h);
-      ctx.globalAlpha=1;
-    }
     /* links: always a faint web, bright while a signal passes */
     ctx.lineCap='round';
     for(const e of edges){
