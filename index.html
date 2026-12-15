@@ -279,6 +279,8 @@ section{position:relative}
 
 /* people */
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team-figure{grid-column:span 2;margin:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.team-figure img{display:block;width:100%;max-width:560px;height:auto;opacity:.6}
 .person{background:var(--abyss);border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:border-color .3s}
 .person:hover{border-color:rgba(45,212,191,.4)}
 .avatar{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--tide),var(--pulse));margin-bottom:18px;opacity:.9}
@@ -514,6 +516,7 @@ dialog.viz[open]{animation:pop .3s ease}
 }
 @media(max-width:900px){
   .people{grid-template-columns:1fr 1fr}
+  .team-figure{grid-column:span 1}
   .contact-grid{grid-template-columns:1fr;gap:36px}
   .project{grid-template-columns:1fr;gap:12px}
   .project .yrs{order:-1}
