@@ -163,6 +163,14 @@ html[data-aud="pro"] .aud-switch button[aria-pressed="true"]{background:linear-g
 .lang-switch button:hover{color:var(--ink)}
 .lang-switch button[aria-pressed="true"]{background:rgba(232,236,246,.13);color:var(--ink)}
 html[data-aud="pro"] .lang-switch{display:none}
+/* ambient sound toggle (ambient.js) */
+.sound-btn{appearance:none;flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:rgba(12,18,38,.7);backdrop-filter:blur(10px);color:var(--mute);cursor:pointer;padding:0;transition:color .2s,border-color .2s}
+.sound-btn:hover{color:var(--ink);border-color:var(--tide)}
+.sound-btn svg{width:19px;height:19px}
+.sound-btn .snd-on{display:none}
+.sound-btn[aria-pressed="true"]{color:var(--ink)}
+.sound-btn[aria-pressed="true"] .snd-on{display:inline}
+.sound-btn[aria-pressed="true"] .snd-off{display:none}
 main.swap{animation:audfade .45s ease}
 @keyframes audfade{from{opacity:.25}to{opacity:1}}
 
@@ -570,6 +578,13 @@ dialog.viz[open]{animation:pop .3s ease}
       <button type="button" data-lang="nl" aria-pressed="false" lang="nl">NL</button>
       <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
     </div>
+    <button type="button" class="sound-btn" id="soundBtn" aria-pressed="false" aria-label="Sound" title="Sound">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor" fill-opacity=".14"/>
+        <g class="snd-on"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.8a7.4 7.4 0 0 1 0 10.4"/></g>
+        <g class="snd-off"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g>
+      </svg>
+    </button>
   </div>
 
   <div class="nav-links" id="navlinks">
@@ -1989,5 +2004,6 @@ VIZ.stimulate={
 <script src="publications.js" defer></script>
 <script src="network.js" defer></script>
 <script src="section-bg.js" defer></script>
+<script src="ambient.js" defer></script>
 </body>
 </html>
