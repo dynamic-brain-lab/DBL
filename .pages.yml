@@ -69,6 +69,17 @@ content:
             fields:
               - { name: en, label: "English", type: string }
               - { name: nl, label: "Dutch", type: string }
+          - name: image
+            label: "Picture beside the group (optional)"
+            description: "Shown next to the people of this group, for example the brain engraving beside the alumni."
+            type: object
+            fields:
+              - name: src
+                label: "Picture"
+                type: image
+                options:
+                  media: photos
+              - { name: alt, label: "Description (for screen readers)", type: string }
           - name: members
             label: "People"
             description: "Drag to change the order. To move someone to another group, remove them here and add them there."

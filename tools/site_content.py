@@ -219,6 +219,10 @@ def render_people(prefix, data):
         for m in members:
             out += render_member(m, first)
             first = False
+        img = group.get('image') or {}
+        if (img.get('src') or '').strip():
+            out += (f'<figure class="team-figure"><img alt="{html.escape(img.get("alt", ""), quote=True)}" '
+                    f'loading="lazy" src="{html.escape(photo_src(img["src"]), quote=True)}"/></figure>\n')
         out += '</div>\n'
     j = g('join_button')
     out += (f'<div style="margin-top:28px"><a class="btn btn-ghost" href="#contact">'
@@ -250,6 +254,12 @@ def extract_people(src):
             data['groups'].append(group)
         elif n.tag == 'details' and 'person' in n.classes:
             group['members'].append(extract_member(src, n))
+        elif n.tag == 'figure' and 'team-figure' in n.classes:
+            img = find(n, lambda d: d.tag == 'img')
+            if img is not None:
+                members = group.pop('members')   # keep the key order of content/people.json
+                group['image'] = {'src': '/' + img.attrs.get('src', '').lstrip('/'), 'alt': img.attrs.get('alt', '')}
+                group['members'] = members
     return data
 
 

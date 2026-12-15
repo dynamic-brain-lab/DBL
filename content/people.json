@@ -556,9 +556,13 @@
         "en": "Alumni",
         "nl": "Alumni"
       },
+      "image": {
+        "src": "/img/brain-engraving.webp",
+        "alt": "19th-century engraving of the human brain, cut lengthwise"
+      },
       "members": [
         {
-          "name": "Cees J. Stam",
+          "name": "Kees J. Stam",
           "publication_name": "Cees J. Stam",
           "photo": "/img/people/cees-stam.webp",
           "role": {
