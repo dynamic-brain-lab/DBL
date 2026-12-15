@@ -13,18 +13,15 @@
    than the window (it stays put while a tall section scrolls past it, so Publications
    does not need a 14,000 px canvas), about 30 frames a second, and only while the
    section is on screen and the tab is visible. Reduced motion gets one still frame.
-   To change which section gets which motif, edit PLAN below.
+   To change which section gets which motif, edit PLAN below. Mission, Active work
+   (projects), People and Publications are left out on purpose: they stay plain.
 ================================================================== */
 (() => {
   const PLAN = {
-    mission:           { motif: 'waves',   alpha: .85 },
     research:          { motif: 'traces',  alpha: .85 },
     story:             { motif: 'field',   alpha: .9  },
-    projects:          { motif: 'sensors', alpha: .8  },
-    people:            { motif: 'waves',   alpha: .75 },
     network:           { motif: 'sensors', alpha: .7  },
     'keyword-network': { motif: 'field',   alpha: .8  },
-    publications:      { motif: 'traces',  alpha: .75 },
     contact:           { motif: 'waves',   alpha: .8  },
   };
 
