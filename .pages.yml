@@ -91,6 +91,13 @@ content:
                 fields:
                   - { name: en, label: "English", type: string }
                   - { name: nl, label: "Dutch", type: string }
+              - name: job
+                label: "Job description"
+                description: "One short line under the role, for example 'Neurologist'. Leave empty to hide it."
+                type: object
+                fields:
+                  - { name: en, label: "English", type: string }
+                  - { name: nl, label: "Dutch", type: string }
               - name: about
                 label: "About"
                 description: "Leave all three empty to hide the About block."
