@@ -154,6 +154,8 @@ def three(tag, v):
 
 def lang_pair(src, node):
     """{'en','nl'} from <x><span class=l-en>..</span><span class=l-nl>..</span></x>, or plain text."""
+    if node is None:  # optional element that is not on the page (e.g. an empty profile hint)
+        return {'en': '', 'nl': ''}
     en = [c for c in node.walk() if 'l-en' in c.classes]
     nl = [c for c in node.walk() if 'l-nl' in c.classes]
     if en or nl:
@@ -180,10 +182,7 @@ def render_member(m, first):
     about = {k: v for k, v in (m.get('about') or {}).items() if v and v.strip()}
     if about:
         out += '<h4>' + two('About', 'Over') + '</h4>' + three('p', about)
-    interests = [i for i in (m.get('interests') or []) if (i.get('en') or '').strip()]
-    if interests:
-        out += '<h4>' + two('Research interests', 'Onderzoeksinteresses') + '</h4><ul>'
-        out += ''.join(f'<li>{two(i["en"], i.get("nl", ""))}</li>' for i in interests) + '</ul>'
+    # Research interests are no longer shown on the site (removed December 2026).
     links = []
     if (m.get('email') or '').strip():
         e = m['email'].strip()
@@ -208,7 +207,8 @@ def render_people(prefix, data):
     out += f'<span class="eyebrow">{two(g("label").get("en", ""), g("label").get("nl", ""))}</span>\n'
     out += f'<h2>{two(g("heading").get("en", ""), g("heading").get("nl", ""))}</h2>\n'
     out += three('p', g('text')) + '</div>\n'
-    out += f'<p class="profile-hint">{two(g("hint").get("en", ""), g("hint").get("nl", ""))}</p>\n'
+    if (g("hint").get("en") or '').strip():  # optional line under the intro; empty = not shown
+        out += f'<p class="profile-hint">{two(g("hint").get("en", ""), g("hint").get("nl", ""))}</p>\n'
     first = True
     for group in data.get('groups', []):
         members = group.get('members') or []
