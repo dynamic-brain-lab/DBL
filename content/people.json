@@ -9,13 +9,13 @@
       "nl": "Mensen"
     },
     "text": {
-      "en": "We are a team of neuroscientists, doctors and engineers at Amsterdam UMC",
-      "nl": "Wij zijn een team van neurowetenschappers, artsen en technici bij Amsterdam UMC",
-      "pro": "Based at the Clinical Neurophysiology & MEG Center of Amsterdam UMC, location VUmc, working closely with the Alzheimer Center Amsterdam. Physicists, clinicians and neuroscientists, moving between the recorded brain and the simulated one."
+      "en": "We are a team of neuroscientists, doctors and engineers at Amsterdam UMC and the <a href=\"https://www.alzheimercentrum.nl/\" rel=\"noopener\" target=\"_blank\">Alzheimer Center Amsterdam</a>",
+      "nl": "Wij zijn een team van neurowetenschappers, artsen en technici bij Amsterdam UMC en het <a href=\"https://www.alzheimercentrum.nl/\" rel=\"noopener\" target=\"_blank\">Alzheimercentrum Amsterdam</a>",
+      "pro": "Based at the Clinical Neurophysiology & MEG Center of Amsterdam UMC, location VUmc, working closely with the <a href=\"https://www.alzheimercentrum.nl/\" rel=\"noopener\" target=\"_blank\">Alzheimer Center Amsterdam</a>. Physicists, clinicians and neuroscientists, moving between the recorded brain and the simulated one."
     },
     "hint": {
-      "en": "Select a researcher to explore their profile.",
-      "nl": "Klik op een onderzoeker om het profiel te bekijken."
+      "en": "",
+      "nl": ""
     },
     "join_button": {
       "en": "Join us →",
@@ -42,20 +42,7 @@
             "nl": "Natuurkundige en hoogleraar. Specialist in MEG, een techniek die de magnetische velden van de hersenen meet. Hij ontwikkelde methoden om hersennetwerken met MEG in kaart te brengen, en werkt aan een nieuw, draagbaar MEG-systeem.",
             "pro": "Physicist and Professor of Magnetoencephalography at Amsterdam UMC. Developed the atlas-based beamforming approach to MEG network analysis, and works on OPM-based MEG, phase lag index connectivity and individualised network models across neurological disease."
           },
-          "interests": [
-            {
-              "en": "MEG source reconstruction",
-              "nl": "MEG-bronreconstructie"
-            },
-            {
-              "en": "OPM-MEG",
-              "nl": "OPM-MEG"
-            },
-            {
-              "en": "Functional connectivity",
-              "nl": "Functionele connectiviteit"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -94,20 +81,7 @@
             "nl": "Klinisch neurofysioloog. Zij werkt eraan om hersenmetingen zo betrouwbaar te maken dat ze in klinische studies gebruikt kunnen worden, bijvoorbeeld om te zien of een nieuwe behandeling effect heeft.",
             "pro": "Clinical neurophysiologist. Works on EEG and MEG biomarkers, their reproducibility, and their use as outcome measures in clinical trials, alongside earlier work on the pathological substrates of cerebral small vessel disease."
           },
-          "interests": [
-            {
-              "en": "EEG and MEG biomarkers",
-              "nl": "EEG- en MEG-biomarkers"
-            },
-            {
-              "en": "Clinical trials",
-              "nl": "Klinische studies"
-            },
-            {
-              "en": "Cerebral small vessel disease",
-              "nl": "Ziekte van de kleine hersenvaten"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -139,20 +113,7 @@
             "nl": "Neuroloog. Een van de eersten die beschreef hoe hersennetwerken beschadigd raken bij ziektes zoals dementie. Hij bouwt computermodellen van het brein om uit te zoeken hoe stimulatie zou kunnen helpen.",
             "pro": "Neurologist and clinical neurophysiologist. Among the first to describe specific patterns of brain network damage in neurodegenerative disease; develops computational brain network models to guide stimulation-based treatment."
           },
-          "interests": [
-            {
-              "en": "Brain network modelling",
-              "nl": "Modellering van hersennetwerken"
-            },
-            {
-              "en": "Neurodegeneration",
-              "nl": "Neurodegeneratie"
-            },
-            {
-              "en": "Non-invasive brain stimulation",
-              "nl": "Niet-invasieve hersenstimulatie"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -199,20 +160,7 @@
             "nl": "Gebruikt computermodellen en MEG om te onderzoeken waarom hersencellen bij alzheimer overactief kunnen worden, en hoe dat de ritmes van de hersenen vertraagt.",
             "pro": "Multiscale modeling of neuronal hyperexcitability and oscillatory slowing, and the excitation–inhibition ratio as read out from resting-state MEG."
           },
-          "interests": [
-            {
-              "en": "Excitation–inhibition balance",
-              "nl": "Balans tussen excitatie en inhibitie"
-            },
-            {
-              "en": "Neuronal hyperexcitability",
-              "nl": "Neuronale overprikkelbaarheid"
-            },
-            {
-              "en": "Multiscale modelling",
-              "nl": "Multischaalmodellering"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -244,20 +192,7 @@
             "nl": "Na mijn promotieonderzoek naar EEG- en MEG-biomarkers voor de ziekte van Alzheimer (2025) ben ik als clinical trial coördinator begonnen bij het Alzheimercentrum Amsterdam. In deze rol ben ik betrokken bij het opstarten en coördineren van verschillende fase 1- en fase 2-studies naar nieuwe behandelingen voor alzheimer en andere vormen van dementie. Vaak zijn dit internationale studies in meerdere centra, in samenwerking met biotech- of farmaceutische bedrijven. Ik vind het belangrijk en mooi dat ons centrum patiënten via deze studies de kans geeft om toegang te krijgen tot veelbelovende nieuwe behandelingen.<br><br>Sinds oktober 2026 doe ik naast mijn werk als trialcoördinator ook weer eigen onderzoek. Ik geloof sterk in de waarde van functionele biomarkers bij alzheimer, vooral in klinische studies. Uiteindelijk hoop ik een brug te slaan tussen mijn twee rollen, door mijn kennis van EEG- en MEG-biomarkers in te brengen in de bredere wereld van alzheimerstudies.",
             "pro": "After finishing my PhD on EEG and MEG biomarkers of Alzheimer’s disease (AD) in 2025, I joined the Alzheimer Center Amsterdam as a clinical trial coordinator. In this role, I am involved in the start-up and coordination of several phase 1 and 2 clinical trials for AD and other forms of dementia. These are often global, multicenter studies conducted in collaboration with biotech or pharmaceutical companies. I find it important and exciting that our center offers patients the opportunity to gain access to innovative emerging therapies through participation in these trials.<br><br>Since October 2026, I have also returned to conducting my own research alongside my work as a clinical trial coordinator. I strongly believe in highlighting the value of functional biomarkers in AD, particularly in the context of clinical trials. Ultimately, I hope to build a bridge between my two roles, by bringing my knowledge on EEG and MEG biomarkers to the broader AD clinical trial community."
           },
-          "interests": [
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            },
-            {
-              "en": "Clinical trials",
-              "nl": "Klinische studies"
-            },
-            {
-              "en": "Longitudinal EEG and MEG biomarkers",
-              "nl": "Longitudinale EEG- en MEG-biomarkers"
-            }
-          ],
+          "interests": [],
           "email": "e.p.scheijbeler@amsterdamumc.nl",
           "links": [
             {
@@ -304,20 +239,7 @@
             "nl": "Onderzoekt magnetische hersenstimulatie (TMS) bij alzheimer: hoe je per persoon de juiste dosis kiest, en hoe goed de nepbehandeling ('sham') echt als placebo werkt. Hij werkt aan de <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA-studie</a>.",
             "pro": "Investigates magnetic brain stimulation in Alzheimer’s disease, including personalised dosing and sham coil characterisation. He works on the <a href=\"#tmsla\" style=\"color:var(--tide);text-decoration:underline;\">TMSLA trial</a>."
           },
-          "interests": [
-            {
-              "en": "rTMS",
-              "nl": "rTMS"
-            },
-            {
-              "en": "Electric-field modelling",
-              "nl": "Modellering van het elektrisch veld"
-            },
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -356,20 +278,7 @@
             "nl": "Bestudeert hersenscans en eiwitten in het hersenvocht, om te begrijpen hoe de bouw van de hersenen samenhangt met denken en geheugen bij neurologische ziektes zoals alzheimer en multiple sclerose.",
             "pro": "Research publications examine neuroimaging, brain tissue integrity and proteomic markers of neurological disease."
           },
-          "interests": [
-            {
-              "en": "Brain imaging",
-              "nl": "Hersenbeeldvorming"
-            },
-            {
-              "en": "CSF proteomics",
-              "nl": "Eiwitonderzoek in hersenvocht"
-            },
-            {
-              "en": "Brain structure and cognition",
-              "nl": "Hersenstructuur en cognitie"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
@@ -397,26 +306,20 @@
             "nl": "Promovendus"
           },
           "about": {
-            "en": "Works on personalised brain stimulation: using a computer model of someone's brain network to choose the stimulation that suits them best, and studying how stimulation affects brain networks.",
-            "nl": "Werkt aan persoonlijke hersenstimulatie: met een computermodel van iemands hersennetwerk de stimulatie kiezen die het best bij die persoon past, en onderzoeken wat stimulatie met hersennetwerken doet.",
-            "pro": "Research includes personalised brain stimulation and the effects of stimulation on brain networks."
+            "en": "I am a PhD candidate at the Alzheimer Center Amsterdam and the Department of Clinical Neurophysiology and MEG at Amsterdam UMC. I am interested in understanding how non-invasive brain stimulation can be used to modulate brain networks and cognitive function in healthy and clinical populations. My current PhD project focuses on personalising and investigating the effects of electrical brain stimulation in Alzheimer’s disease.",
+            "nl": "Ik ben promovendus bij het Alzheimercentrum Amsterdam en de afdeling Klinische Neurofysiologie en MEG van Amsterdam UMC. Ik wil begrijpen hoe niet-invasieve hersenstimulatie hersennetwerken en cognitief functioneren kan beïnvloeden, bij gezonde mensen en bij patiënten. In mijn promotieonderzoek richt ik me op het persoonlijk afstemmen van elektrische hersenstimulatie bij de ziekte van Alzheimer, en op het onderzoeken van de effecten daarvan.",
+            "pro": "I am a PhD candidate at the Alzheimer Center Amsterdam and the Department of Clinical Neurophysiology and MEG at Amsterdam UMC. I am interested in understanding how non-invasive brain stimulation can be used to modulate brain networks and cognitive function in healthy and clinical populations. My current PhD project focuses on personalising and investigating the effects of electrical brain stimulation in Alzheimer’s disease."
           },
-          "interests": [
-            {
-              "en": "Non-invasive brain stimulation",
-              "nl": "Niet-invasieve hersenstimulatie"
-            },
-            {
-              "en": "Brain network modelling",
-              "nl": "Modellering van hersennetwerken"
-            },
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://www.linkedin.com/in/annel-koomen-709899152/"
+            },
             {
               "label": {
                 "en": "Google Scholar search",
@@ -446,24 +349,7 @@
             "nl": "Ik heb Neurosciences (MSc) gestudeerd aan de Vrije Universiteit Amsterdam, waar ik onderzoeksstages deed met hersenbeeldvorming en computermodellen van het brein. Daarna werkte ik als rTMS-technicus en paste ik magnetische hersenstimulatie toe. Nu onderzoek ik milde, niet-invasieve hersenstimulatie bij de ziekte van Alzheimer. Ik ga werken aan de <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA-studie</a>, die een persoonlijke behandeling met zwakke elektrische stroompjes test die mensen met beginnende alzheimer thuis kunnen gebruiken.",
             "pro": "I studied Neurosciences (MSc) at Vrije Universiteit Amsterdam, with research internships in neuroimaging and computational modelling, and I worked as an rTMS technician. I now investigate non-invasive brain stimulation in Alzheimer’s disease and will be working on the <a href=\"#elektra\" style=\"color:var(--tide);text-decoration:underline;\">ELEKTRA trial</a>: personalised, adaptive, home-based transcranial alternating current stimulation (tACS) in patients with early Alzheimer’s disease."
           },
-          "interests": [
-            {
-              "en": "Non-invasive brain stimulation",
-              "nl": "Niet-invasieve hersenstimulatie"
-            },
-            {
-              "en": "OPM-MEG",
-              "nl": "OPM-MEG"
-            },
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            },
-            {
-              "en": "Electric-field modelling",
-              "nl": "Modellering van het elektrisch veld"
-            }
-          ],
+          "interests": [],
           "email": "n.l.vanderkrogt@amsterdamumc.nl",
           "links": [
             {
@@ -502,24 +388,7 @@
             "nl": "Gebruikt computermodellen van het brein om uit te zoeken waar je zwakke stroompjes (tDCS) het best kunt toedienen om hersennetwerken bij alzheimer te helpen, eerst in een algemeen model, daarna gepersonaliseerd per patiënt. Onderzocht eerder met MEG de activiteit van de hippocampus, het geheugencentrum van het brein.",
             "pro": "Model-guided optimisation of tDCS in Alzheimer's disease: virtual neural mass network models with activity-dependent degeneration and current-flow modelling to select electrode montages, personalised with individual MRI and MEG connectomes. Previous work on source-space MEG of hippocampal oscillations in prodromal AD."
           },
-          "interests": [
-            {
-              "en": "Computational modelling",
-              "nl": "Computermodellen"
-            },
-            {
-              "en": "tDCS",
-              "nl": "tDCS"
-            },
-            {
-              "en": "MEG",
-              "nl": "MEG"
-            },
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            }
-          ],
+          "interests": [],
           "email": "j.j.luppi@amsterdamumc.nl",
           "links": [
             {
@@ -581,24 +450,7 @@
             "nl": "Emeritus hoogleraar. Zijn onderzoek richt zich op hoe hersennetwerken georganiseerd zijn en hoe hun activiteit verandert, bij gezonde mensen en bij neurologische ziekten.",
             "pro": "Emeritus professor whose research focuses on the organisation and dynamics of brain networks in health and neurological disease."
           },
-          "interests": [
-            {
-              "en": "Brain network dynamics",
-              "nl": "Dynamiek van hersennetwerken"
-            },
-            {
-              "en": "Graph theory and complex networks",
-              "nl": "Grafentheorie en complexe netwerken"
-            },
-            {
-              "en": "MEG and EEG functional connectivity",
-              "nl": "Functionele connectiviteit in MEG en EEG"
-            },
-            {
-              "en": "Alzheimer’s disease",
-              "nl": "Ziekte van Alzheimer"
-            }
-          ],
+          "interests": [],
           "email": "",
           "links": [
             {
