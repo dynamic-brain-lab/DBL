@@ -236,30 +236,37 @@
           "publication_name": "Elliz P. Scheijbeler",
           "photo": "/img/people/elliz-scheijbeler.webp",
           "role": {
-            "en": "Postdoctoral Researcher",
-            "nl": "Postdoctoraal onderzoeker"
+            "en": "Postdoctoral Researcher & Research Coordinator",
+            "nl": "Postdoctoraal onderzoeker & onderzoekscoördinator"
           },
           "about": {
-            "en": "Develops brain measurements that help doctors at the memory clinic make a diagnosis (partly with artificial intelligence) and finds out which measurements can track change over time in clinical studies.",
-            "nl": "Ontwikkelt hersenmetingen die artsen op de geheugenpoli helpen bij het stellen van een diagnose (deels met kunstmatige intelligentie) en zoekt uit welke metingen veranderingen in de tijd kunnen volgen in klinische studies.",
-            "pro": "EEG and MEG biomarkers from diagnosis to intervention: machine-learning support for memory-clinic diagnosis, the link between biomarkers, amyloid pathology and E/I balance, and which measures track change over time in trials."
+            "en": "After finishing my PhD on EEG and MEG biomarkers of Alzheimer’s disease (AD) in 2025, I joined the Alzheimer Center Amsterdam as a clinical trial coordinator. In this role, I am involved in the start-up and coordination of several phase 1 and 2 clinical trials for AD and other forms of dementia. These are often global, multicenter studies conducted in collaboration with biotech or pharmaceutical companies. I find it important and exciting that our center offers patients the opportunity to gain access to innovative emerging therapies through participation in these trials.<br><br>Since October 2026, I have also returned to conducting my own research alongside my work as a clinical trial coordinator. I strongly believe in highlighting the value of functional biomarkers in AD, particularly in the context of clinical trials. Ultimately, I hope to build a bridge between my two roles, by bringing my knowledge on EEG and MEG biomarkers to the broader AD clinical trial community.",
+            "nl": "Na mijn promotieonderzoek naar EEG- en MEG-biomarkers voor de ziekte van Alzheimer (2025) ben ik als clinical trial coördinator begonnen bij het Alzheimercentrum Amsterdam. In deze rol ben ik betrokken bij het opstarten en coördineren van verschillende fase 1- en fase 2-studies naar nieuwe behandelingen voor alzheimer en andere vormen van dementie. Vaak zijn dit internationale studies in meerdere centra, in samenwerking met biotech- of farmaceutische bedrijven. Ik vind het belangrijk en mooi dat ons centrum patiënten via deze studies de kans geeft om toegang te krijgen tot veelbelovende nieuwe behandelingen.<br><br>Sinds oktober 2026 doe ik naast mijn werk als trialcoördinator ook weer eigen onderzoek. Ik geloof sterk in de waarde van functionele biomarkers bij alzheimer, vooral in klinische studies. Uiteindelijk hoop ik een brug te slaan tussen mijn twee rollen, door mijn kennis van EEG- en MEG-biomarkers in te brengen in de bredere wereld van alzheimerstudies.",
+            "pro": "After finishing my PhD on EEG and MEG biomarkers of Alzheimer’s disease (AD) in 2025, I joined the Alzheimer Center Amsterdam as a clinical trial coordinator. In this role, I am involved in the start-up and coordination of several phase 1 and 2 clinical trials for AD and other forms of dementia. These are often global, multicenter studies conducted in collaboration with biotech or pharmaceutical companies. I find it important and exciting that our center offers patients the opportunity to gain access to innovative emerging therapies through participation in these trials.<br><br>Since October 2026, I have also returned to conducting my own research alongside my work as a clinical trial coordinator. I strongly believe in highlighting the value of functional biomarkers in AD, particularly in the context of clinical trials. Ultimately, I hope to build a bridge between my two roles, by bringing my knowledge on EEG and MEG biomarkers to the broader AD clinical trial community."
           },
           "interests": [
             {
-              "en": "Neurophysiological biomarkers",
-              "nl": "Neurofysiologische biomarkers"
-            },
-            {
-              "en": "Machine learning",
-              "nl": "Machine learning"
+              "en": "Alzheimer’s disease",
+              "nl": "Ziekte van Alzheimer"
             },
             {
               "en": "Clinical trials",
               "nl": "Klinische studies"
+            },
+            {
+              "en": "Longitudinal EEG and MEG biomarkers",
+              "nl": "Longitudinale EEG- en MEG-biomarkers"
             }
           ],
-          "email": "",
+          "email": "e.p.scheijbeler@amsterdamumc.nl",
           "links": [
+            {
+              "label": {
+                "en": "LinkedIn",
+                "nl": ""
+              },
+              "url": "https://www.linkedin.com/in/elliz-scheijbeler-69ba40157/"
+            },
             {
               "label": {
                 "en": "Google Scholar",
