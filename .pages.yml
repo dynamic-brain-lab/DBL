@@ -110,13 +110,6 @@ content:
                   - { name: en, label: "English", type: text }
                   - { name: nl, label: "Dutch", type: text }
                   - { name: pro, label: "For researchers (English)", type: text }
-              - name: interests
-                label: "Research interests"
-                type: object
-                list: true
-                fields:
-                  - { name: en, label: "English", type: string }
-                  - { name: nl, label: "Dutch", type: string }
               - name: email
                 label: "E-mail address"
                 description: "Optional. Shown as the first contact link."
