@@ -127,6 +127,13 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;margin
 }
 .brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em;flex:none}
 .brand .glyph{width:26px;height:26px;flex:none}
+.nav-left{display:flex;align-items:center;gap:18px;flex:none;min-width:0}
+.nav-org{display:flex;align-items:center;padding-left:18px;border-left:1px solid var(--line);opacity:.95;transition:opacity .2s}
+.nav-org:hover{opacity:1}
+.nav-org img{display:block;height:26px;width:auto}
+@media(max-width:640px){.nav-left{gap:12px}.nav-org{padding-left:12px}.nav-org img{height:20px}}
+@media(max-width:430px){.nav-org img{width:16px;object-fit:cover;object-position:left center}.nav-left{gap:10px}.nav-org{padding-left:10px}.brand{font-size:16px;gap:8px}}
+@media(max-width:350px){.nav-org{display:none}}
 .nav-links{display:flex;gap:28px;align-items:center}
 .nav-links a{font-size:14.5px;color:var(--mute);transition:color .2s}
 .nav-links a:hover{color:var(--ink)}
@@ -553,8 +560,6 @@ dialog.viz[open]{animation:pop .3s ease}
 }
 
 [hidden]{display:none !important}
-.hero-org{display:block;width:fit-content;margin:0 0 22px;opacity:.92;transition:opacity .2s}.hero-org:hover{opacity:1}.hero-org img{display:block;height:40px;width:auto}
-@media(max-width:640px){.hero-org img{height:32px}}
 .sec-head p a{color:var(--tide);text-decoration:underline;text-decoration-color:rgba(45,212,191,.45);text-underline-offset:3px}.sec-head p a:hover{text-decoration-color:var(--tide)}
 :focus-visible{outline:2px solid var(--tide);outline-offset:3px;border-radius:4px}
 </style>
@@ -563,6 +568,7 @@ dialog.viz[open]{animation:pop .3s ease}
 
 <!-- ============ NAV ============ -->
 <nav class="nav" id="nav">
+  <div class="nav-left">
   <a class="brand" href="#top">
     <svg class="glyph" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M2 14c2.5-6 5.5-6 8 0s5.5 6 8 0" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/>
@@ -571,6 +577,8 @@ dialog.viz[open]{animation:pop .3s ease}
     </svg>
     The Dynamic Brain Lab
   </a>
+  <a class="nav-org" href="https://www.amsterdamumc.org" target="_blank" rel="noopener"><img src="img/amsterdam-umc-logo.webp" width="156" height="26" alt="Amsterdam UMC"></a>
+  </div>
 
   <div class="switches">
     <div class="aud-switch" role="group" aria-label="Kies hoe de site wordt uitgelegd / Choose how the site is explained">
@@ -612,8 +620,6 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="hero-veil"></div>
   <div class="wrap hero-inner">
 
-    <!-- Amsterdam UMC logo (transparent background). -->
-    <a class="hero-org" href="https://www.amsterdamumc.org" target="_blank" rel="noopener"><img src="img/amsterdam-umc-logo.webp" height="40" width="105" alt="Amsterdam UMC" onerror="this.parentElement.hidden=true"></a>
     <span class="eyebrow"><span data-cms="top.label.en" class="l-en">Clinical Neurophysiology · Amsterdam UMC</span><span data-cms="top.label.nl" class="l-nl">Klinische neurofysiologie · Amsterdam UMC</span></span>
 
     <h1 class="aud-gen l-en" style="--c:42"><span data-cms="top.line_1.en" class="ln">The brain is a communication network.</span><span data-cms="top.line_2.en" class="ln lit">We study how and when communication fails.</span></h1>
