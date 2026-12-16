@@ -27,11 +27,11 @@
 /* Audience ("gen" = general public, "pro" = peers) and language ("nl"/"en", general view only).
    Set before first paint so the page never flashes the wrong version. */
 (function(){
-  var a='gen', l=null, root=document.documentElement;
+  var a='pro', l=null, root=document.documentElement; /* visitors start on 'For researchers' */
   try{
     var q=new URLSearchParams(location.search);
     var qa=q.get('view'), ql=q.get('lang');
-    if(qa==='gen'||qa==='pro') a=qa; else { var sa=localStorage.getItem('dbl-aud'); if(sa==='gen'||sa==='pro') a=sa; }
+    if(qa==='gen'||qa==='pro') a=qa; else { var sa=localStorage.getItem('dbl-view'); if(sa==='gen'||sa==='pro') a=sa; }
     if(ql==='nl'||ql==='en') l=ql; else { var sl=localStorage.getItem('dbl-lang'); if(sl==='nl'||sl==='en') l=sl; }
   }catch(e){}
   if(!l) l=((navigator.language||'').toLowerCase().indexOf('nl')===0)?'nl':'en';
@@ -553,8 +553,8 @@ dialog.viz[open]{animation:pop .3s ease}
 }
 
 [hidden]{display:none !important}
-.hero-org{display:block;width:fit-content;margin:0 0 22px;opacity:.92;transition:opacity .2s}.hero-org:hover{opacity:1}.hero-org img{display:block;height:30px;width:auto}
-@media(max-width:640px){.hero-org img{height:24px}}
+.hero-org{display:block;width:fit-content;margin:0 0 22px;opacity:.92;transition:opacity .2s}.hero-org:hover{opacity:1}.hero-org img{display:block;height:40px;width:auto}
+@media(max-width:640px){.hero-org img{height:32px}}
 :focus-visible{outline:2px solid var(--tide);outline-offset:3px;border-radius:4px}
 </style>
 </head>
@@ -574,8 +574,8 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="switches">
     <div class="aud-switch" role="group" aria-label="Kies hoe de site wordt uitgelegd / Choose how the site is explained">
       <span class="thumb" aria-hidden="true"></span>
-      <button type="button" data-aud="gen" aria-pressed="true"><span class="long"><span data-cms="menu.audience_switch.everyone_button.long.en" class="l-en">For everyone</span><span data-cms="menu.audience_switch.everyone_button.long.nl" class="l-nl">Voor geïnteresseerden</span></span><span class="short"><span data-cms="menu.audience_switch.everyone_button.short.en" class="l-en">Everyone</span><span data-cms="menu.audience_switch.everyone_button.short.nl" class="l-nl">Geïnteresseerden</span></span></button>
-      <button type="button" data-aud="pro" aria-pressed="false"><span class="long"><span data-cms="menu.audience_switch.researchers_button.long.en" class="l-en">For researchers</span><span data-cms="menu.audience_switch.researchers_button.long.nl" class="l-nl">Voor vakgenoten</span></span><span class="short"><span data-cms="menu.audience_switch.researchers_button.short.en" class="l-en">Researchers</span><span data-cms="menu.audience_switch.researchers_button.short.nl" class="l-nl">Vakgenoten</span></span></button>
+      <button type="button" data-aud="gen" aria-pressed="false"><span class="long"><span data-cms="menu.audience_switch.everyone_button.long.en" class="l-en">For everyone</span><span data-cms="menu.audience_switch.everyone_button.long.nl" class="l-nl">Voor geïnteresseerden</span></span><span class="short"><span data-cms="menu.audience_switch.everyone_button.short.en" class="l-en">Everyone</span><span data-cms="menu.audience_switch.everyone_button.short.nl" class="l-nl">Geïnteresseerden</span></span></button>
+      <button type="button" data-aud="pro" aria-pressed="true"><span class="long"><span data-cms="menu.audience_switch.researchers_button.long.en" class="l-en">For researchers</span><span data-cms="menu.audience_switch.researchers_button.long.nl" class="l-nl">Voor vakgenoten</span></span><span class="short"><span data-cms="menu.audience_switch.researchers_button.short.en" class="l-en">Researchers</span><span data-cms="menu.audience_switch.researchers_button.short.nl" class="l-nl">Vakgenoten</span></span></button>
     </div>
     <div class="lang-switch" role="group" aria-label="Taal / Language">
       <button type="button" data-lang="nl" aria-pressed="false" lang="nl">NL</button>
@@ -611,8 +611,8 @@ dialog.viz[open]{animation:pop .3s ease}
   <div class="hero-veil"></div>
   <div class="wrap hero-inner">
 
-    <!-- Amsterdam UMC logo: put the official (white/negative) logo at img/amsterdam-umc-logo.svg (or change the src to a .png). Hidden while the file is missing. -->
-    <a class="hero-org" href="https://www.amsterdamumc.org" target="_blank" rel="noopener"><img src="img/amsterdam-umc-logo.svg" alt="Amsterdam UMC" onerror="this.parentElement.hidden=true"></a>
+    <!-- Amsterdam UMC logo (transparent background). -->
+    <a class="hero-org" href="https://www.amsterdamumc.org" target="_blank" rel="noopener"><img src="img/amsterdam-umc-logo.webp" height="40" width="105" alt="Amsterdam UMC" onerror="this.parentElement.hidden=true"></a>
     <span class="eyebrow"><span data-cms="top.label.en" class="l-en">Clinical Neurophysiology · Amsterdam UMC</span><span data-cms="top.label.nl" class="l-nl">Klinische neurofysiologie · Amsterdam UMC</span></span>
 
     <h1 class="aud-gen l-en" style="--c:42"><span data-cms="top.line_1.en" class="ln">The brain is a communication network.</span><span data-cms="top.line_2.en" class="ln lit">We study how and when communication fails.</span></h1>
@@ -1501,7 +1501,7 @@ function applyView(aud,lang,userAction){
   document.querySelectorAll('.aud-switch button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.aud===aud)));
   document.querySelectorAll('.lang-switch button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
   if(userAction){
-    try{localStorage.setItem('dbl-aud',aud);localStorage.setItem('dbl-lang',lang);}catch(e){}
+    try{localStorage.setItem('dbl-view',aud);localStorage.setItem('dbl-lang',lang);}catch(e){}
     try{const u=new URL(location.href);u.searchParams.set('view',aud);if(aud==='gen')u.searchParams.set('lang',lang);else u.searchParams.delete('lang');history.replaceState(null,'',u);}catch(e){}
     mainEl.classList.remove('swap'); void mainEl.offsetWidth; mainEl.classList.add('swap');
   }
